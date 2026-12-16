@@ -1,15 +1,15 @@
-# Polymarket US discovery 2026-12-16T03:40:12+00:00
+# Polymarket US discovery 2026-12-16T18:53:04+00:00
 
 465 leagues listed.
 
 | Sport | Slug | Listed | Events | Next 36h | Main lines to record (next 36h) | Unclassified types | Note |
 |---|---|---|---|---|---|---|---|
 | mlb | mlb | yes | 0 | 0 | 0 | - | candidates: mlb |
-| nba | nba | yes | 110 | 14 | 302 | BASKETBALL_PLAYER_ASSISTS, BASKETBALL_PLAYER_REBOUNDS, BASKETBALL_PLAYER_POINTS_REBOUNDS_ASSISTS, BASKETBALL_PLAYER_POINTS, BASKETBALL_PLAYER_THREES, BASKETBALL_TEAM_TOTAL_POINTS, BASKETBALL_TEAM_TOTAL_POINTS_FIRST_HALF, BASKETBALL_TEAM_TOTAL_POINTS_SECOND_HALF, BASKETBALL_PLAYER_BLOCKS, BASKETBALL_PLAYER_DOUBLE_DOUBLE, BASKETBALL_PLAYER_STEALS, BASKETBALL_GAME_RACE_TO_POINTS, BASKETBALL_PLAYER_TRIPLE_DOUBLE, BASKETBALL_GAME_WINNING_MARGIN, BASKETBALL_GAME_OVERTIME |  |
-| ncaab | cbb | yes | 410 | 44 | 165 | BASKETBALL_GAME_RACE_TO_POINTS, BASKETBALL_TEAM_TOTAL_POINTS |  |
-| nhl | nhl | yes | 34 | 4 | 84 | HOCKEY_TEAM_TOTAL_GOALS, HOCKEY_PLAYER_POINTS, HOCKEY_PLAYER_ASSISTS, HOCKEY_PLAYER_GOALS, HOCKEY_GAME_OVERTIME |  |
-| nfl | nfl | yes | 32 | 0 | 0 | - |  |
-| cs2 | cs2 | yes | 53 | 51 | 129 | - |  |
+| nba | nba | yes | 114 | 16 | 486 | BASKETBALL_PLAYER_ASSISTS, BASKETBALL_PLAYER_REBOUNDS, BASKETBALL_PLAYER_POINTS, BASKETBALL_TEAM_TOTAL_POINTS, BASKETBALL_PLAYER_POINTS_REBOUNDS_ASSISTS, BASKETBALL_PLAYER_THREES, BASKETBALL_TEAM_TOTAL_POINTS_FIRST_HALF, BASKETBALL_GAME_RACE_TO_POINTS, BASKETBALL_PLAYER_STEALS, BASKETBALL_TEAM_TOTAL_POINTS_SECOND_HALF, BASKETBALL_PLAYER_BLOCKS, BASKETBALL_PLAYER_DOUBLE_DOUBLE, BASKETBALL_GAME_WINNING_MARGIN, BASKETBALL_PLAYER_TRIPLE_DOUBLE, BASKETBALL_GAME_OVERTIME |  |
+| ncaab | cbb | yes | 444 | 58 | 234 | BASKETBALL_GAME_RACE_TO_POINTS, BASKETBALL_TEAM_TOTAL_POINTS |  |
+| nhl | nhl | yes | 38 | 12 | 252 | HOCKEY_TEAM_TOTAL_GOALS, HOCKEY_TEAM_SAVES, HOCKEY_PLAYER_POINTS, HOCKEY_PLAYER_ASSISTS, HOCKEY_PLAYER_GOALS, HOCKEY_GAME_OVERTIME |  |
+| nfl | nfl | yes | 32 | 1 | 7 | FOOTBALL_GAME_FIRST_SCORE, FOOTBALL_GAME_FIRST_TOUCHDOWN, FOOTBALL_GAME_DOUBLE_RESULT, FOOTBALL_GAME_EXACT_MARGIN, FOOTBALL_GAME_RACE_TO_POINTS, FOOTBALL_GAME_TOTAL_TWO_POINT_CONVERSIONS, FOOTBALL_GAME_TOTAL_DEFENSIVE_SPECIAL_TEAMS_TOUCHDOWNS, FOOTBALL_PLAYER_FIRST_TOUCHDOWN, FOOTBALL_PLAYER_FANTASY_POINTS_PPR, FOOTBALL_PLAYER_INTERCEPTIONS_THROWN, FOOTBALL_PLAYER_LONGEST_RECEPTION, FOOTBALL_PLAYER_MOST_PASSING_YARDS, FOOTBALL_GAME_OVERTIME, FOOTBALL_PLAYER_PASSING_ATTEMPTS, FOOTBALL_PLAYER_PASSING_COMPLETIONS, FOOTBALL_PLAYER_PASSING_TOUCHDOWNS, FOOTBALL_PLAYER_PASSING_YARDS, FOOTBALL_PLAYER_RUSHING_ATTEMPTS, FOOTBALL_PLAYER_RECEPTIONS, FOOTBALL_PLAYER_RECEIVING_YARDS, FOOTBALL_PLAYER_RUSHING_YARDS, FOOTBALL_GAME_SAFETY, FOOTBALL_PLAYER_SCRIMMAGE_YARDS, FOOTBALL_PLAYER_TOUCHDOWNS, FOOTBALL_TEAM_TOTAL_FIELD_GOALS_MADE, FOOTBALL_PLAYER_TEAM_FIRST_TOUCHDOWN, FOOTBALL_TEAM_TOTAL_OFFENSIVE_YARDS, FOOTBALL_TEAM_TOTAL_TOUCHDOWNS |  |
+| cs2 | cs2 | yes | 43 | 30 | 88 | - |  |
 | lol | lol | yes | 0 | 0 | 0 | - | candidates: etpl, nbasl, lol, blw, mlc, mlp, cpl, spl, egpl, sclc, kl1, cpbl, swsl, swcl, t20gsl |
 | epl | epl | yes | 10 | 0 | 0 | - |  |
 | laliga | lal | yes | 10 | 0 | 0 | - |  |
@@ -21,73 +21,125 @@
 
 | Sport | Raw type | Class/segment | Count | Example question | Line | Sides |
 |---|---|---|---|---|---|---|
-| nba | BASKETBALL_GAME_OVERTIME | OTHER/UNKNOWN | 14 | Will DEN Nuggets vs. POR Trail Blazers go to overtime? | 0.5 | astatc-nba-den-por-2026-12-15-ot @0.06; astatc-nba-den-por-2026-12-15-ot @0.07 |
-| nba | BASKETBALL_GAME_RACE_TO_POINTS | OTHER/UNKNOWN | 406 | Will the BOS Celtics reach 10 points before the WAS Wizards? | 10 | astatc-nba-was-bos-2026-12-16-race10-bos (team 17) @0.59; astatc-nba-was-bos-2026-12-16-ra |
-| nba | BASKETBALL_GAME_WINNING_MARGIN | OTHER/UNKNOWN | 140 | Will the DEN Nuggets beat the POR Trail Blazers by 1-5 point |  | astatc-nba-den-por-2026-12-15-wm-den-1-5 @0.14; astatc-nba-den-por-2026-12-15-wm-den-1-5 @ |
-| nba | BASKETBALL_PLAYER_ASSISTS | OTHER/UNKNOWN | 150 | Will Deni Avdija record at least 2 assists in DEN Nuggets vs | 2 | astatc-nba-den-por-2026-12-15-ast-denavd-gte2 (team 31) @0.98; astatc-nba-den-por-2026-12- |
-| nba | BASKETBALL_PLAYER_BLOCKS | OTHER/UNKNOWN | 27 | Will Donovan Clingan record at least 1 blocks in DEN Nuggets | 1 | astatc-nba-den-por-2026-12-15-blk-doncli-gte1 (team 31) @0.80; astatc-nba-den-por-2026-12- |
-| nba | BASKETBALL_PLAYER_DOUBLE_DOUBLE | OTHER/UNKNOWN | 27 | Will Nikola Jokic record a double-double in DEN Nuggets vs.  |  | astatc-nba-den-por-2026-12-15-dd-nikjok (team 40) @0.76; astatc-nba-den-por-2026-12-15-dd- |
-| nba | BASKETBALL_PLAYER_POINTS | OTHER/UNKNOWN | 203 | Will Miles Bridges record at least 15 points in PHO Suns vs. | 15 | astatc-nba-pho-det-2026-12-16-pts-milbri-gte15 (team 30) @0.49; astatc-nba-pho-det-2026-12 |
-| nba | BASKETBALL_PLAYER_POINTS_REBOUNDS_ASSISTS | OTHER/UNKNOWN | 187 | Will Toumani Camara record at least 15 combined points, rebo | 15 | astatc-nba-den-por-2026-12-15-pra-toucam-gte15 (team 31) @0.70; astatc-nba-den-por-2026-12 |
-| nba | BASKETBALL_PLAYER_REBOUNDS | OTHER/UNKNOWN | 204 | Will Deni Avdija record at least 2 total rebounds in DEN Nug | 2 | astatc-nba-den-por-2026-12-15-reb-denavd-gte2 (team 31) @0.98; astatc-nba-den-por-2026-12- |
-| nba | BASKETBALL_PLAYER_STEALS | OTHER/UNKNOWN | 55 | Will Nikola Jokic record at least 1 steals in DEN Nuggets vs | 1 | astatc-nba-den-por-2026-12-15-stl-nikjok-gte1 (team 40) @0.75; astatc-nba-den-por-2026-12- |
-| nba | BASKETBALL_PLAYER_THREES | OTHER/UNKNOWN | 175 | Will Nikola Jokic record at least 2 three-point field goals  | 2 | astatc-nba-den-por-2026-12-15-3pm-nikjok-gte2 (team 40) @0.50; astatc-nba-den-por-2026-12- |
-| nba | BASKETBALL_PLAYER_TRIPLE_DOUBLE | OTHER/UNKNOWN | 5 | Will Nikola Jokic record a triple-double in DEN Nuggets vs.  |  | astatc-nba-den-por-2026-12-15-td-nikjok (team 40) @0.32; astatc-nba-den-por-2026-12-15-td- |
-| nba | BASKETBALL_TEAM_FIRST_HALF_SPREAD | SPREAD/FIRST_HALF | 19 | Will the DEN Nuggets cover -0.5 vs the POR Trail Blazers in  | -0.5 | asc-nba-den-por-2026-12-15-fh-neg-0pt5 (team 40) @0.51; asc-nba-den-por-2026-12-15-fh-neg- |
-| nba | BASKETBALL_TEAM_FIRST_HALF_TOTAL | TOTAL/FIRST_HALF | 17 | Will the first half total in DEN Nuggets vs. POR Trail Blaze | 114.5 | tsc-nba-den-por-2026-12-15-fh-114pt5 @0.49; tsc-nba-den-por-2026-12-15-fh-114pt5 @0.50 |
-| nba | BASKETBALL_TEAM_FIRST_HALF_WINNER | WINNER/FIRST_HALF | 42 | Will the DEN Nuggets win the first half vs the POR Trail Bla |  | atc-nba-den-por-2026-12-15-fh-den (team 40) @0.51; atc-nba-den-por-2026-12-15-fh-den (team |
-| nba | BASKETBALL_TEAM_FIRST_QUARTER_SPREAD | SPREAD/FIRST_QUARTER | 10 | Will the DEN Nuggets cover +1.5 vs the POR Trail Blazers in  | 1.5 | asc-nba-den-por-2026-12-15-q1-pos-1pt5 (team 40) @0.59; asc-nba-den-por-2026-12-15-q1-pos- |
-| nba | BASKETBALL_TEAM_FIRST_QUARTER_TOTAL | TOTAL/FIRST_QUARTER | 13 | Will the first quarter total in DEN Nuggets vs. POR Trail Bl | 58.5 | tsc-nba-den-por-2026-12-15-q1-58pt5 @0.45; tsc-nba-den-por-2026-12-15-q1-58pt5 @0.46 |
-| nba | BASKETBALL_TEAM_FIRST_QUARTER_WINNER | WINNER/FIRST_QUARTER | 42 | Will the DEN Nuggets win the first quarter vs the POR Trail  |  | atc-nba-den-por-2026-12-15-q1-den (team 40) @0.49; atc-nba-den-por-2026-12-15-q1-den (team |
-| nba | BASKETBALL_TEAM_FOURTH_QUARTER_SPREAD | SPREAD/FOURTH_QUARTER | 12 | Will the DEN Nuggets cover -1.5 vs the POR Trail Blazers in  | -1.5 | asc-nba-den-por-2026-12-15-q4-neg-1pt5 (team 40) @0.44; asc-nba-den-por-2026-12-15-q4-neg- |
-| nba | BASKETBALL_TEAM_FOURTH_QUARTER_TOTAL | TOTAL/FOURTH_QUARTER | 13 | Will the fourth quarter total in DEN Nuggets vs. POR Trail B | 57.5 | tsc-nba-den-por-2026-12-15-q4-57pt5 @0.52; tsc-nba-den-por-2026-12-15-q4-57pt5 @0.53 |
-| nba | BASKETBALL_TEAM_FOURTH_QUARTER_WINNER | WINNER/FOURTH_QUARTER | 42 | Will the DEN Nuggets win the fourth quarter vs the POR Trail |  | atc-nba-den-por-2026-12-15-q4-den (team 40) @0.48; atc-nba-den-por-2026-12-15-q4-den (team |
-| nba | BASKETBALL_TEAM_FULL_GAME_SPREAD | SPREAD/FULL_GAME | 399 | Will the DEN Nuggets cover -2.5 vs the POR Trail Blazers in  | -2.5 | asc-nba-den-por-2026-12-15-neg-2pt5 (team 40) @0.48; asc-nba-den-por-2026-12-15-neg-2pt5 ( |
-| nba | BASKETBALL_TEAM_FULL_GAME_TOTAL | TOTAL/FULL_GAME | 360 | Will the total in DEN Nuggets vs. POR Trail Blazers be more  | 234.5 | tsc-nba-den-por-2026-12-15-234pt5 @0.49; tsc-nba-den-por-2026-12-15-234pt5 @0.50 |
-| nba | BASKETBALL_TEAM_FULL_GAME_WINNER | WINNER/FULL_GAME | 110 | Who will win in the upcoming basketball event SA Spurs vs CL |  | aec-nba-sa-cle-2026-12-15 (team 33) @0.65; aec-nba-sa-cle-2026-12-15 (team 38) @0.66 |
-| nba | BASKETBALL_TEAM_SECOND_HALF_SPREAD | SPREAD/SECOND_HALF | 19 | Will the DEN Nuggets cover -0.5 vs the POR Trail Blazers in  | -0.5 | asc-nba-den-por-2026-12-15-sh-neg-0pt5 (team 40) @0.46; asc-nba-den-por-2026-12-15-sh-neg- |
-| nba | BASKETBALL_TEAM_SECOND_HALF_TOTAL | TOTAL/SECOND_HALF | 19 | Will the second half total in DEN Nuggets vs. POR Trail Blaz | 117.5 | tsc-nba-den-por-2026-12-15-sh-117pt5 @0.52; tsc-nba-den-por-2026-12-15-sh-117pt5 @0.53 |
-| nba | BASKETBALL_TEAM_SECOND_HALF_WINNER | WINNER/SECOND_HALF | 42 | Will the DEN Nuggets win the second half vs the POR Trail Bl |  | atc-nba-den-por-2026-12-15-sh-den (team 40) @0.50; atc-nba-den-por-2026-12-15-sh-den (team |
-| nba | BASKETBALL_TEAM_SECOND_QUARTER_SPREAD | SPREAD/SECOND_QUARTER | 12 | Will the DEN Nuggets cover +1.5 vs the POR Trail Blazers in  | 1.5 | asc-nba-den-por-2026-12-15-q2-pos-1pt5 (team 40) @0.58; asc-nba-den-por-2026-12-15-q2-pos- |
-| nba | BASKETBALL_TEAM_SECOND_QUARTER_TOTAL | TOTAL/SECOND_QUARTER | 13 | Will the second quarter total in DEN Nuggets vs. POR Trail B | 57.5 | tsc-nba-den-por-2026-12-15-q2-57pt5 @0.46; tsc-nba-den-por-2026-12-15-q2-57pt5 @0.47 |
-| nba | BASKETBALL_TEAM_SECOND_QUARTER_WINNER | WINNER/SECOND_QUARTER | 42 | Will the DEN Nuggets win the second quarter vs the POR Trail |  | atc-nba-den-por-2026-12-15-q2-den (team 40) @0.48; atc-nba-den-por-2026-12-15-q2-den (team |
-| nba | BASKETBALL_TEAM_THIRD_QUARTER_SPREAD | SPREAD/THIRD_QUARTER | 12 | Will the DEN Nuggets cover -2.5 vs the POR Trail Blazers in  | -2.5 | asc-nba-den-por-2026-12-15-q3-neg-2pt5 (team 40) @0.40; asc-nba-den-por-2026-12-15-q3-neg- |
-| nba | BASKETBALL_TEAM_THIRD_QUARTER_TOTAL | TOTAL/THIRD_QUARTER | 13 | Will the third quarter total in DEN Nuggets vs. POR Trail Bl | 60.5 | tsc-nba-den-por-2026-12-15-q3-60pt5 @0.48; tsc-nba-den-por-2026-12-15-q3-60pt5 @0.49 |
-| nba | BASKETBALL_TEAM_THIRD_QUARTER_WINNER | WINNER/THIRD_QUARTER | 42 | Will the DEN Nuggets win the third quarter vs the POR Trail  |  | atc-nba-den-por-2026-12-15-q3-den (team 40) @0.48; atc-nba-den-por-2026-12-15-q3-den (team |
-| nba | BASKETBALL_TEAM_TOTAL_POINTS | OTHER/UNKNOWN | 38 | Will DEN Nuggets score more than 98.5 points in DEN Nuggets  | 98.5 | tsc-nba-den-por-2026-12-15-tt-den-fg-98pt5 (team 40) @0.95; tsc-nba-den-por-2026-12-15-tt- |
-| nba | BASKETBALL_TEAM_TOTAL_POINTS_FIRST_HALF | OTHER/UNKNOWN | 22 | Will DEN Nuggets score more than 46.5 points in the first ha | 46.5 | tsc-nba-den-por-2026-12-15-tt-den-fh-46pt5 (team 40) @0.91; tsc-nba-den-por-2026-12-15-tt- |
-| nba | BASKETBALL_TEAM_TOTAL_POINTS_SECOND_HALF | OTHER/UNKNOWN | 10 | Will DEN Nuggets score more than 56.5 points in the second h | 56.5 | tsc-nba-den-por-2026-12-15-tt-den-sh-56pt5 (team 40) @0.42; tsc-nba-den-por-2026-12-15-tt- |
-| ncaab | BASKETBALL_GAME_RACE_TO_POINTS | OTHER/UNKNOWN | 310 | Will Georgetown reach 10 points before Sacred Heart? | 10 | astatc-cbb-sacred-george-2026-12-16-race10-george (team 1721) @0.70; astatc-cbb-sacred-geo |
-| ncaab | BASKETBALL_TEAM_FIRST_HALF_SPREAD | SPREAD/FIRST_HALF | 85 | Will Norfolk State cover +6.5 vs Columbia in the first half  | 6.5 | asc-cbb-norfst-colmb-2026-12-16-fh-pos-6pt5 (team 1850) @0.22; asc-cbb-norfst-colmb-2026-1 |
-| ncaab | BASKETBALL_TEAM_FIRST_HALF_TOTAL | TOTAL/FIRST_HALF | 85 | Will the first half total in Norfolk State vs. Columbia be m | 67.5 | tsc-cbb-norfst-colmb-2026-12-16-fh-67pt5 @0.27; tsc-cbb-norfst-colmb-2026-12-16-fh-67pt5 @ |
-| ncaab | BASKETBALL_TEAM_FULL_GAME_SPREAD | SPREAD/FULL_GAME | 1076 | Will West Ga. cover +31.5 vs Georgia in West Ga. vs. Georgia | 31.5 | asc-cbb-uwg-ga-2026-12-16-pos-31pt5 (team 2024) @0.54; asc-cbb-uwg-ga-2026-12-16-pos-31pt5 |
-| ncaab | BASKETBALL_TEAM_FULL_GAME_TOTAL | TOTAL/FULL_GAME | 1133 | Will the total in West Ga. vs. Georgia be more than 160.5? | 160.5 | tsc-cbb-uwg-ga-2026-12-16-160pt5 @0.50; tsc-cbb-uwg-ga-2026-12-16-160pt5 @0.52 |
-| ncaab | BASKETBALL_TEAM_FULL_GAME_WINNER | WINNER/FULL_GAME | 410 | Who will win in the upcoming basketball event Sam Houston vs |  | aec-cbb-smho-neom-2026-12-15 (team 1952) @0.79; aec-cbb-smho-neom-2026-12-15 (team 1973) @ |
-| ncaab | BASKETBALL_TEAM_TOTAL_POINTS | OTHER/UNKNOWN | 252 | Will West Ga. score more than 64.5 points in West Ga. vs. Ge | 64.5 | tsc-cbb-uwg-ga-2026-12-16-tt-uwg-fg-64pt5 (team 2024) @0.43; tsc-cbb-uwg-ga-2026-12-16-tt- |
-| nhl | HOCKEY_GAME_OVERTIME | OTHER/UNKNOWN | 4 | Will the NHL hockey game between Rangers and Flyers on 2026- | 0.5 | astatc-nhl-nyr-phi-2026-12-16-ot (team 1496) @0.20; astatc-nhl-nyr-phi-2026-12-16-ot (team |
-| nhl | HOCKEY_PLAYER_ASSISTS | OTHER/UNKNOWN | 34 | Will Adam Fox record at least 1 assists in NYR vs PHI? | 1 | astatc-nhl-nyr-phi-2026-12-16-ast-adafox-gte1 (team 1495) @0.51; astatc-nhl-nyr-phi-2026-1 |
-| nhl | HOCKEY_PLAYER_GOALS | OTHER/UNKNOWN | 148 | Will Mika Zibanejad record at least 1 goals in NYR vs PHI? | 1 | astatc-nhl-nyr-phi-2026-12-16-goals-mikzib-gte1 (team 1495) @0.27; astatc-nhl-nyr-phi-2026 |
-| nhl | HOCKEY_PLAYER_POINTS | OTHER/UNKNOWN | 45 | Will Mika Zibanejad record at least 1 points in NYR vs PHI? | 1 | astatc-nhl-nyr-phi-2026-12-16-pts-mikzib-gte1 (team 1495) @0.15; astatc-nhl-nyr-phi-2026-1 |
-| nhl | HOCKEY_TEAM_FIRST_PERIOD_SPREAD | SPREAD/FIRST_PERIOD | 8 | Will NYR Rangers cover +1.5 vs PHI Flyers in the first perio | 1.5 | asc-nhl-nyr-phi-2026-12-16-p1-pos-1pt5 (team 1495) @0.78; asc-nhl-nyr-phi-2026-12-16-p1-po |
-| nhl | HOCKEY_TEAM_FIRST_PERIOD_TOTAL | TOTAL/FIRST_PERIOD | 16 | Will NYR vs PHI have more than 1.5 goals in the first period | 1.5 | tsc-nhl-nyr-phi-2026-12-16-p1-1pt5 @0.47; tsc-nhl-nyr-phi-2026-12-16-p1-1pt5 @0.55 |
-| nhl | HOCKEY_TEAM_FIRST_PERIOD_WINNER | WINNER/FIRST_PERIOD | 12 | Will PHI Flyers win the first period of NYR vs PHI? |  | atc-nhl-nyr-phi-2026-12-16-p1-phi (team 1496) @0.40; atc-nhl-nyr-phi-2026-12-16-p1-phi (te |
-| nhl | HOCKEY_TEAM_FULL_GAME_SPREAD | SPREAD/FULL_GAME | 24 | Will the NYR Rangers cover 1.5 vs the PHI Flyers in NYR vs P | 1.5 | asc-nhl-nyr-phi-2026-12-16-pos-1pt5 (team 1495) @0.63; asc-nhl-nyr-phi-2026-12-16-pos-1pt5 |
-| nhl | HOCKEY_TEAM_FULL_GAME_TOTAL | TOTAL/FULL_GAME | 32 | Will the total in NYR vs PHI be more than 6.5? | 6.5 | tsc-nhl-nyr-phi-2026-12-16-6pt5 @0.44; tsc-nhl-nyr-phi-2026-12-16-6pt5 @0.45 |
-| nhl | HOCKEY_TEAM_FULL_GAME_WINNER | WINNER/FULL_GAME | 34 | Who will win in the upcoming hockey event WPG Jets vs STL Bl |  | aec-nhl-wpg-stl-2026-12-15 (team 1505); aec-nhl-wpg-stl-2026-12-15 (team 1503) @0.99 |
-| nhl | HOCKEY_TEAM_REGULATION_WINNER | WINNER/REGULATION | 12 | Will PHI Flyers lead after regulation of NYR vs PHI? |  | atc-nhl-nyr-phi-2026-12-16-reg-phi (team 1496) @0.36; atc-nhl-nyr-phi-2026-12-16-reg-phi ( |
-| nhl | HOCKEY_TEAM_SECOND_PERIOD_SPREAD | SPREAD/SECOND_PERIOD | 8 | Will NYR Rangers cover +1.5 vs PHI Flyers in the second peri | 1.5 | asc-nhl-nyr-phi-2026-12-16-p2-pos-1pt5 (team 1495) @0.80; asc-nhl-nyr-phi-2026-12-16-p2-po |
-| nhl | HOCKEY_TEAM_SECOND_PERIOD_TOTAL | TOTAL/SECOND_PERIOD | 16 | Will NYR vs PHI have more than 1.5 goals in the second perio | 1.5 | tsc-nhl-nyr-phi-2026-12-16-p2-1pt5 @0.53; tsc-nhl-nyr-phi-2026-12-16-p2-1pt5 @0.65 |
-| nhl | HOCKEY_TEAM_SECOND_PERIOD_WINNER | WINNER/SECOND_PERIOD | 12 | Will PHI Flyers win the second period of NYR vs PHI? |  | atc-nhl-nyr-phi-2026-12-16-p2-phi (team 1496) @0.39; atc-nhl-nyr-phi-2026-12-16-p2-phi (te |
-| nhl | HOCKEY_TEAM_THIRD_PERIOD_SPREAD | SPREAD/THIRD_PERIOD | 8 | Will NYR Rangers cover +1.5 vs PHI Flyers in the third perio | 1.5 | asc-nhl-nyr-phi-2026-12-16-p3-pos-1pt5 (team 1495) @0.72; asc-nhl-nyr-phi-2026-12-16-p3-po |
-| nhl | HOCKEY_TEAM_THIRD_PERIOD_TOTAL | TOTAL/THIRD_PERIOD | 16 | Will NYR vs PHI have more than 2.5 goals in the third period | 2.5 | tsc-nhl-nyr-phi-2026-12-16-p3-2pt5 @0.31; tsc-nhl-nyr-phi-2026-12-16-p3-2pt5 @0.46 |
-| nhl | HOCKEY_TEAM_THIRD_PERIOD_WINNER | WINNER/THIRD_PERIOD | 12 | Will PHI Flyers win the third period of NYR vs PHI? |  | atc-nhl-nyr-phi-2026-12-16-p3-phi (team 1496) @0.41; atc-nhl-nyr-phi-2026-12-16-p3-phi (te |
-| nhl | HOCKEY_TEAM_TOTAL_GOALS | OTHER/UNKNOWN | 48 | Will NYR Rangers score more than 2.5 goals in NYR vs PHI? | 2.5 | tsc-nhl-nyr-phi-2026-12-16-tt-nyr-2pt5 (team 1495) @0.52; tsc-nhl-nyr-phi-2026-12-16-tt-ny |
-| nfl | FOOTBALL_TEAM_FULL_GAME_WINNER | WINNER/FULL_GAME | 32 | Who will win in the upcoming football event San Francisco 49 |  | aec-nfl-sf-lac-2026-12-17 (team 76) @0.85; aec-nfl-sf-lac-2026-12-17 (team 65) @0.85 |
-| cs2 | ESPORTS_MAP_WINNER_1 | WINNER/MAP_1 | 26 | Will FORZE Reload win Map 1 vs Tulpar? |  | astatc-cs2-forzer-tlpr-2026-12-16-map1 (team 27383) @0.73; astatc-cs2-forzer-tlpr-2026-12- |
-| cs2 | ESPORTS_MAP_WINNER_2 | WINNER/MAP_2 | 26 | Will FORZE Reload win Map 2 vs Tulpar? |  | astatc-cs2-forzer-tlpr-2026-12-16-map2 (team 27383) @0.67; astatc-cs2-forzer-tlpr-2026-12- |
-| cs2 | ESPORTS_MATCH_WINNER | WINNER/MATCH | 53 | Who will win in the upcoming esports event Lazer Cats vs REV |  | aec-cs2-lc-rev-2026-12-16 (team 11706) @0.76; aec-cs2-lc-rev-2026-12-16 (team 25335) @0.77 |
-| cs2 | ESPORTS_SERIES_MAP_HANDICAP | SPREAD/SERIES | 13 | Will the FORZE Reload cover -1.5 vs the Tulpar in FORZE Relo | -1.5 | asc-cs2-forzer-tlpr-2026-12-16-hcap-neg-1pt5 (team 27383) @0.85; asc-cs2-forzer-tlpr-2026- |
-| cs2 | ESPORTS_SERIES_TOTAL_MAPS | TOTAL/SERIES | 13 | Will the total in FORZE Reload vs. Tulpar be more than 2.5? | 2.5 | tsc-cs2-forzer-tlpr-2026-12-16-tot-2pt5 @0.36; tsc-cs2-forzer-tlpr-2026-12-16-tot-2pt5 @0. |
+| nba | BASKETBALL_GAME_OVERTIME | OTHER/UNKNOWN | 16 | Will WAS Wizards vs. BOS Celtics go to overtime? | 0.5 | astatc-nba-was-bos-2026-12-16-ot @0.03; astatc-nba-was-bos-2026-12-16-ot @0.04 |
+| nba | BASKETBALL_GAME_RACE_TO_POINTS | OTHER/UNKNOWN | 464 | Will the SA Spurs reach 50 points before the TOR Raptors? | 50 | astatc-nba-sa-tor-2026-12-16-race50-sa (team 33) @0.46; astatc-nba-sa-tor-2026-12-16-race5 |
+| nba | BASKETBALL_GAME_WINNING_MARGIN | OTHER/UNKNOWN | 160 | Will the BOS Celtics beat the WAS Wizards by 21+ points? |  | astatc-nba-was-bos-2026-12-16-wm-bos-21p @0.28; astatc-nba-was-bos-2026-12-16-wm-bos-21p @ |
+| nba | BASKETBALL_PLAYER_ASSISTS | OTHER/UNKNOWN | 575 | Will Jayson Tatum record at least 2 assists in WAS Wizards v | 2 | astatc-nba-was-bos-2026-12-16-ast-jaytat-gte2 (team 17) @0.98; astatc-nba-was-bos-2026-12- |
+| nba | BASKETBALL_PLAYER_BLOCKS | OTHER/UNKNOWN | 258 | Will Noah Clowney record at least 1 blocks in DAL Mavericks  | 1 | astatc-nba-dal-bkn-2026-12-16-blk-noaclo-gte1 (team 22) @0.49; astatc-nba-dal-bkn-2026-12- |
+| nba | BASKETBALL_PLAYER_DOUBLE_DOUBLE | OTHER/UNKNOWN | 112 | Will Anthony Davis record a double-double in WAS Wizards vs. |  | astatc-nba-was-bos-2026-12-16-dd-antdav (team 36) @0.57; astatc-nba-was-bos-2026-12-16-dd- |
+| nba | BASKETBALL_PLAYER_POINTS | OTHER/UNKNOWN | 821 | Will Jonathan Kuminga record at least 15 points in LA Lakers | 15 | astatc-nba-lal-min-2026-12-16-pts-jonkum-gte15 (team 15) @0.49; astatc-nba-lal-min-2026-12 |
+| nba | BASKETBALL_PLAYER_POINTS_REBOUNDS_ASSISTS | OTHER/UNKNOWN | 779 | Will Kevin Huerter record at least 15 combined points, rebou | 15 | astatc-nba-pho-det-2026-12-16-pra-kevhue-gte15 (team 23) @0.50; astatc-nba-pho-det-2026-12 |
+| nba | BASKETBALL_PLAYER_REBOUNDS | OTHER/UNKNOWN | 855 | Will AJ Dybantsa record at least 2 total rebounds in WAS Wiz | 2 | astatc-nba-was-bos-2026-12-16-reb-ajdyb-gte2 (team 36) @0.98; astatc-nba-was-bos-2026-12-1 |
+| nba | BASKETBALL_PLAYER_STEALS | OTHER/UNKNOWN | 397 | Will Paul George record at least 1 steals in WAS Wizards vs. | 1 | astatc-nba-was-bos-2026-12-16-stl-paugeo-gte1 (team 17) @0.77; astatc-nba-was-bos-2026-12- |
+| nba | BASKETBALL_PLAYER_THREES | OTHER/UNKNOWN | 724 | Will Desmond Bane record at least 4 three-point field goals  | 4 | astatc-nba-cle-orl-2026-12-16-3pm-desban-gte4 (team 28) @0.50; astatc-nba-cle-orl-2026-12- |
+| nba | BASKETBALL_PLAYER_TRIPLE_DOUBLE | OTHER/UNKNOWN | 19 | Will Jayson Tatum record a triple-double in WAS Wizards vs.  |  | astatc-nba-was-bos-2026-12-16-td-jaytat (team 17) @0.07; astatc-nba-was-bos-2026-12-16-td- |
+| nba | BASKETBALL_TEAM_FIRST_HALF_SPREAD | SPREAD/FIRST_HALF | 247 | Will the WAS Wizards cover +7.5 vs the BOS Celtics in the fi | 7.5 | asc-nba-was-bos-2026-12-16-fh-pos-7pt5 (team 36) @0.51; asc-nba-was-bos-2026-12-16-fh-pos- |
+| nba | BASKETBALL_TEAM_FIRST_HALF_TOTAL | TOTAL/FIRST_HALF | 221 | Will the first half total in WAS Wizards vs. BOS Celtics be  | 112.5 | tsc-nba-was-bos-2026-12-16-fh-112pt5 @0.51; tsc-nba-was-bos-2026-12-16-fh-112pt5 @0.52 |
+| nba | BASKETBALL_TEAM_FIRST_HALF_WINNER | WINNER/FIRST_HALF | 48 | Will the BOS Celtics win the first half vs the WAS Wizards? |  | atc-nba-was-bos-2026-12-16-fh-bos (team 17) @0.73; atc-nba-was-bos-2026-12-16-fh-bos (team |
+| nba | BASKETBALL_TEAM_FIRST_QUARTER_SPREAD | SPREAD/FIRST_QUARTER | 130 | Will the WAS Wizards cover +4.5 vs the BOS Celtics in the fi | 4.5 | asc-nba-was-bos-2026-12-16-q1-pos-4pt5 (team 36) @0.51; asc-nba-was-bos-2026-12-16-q1-pos- |
+| nba | BASKETBALL_TEAM_FIRST_QUARTER_TOTAL | TOTAL/FIRST_QUARTER | 169 | Will the first quarter total in WAS Wizards vs. BOS Celtics  | 56.5 | tsc-nba-was-bos-2026-12-16-q1-56pt5 @0.50; tsc-nba-was-bos-2026-12-16-q1-56pt5 @0.51 |
+| nba | BASKETBALL_TEAM_FIRST_QUARTER_WINNER | WINNER/FIRST_QUARTER | 48 | Will the BOS Celtics win the first quarter vs the WAS Wizard |  | atc-nba-was-bos-2026-12-16-q1-bos (team 17) @0.66; atc-nba-was-bos-2026-12-16-q1-bos (team |
+| nba | BASKETBALL_TEAM_FOURTH_QUARTER_SPREAD | SPREAD/FOURTH_QUARTER | 156 | Will the WAS Wizards cover +1.5 vs the BOS Celtics in the fo | 1.5 | asc-nba-was-bos-2026-12-16-q4-pos-1pt5 (team 36) @0.45; asc-nba-was-bos-2026-12-16-q4-pos- |
+| nba | BASKETBALL_TEAM_FOURTH_QUARTER_TOTAL | TOTAL/FOURTH_QUARTER | 169 | Will the fourth quarter total in WAS Wizards vs. BOS Celtics | 51.5 | tsc-nba-was-bos-2026-12-16-q4-51pt5 @0.49; tsc-nba-was-bos-2026-12-16-q4-51pt5 @0.50 |
+| nba | BASKETBALL_TEAM_FOURTH_QUARTER_WINNER | WINNER/FOURTH_QUARTER | 48 | Will the BOS Celtics win the fourth quarter vs the WAS Wizar |  | atc-nba-was-bos-2026-12-16-q4-bos (team 17) @0.53; atc-nba-was-bos-2026-12-16-q4-bos (team |
+| nba | BASKETBALL_TEAM_FULL_GAME_SPREAD | SPREAD/FULL_GAME | 432 | Will the WAS Wizards cover 11.5 vs the BOS Celtics in WAS Wi | 11.5 | asc-nba-was-bos-2026-12-16-pos-11pt5 (team 36) @0.49; asc-nba-was-bos-2026-12-16-pos-11pt5 |
+| nba | BASKETBALL_TEAM_FULL_GAME_TOTAL | TOTAL/FULL_GAME | 399 | Will the total in WAS Wizards vs. BOS Celtics be more than 2 | 218.5 | tsc-nba-was-bos-2026-12-16-218pt5 @0.49; tsc-nba-was-bos-2026-12-16-218pt5 @0.50 |
+| nba | BASKETBALL_TEAM_FULL_GAME_WINNER | WINNER/FULL_GAME | 114 | Who will win in the upcoming basketball event WAS Wizards vs |  | aec-nba-was-bos-2026-12-16 (team 36) @0.17; aec-nba-was-bos-2026-12-16 (team 17) @0.18 |
+| nba | BASKETBALL_TEAM_SECOND_HALF_SPREAD | SPREAD/SECOND_HALF | 247 | Will the WAS Wizards cover +5.5 vs the BOS Celtics in the se | 5.5 | asc-nba-was-bos-2026-12-16-sh-pos-5pt5 (team 36) @0.48; asc-nba-was-bos-2026-12-16-sh-pos- |
+| nba | BASKETBALL_TEAM_SECOND_HALF_TOTAL | TOTAL/SECOND_HALF | 247 | Will the second half total in WAS Wizards vs. BOS Celtics be | 105.5 | tsc-nba-was-bos-2026-12-16-sh-105pt5 @0.50; tsc-nba-was-bos-2026-12-16-sh-105pt5 @0.51 |
+| nba | BASKETBALL_TEAM_SECOND_HALF_WINNER | WINNER/SECOND_HALF | 48 | Will the BOS Celtics win the second half vs the WAS Wizards? |  | atc-nba-was-bos-2026-12-16-sh-bos (team 17) @0.63; atc-nba-was-bos-2026-12-16-sh-bos (team |
+| nba | BASKETBALL_TEAM_SECOND_QUARTER_SPREAD | SPREAD/SECOND_QUARTER | 156 | Will the WAS Wizards cover +3.5 vs the BOS Celtics in the se | 3.5 | asc-nba-was-bos-2026-12-16-q2-pos-3pt5 (team 36) @0.49; asc-nba-was-bos-2026-12-16-q2-pos- |
+| nba | BASKETBALL_TEAM_SECOND_QUARTER_TOTAL | TOTAL/SECOND_QUARTER | 169 | Will the second quarter total in WAS Wizards vs. BOS Celtics | 55.5 | tsc-nba-was-bos-2026-12-16-q2-55pt5 @0.49; tsc-nba-was-bos-2026-12-16-q2-55pt5 @0.50 |
+| nba | BASKETBALL_TEAM_SECOND_QUARTER_WINNER | WINNER/SECOND_QUARTER | 48 | Will the BOS Celtics win the second quarter vs the WAS Wizar |  | atc-nba-was-bos-2026-12-16-q2-bos (team 17) @0.63; atc-nba-was-bos-2026-12-16-q2-bos (team |
+| nba | BASKETBALL_TEAM_THIRD_QUARTER_SPREAD | SPREAD/THIRD_QUARTER | 156 | Will the WAS Wizards cover +1.5 vs the BOS Celtics in the th | 1.5 | asc-nba-was-bos-2026-12-16-q3-pos-1pt5 (team 36) @0.46; asc-nba-was-bos-2026-12-16-q3-pos- |
+| nba | BASKETBALL_TEAM_THIRD_QUARTER_TOTAL | TOTAL/THIRD_QUARTER | 169 | Will the third quarter total in WAS Wizards vs. BOS Celtics  | 53.5 | tsc-nba-was-bos-2026-12-16-q3-53pt5 @0.51; tsc-nba-was-bos-2026-12-16-q3-53pt5 @0.52 |
+| nba | BASKETBALL_TEAM_THIRD_QUARTER_WINNER | WINNER/THIRD_QUARTER | 48 | Will the BOS Celtics win the third quarter vs the WAS Wizard |  | atc-nba-was-bos-2026-12-16-q3-bos (team 17) @0.60; atc-nba-was-bos-2026-12-16-q3-bos (team |
+| nba | BASKETBALL_TEAM_TOTAL_POINTS | OTHER/UNKNOWN | 494 | Will WAS Wizards score more than 84.5 points in WAS Wizards  | 84.5 | tsc-nba-was-bos-2026-12-16-tt-was-fg-84pt5 (team 36) @0.94; tsc-nba-was-bos-2026-12-16-tt- |
+| nba | BASKETBALL_TEAM_TOTAL_POINTS_FIRST_HALF | OTHER/UNKNOWN | 286 | Will WAS Wizards score more than 52.5 points in the first ha | 52.5 | tsc-nba-was-bos-2026-12-16-tt-was-fh-52pt5 (team 36) @0.49; tsc-nba-was-bos-2026-12-16-tt- |
+| nba | BASKETBALL_TEAM_TOTAL_POINTS_SECOND_HALF | OTHER/UNKNOWN | 130 | Will SAC Kings score more than 54.5 points in the second hal | 54.5 | tsc-nba-sac-okc-2026-12-16-tt-sac-sh-54pt5 (team 32) @0.40; tsc-nba-sac-okc-2026-12-16-tt- |
+| ncaab | BASKETBALL_GAME_RACE_TO_POINTS | OTHER/UNKNOWN | 420 | Will Georgetown reach 10 points before Sacred Heart? | 10 | astatc-cbb-sacred-george-2026-12-16-race10-george (team 1721) @0.70; astatc-cbb-sacred-geo |
+| ncaab | BASKETBALL_TEAM_FIRST_HALF_SPREAD | SPREAD/FIRST_HALF | 215 | Will West Ga. cover +16.5 vs Georgia in the first half of We | 16.5 | asc-cbb-uwg-ga-2026-12-16-fh-pos-16pt5 (team 2024) @0.49; asc-cbb-uwg-ga-2026-12-16-fh-pos |
+| ncaab | BASKETBALL_TEAM_FIRST_HALF_TOTAL | TOTAL/FIRST_HALF | 215 | Will the first half total in West Ga. vs. Georgia be more th | 77.5 | tsc-cbb-uwg-ga-2026-12-16-fh-77pt5 @0.46; tsc-cbb-uwg-ga-2026-12-16-fh-77pt5 @0.50 |
+| ncaab | BASKETBALL_TEAM_FULL_GAME_SPREAD | SPREAD/FULL_GAME | 1136 | Will West Ga. cover +27.5 vs Georgia in West Ga. vs. Georgia | 27.5 | asc-cbb-uwg-ga-2026-12-16-pos-27pt5 (team 2024) @0.48; asc-cbb-uwg-ga-2026-12-16-pos-27pt5 |
+| ncaab | BASKETBALL_TEAM_FULL_GAME_TOTAL | TOTAL/FULL_GAME | 1189 | Will the total in West Georgia vs. Georgia be more than 161. | 161.5 | tsc-cbb-uwg-ga-2026-12-16-161pt5 @0.50; tsc-cbb-uwg-ga-2026-12-16-161pt5 @0.52 |
+| ncaab | BASKETBALL_TEAM_FULL_GAME_WINNER | WINNER/FULL_GAME | 444 | Who will win in the upcoming basketball event West Georgia v |  | aec-cbb-uwg-ga-2026-12-16 (team 2024) @0.01; aec-cbb-uwg-ga-2026-12-16 (team 1929) |
+| ncaab | BASKETBALL_TEAM_TOTAL_POINTS | OTHER/UNKNOWN | 252 | Will Georgia score more than 95.5 points in West Ga. vs. Geo | 95.5 | tsc-cbb-uwg-ga-2026-12-16-tt-ga-fg-95pt5 (team 1929) @0.46; tsc-cbb-uwg-ga-2026-12-16-tt-g |
+| nhl | HOCKEY_GAME_OVERTIME | OTHER/UNKNOWN | 12 | Will the NHL hockey game between Rangers and Flyers on 2026- | 0.5 | astatc-nhl-nyr-phi-2026-12-16-ot (team 1496) @0.22; astatc-nhl-nyr-phi-2026-12-16-ot (team |
+| nhl | HOCKEY_PLAYER_ASSISTS | OTHER/UNKNOWN | 128 | Will Adam Fox record at least 1 assists in NYR vs PHI? | 1 | astatc-nhl-nyr-phi-2026-12-16-ast-adafox-gte1 (team 1495) @0.48; astatc-nhl-nyr-phi-2026-1 |
+| nhl | HOCKEY_PLAYER_GOALS | OTHER/UNKNOWN | 155 | Will Matvei Michkov record at least 1 goals in NYR vs PHI? | 1 | astatc-nhl-nyr-phi-2026-12-16-goals-matmic-gte1 (team 1496) @0.31; astatc-nhl-nyr-phi-2026 |
+| nhl | HOCKEY_PLAYER_POINTS | OTHER/UNKNOWN | 166 | Will Filip Hronek record at least 1 points in VAN vs ANA? | 1 | astatc-nhl-van-ana-2026-12-16-pts-filhro-gte1 (team 1511) @0.50; astatc-nhl-van-ana-2026-1 |
+| nhl | HOCKEY_TEAM_FIRST_PERIOD_SPREAD | SPREAD/FIRST_PERIOD | 24 | Will NYR Rangers cover +1.5 vs PHI Flyers in the first perio | 1.5 | asc-nhl-nyr-phi-2026-12-16-p1-pos-1pt5 (team 1495) @0.87; asc-nhl-nyr-phi-2026-12-16-p1-po |
+| nhl | HOCKEY_TEAM_FIRST_PERIOD_TOTAL | TOTAL/FIRST_PERIOD | 48 | Will NYR vs PHI have more than 1.5 goals in the first period | 1.5 | tsc-nhl-nyr-phi-2026-12-16-p1-1pt5 @0.53; tsc-nhl-nyr-phi-2026-12-16-p1-1pt5 @0.54 |
+| nhl | HOCKEY_TEAM_FIRST_PERIOD_WINNER | WINNER/FIRST_PERIOD | 36 | Will PHI Flyers win the first period of NYR vs PHI? |  | atc-nhl-nyr-phi-2026-12-16-p1-phi (team 1496) @0.36; atc-nhl-nyr-phi-2026-12-16-p1-phi (te |
+| nhl | HOCKEY_TEAM_FULL_GAME_SPREAD | SPREAD/FULL_GAME | 72 | Will the NYR Rangers cover 1.5 vs the PHI Flyers in NYR vs P | 1.5 | asc-nhl-nyr-phi-2026-12-16-pos-1pt5 (team 1495) @0.63; asc-nhl-nyr-phi-2026-12-16-pos-1pt5 |
+| nhl | HOCKEY_TEAM_FULL_GAME_TOTAL | TOTAL/FULL_GAME | 96 | Will the total in NYR vs PHI be more than 5.5? | 5.5 | tsc-nhl-nyr-phi-2026-12-16-5pt5 @0.55; tsc-nhl-nyr-phi-2026-12-16-5pt5 @0.56 |
+| nhl | HOCKEY_TEAM_FULL_GAME_WINNER | WINNER/FULL_GAME | 38 | Who will win in the upcoming hockey event NYR Rangers vs PHI |  | aec-nhl-nyr-phi-2026-12-16 (team 1495) @0.40; aec-nhl-nyr-phi-2026-12-16 (team 1496) @0.41 |
+| nhl | HOCKEY_TEAM_REGULATION_WINNER | WINNER/REGULATION | 36 | Will PHI Flyers lead after regulation of NYR vs PHI? |  | atc-nhl-nyr-phi-2026-12-16-reg-phi (team 1496) @0.44; atc-nhl-nyr-phi-2026-12-16-reg-phi ( |
+| nhl | HOCKEY_TEAM_SAVES | OTHER/UNKNOWN | 25 | Will NYR Rangers record 21 or more saves in NYR vs PHI? | 21 | astatc-nhl-nyr-phi-2026-12-16-saves-nyr-gte21 (team 1495) @0.89; astatc-nhl-nyr-phi-2026-1 |
+| nhl | HOCKEY_TEAM_SECOND_PERIOD_SPREAD | SPREAD/SECOND_PERIOD | 24 | Will NYR Rangers cover +1.5 vs PHI Flyers in the second peri | 1.5 | asc-nhl-nyr-phi-2026-12-16-p2-pos-1pt5 (team 1495) @0.83; asc-nhl-nyr-phi-2026-12-16-p2-po |
+| nhl | HOCKEY_TEAM_SECOND_PERIOD_TOTAL | TOTAL/SECOND_PERIOD | 48 | Will NYR vs PHI have more than 1.5 goals in the second perio | 1.5 | tsc-nhl-nyr-phi-2026-12-16-p2-1pt5 @0.62; tsc-nhl-nyr-phi-2026-12-16-p2-1pt5 @0.63 |
+| nhl | HOCKEY_TEAM_SECOND_PERIOD_WINNER | WINNER/SECOND_PERIOD | 36 | Will PHI Flyers win the second period of NYR vs PHI? |  | atc-nhl-nyr-phi-2026-12-16-p2-phi (team 1496) @0.40; atc-nhl-nyr-phi-2026-12-16-p2-phi (te |
+| nhl | HOCKEY_TEAM_THIRD_PERIOD_SPREAD | SPREAD/THIRD_PERIOD | 24 | Will NYR Rangers cover +1.5 vs PHI Flyers in the third perio | 1.5 | asc-nhl-nyr-phi-2026-12-16-p3-pos-1pt5 (team 1495) @0.79; asc-nhl-nyr-phi-2026-12-16-p3-po |
+| nhl | HOCKEY_TEAM_THIRD_PERIOD_TOTAL | TOTAL/THIRD_PERIOD | 48 | Will NYR vs PHI have more than 2.5 goals in the third period | 2.5 | tsc-nhl-nyr-phi-2026-12-16-p3-2pt5 @0.36; tsc-nhl-nyr-phi-2026-12-16-p3-2pt5 @0.37 |
+| nhl | HOCKEY_TEAM_THIRD_PERIOD_WINNER | WINNER/THIRD_PERIOD | 36 | Will PHI Flyers win the third period of NYR vs PHI? |  | atc-nhl-nyr-phi-2026-12-16-p3-phi (team 1496) @0.42; atc-nhl-nyr-phi-2026-12-16-p3-phi (te |
+| nhl | HOCKEY_TEAM_TOTAL_GOALS | OTHER/UNKNOWN | 144 | Will SJS Sharks score more than 2.5 goals in SJS vs VGK? | 2.5 | tsc-nhl-sj-veg-2026-12-16-tt-sj-2pt5 (team 1510) @0.51; tsc-nhl-sj-veg-2026-12-16-tt-sj-2p |
+| nfl | FOOTBALL_GAME_DOUBLE_RESULT | OTHER/UNKNOWN | 9 | Halftime / Full Time: SF 1H / SF Game |  | astatc-nfl-sf-lac-2026-12-17-htft-away-away @0.65; astatc-nfl-sf-lac-2026-12-17-htft-away- |
+| nfl | FOOTBALL_GAME_EXACT_MARGIN | OTHER/UNKNOWN | 7 | Exact Margin of Victory: SF 49ers by 15+ |  | astatc-nfl-sf-lac-2026-12-17-margin-long-15-plus @0.36; astatc-nfl-sf-lac-2026-12-17-margi |
+| nfl | FOOTBALL_GAME_FIRST_HALF_TOTAL | TOTAL/FIRST_HALF | 11 | Will the total in SF 49ers vs. LA Chargers be more than 25.5 | 25.5 | tsc-nfl-sf-lac-2026-12-17-1h-25pt5 @0.49; tsc-nfl-sf-lac-2026-12-17-1h-25pt5 @0.50 |
+| nfl | FOOTBALL_GAME_FIRST_QUARTER_TOTAL | TOTAL/FIRST_QUARTER | 15 | Will the total in SF 49ers vs. LA Chargers be more than 9.5? | 9.5 | tsc-nfl-sf-lac-2026-12-17-1q-9pt5 @0.53; tsc-nfl-sf-lac-2026-12-17-1q-9pt5 @0.56 |
+| nfl | FOOTBALL_GAME_FIRST_SCORE | OTHER/UNKNOWN | 3 | First Team to Score Points: San Francisco 49ers |  | astatc-nfl-sf-lac-2026-12-17-fs-sf (team 76) @0.42; astatc-nfl-sf-lac-2026-12-17-fs-sf (te |
+| nfl | FOOTBALL_GAME_FIRST_TOUCHDOWN | OTHER/UNKNOWN | 3 | First Team to Score a Touchdown: San Francisco 49ers |  | astatc-nfl-sf-lac-2026-12-17-ftd-sf (team 76) @0.63; astatc-nfl-sf-lac-2026-12-17-ftd-sf ( |
+| nfl | FOOTBALL_GAME_FOURTH_QUARTER_TOTAL | TOTAL/FOURTH_QUARTER | 15 | Will the total in SF 49ers vs. LA Chargers be more than 13.5 | 13.5 | tsc-nfl-sf-lac-2026-12-17-4q-13pt5 @0.50; tsc-nfl-sf-lac-2026-12-17-4q-13pt5 @0.53 |
+| nfl | FOOTBALL_GAME_OVERTIME | OTHER/UNKNOWN | 1 | Overtime?: Over 0.5 | 0.5 | astatc-nfl-sf-lac-2026-12-17-ot-0pt5 @0.03; astatc-nfl-sf-lac-2026-12-17-ot-0pt5 @0.06 |
+| nfl | FOOTBALL_GAME_RACE_TO_POINTS | OTHER/UNKNOWN | 15 | Race to 14 Points: San Francisco 49ers | 14 | astatc-nfl-sf-lac-2026-12-17-race14-sf (team 76) @0.74; astatc-nfl-sf-lac-2026-12-17-race1 |
+| nfl | FOOTBALL_GAME_SAFETY | OTHER/UNKNOWN | 1 | Will there be a Safety?: Over 0.5 | 0.5 | astatc-nfl-sf-lac-2026-12-17-safety-0pt5 @0.06; astatc-nfl-sf-lac-2026-12-17-safety-0pt5 @ |
+| nfl | FOOTBALL_GAME_SECOND_HALF_TOTAL | TOTAL/SECOND_HALF | 11 | Will the total in SF 49ers vs. LA Chargers be more than 24.5 | 24.5 | tsc-nfl-sf-lac-2026-12-17-2h-24pt5 @0.48; tsc-nfl-sf-lac-2026-12-17-2h-24pt5 @0.50 |
+| nfl | FOOTBALL_GAME_SECOND_QUARTER_TOTAL | TOTAL/SECOND_QUARTER | 15 | Will the total in SF 49ers vs. LA Chargers be more than 15.5 | 15.5 | tsc-nfl-sf-lac-2026-12-17-2q-15pt5 @0.49; tsc-nfl-sf-lac-2026-12-17-2q-15pt5 @0.51 |
+| nfl | FOOTBALL_GAME_THIRD_QUARTER_TOTAL | TOTAL/THIRD_QUARTER | 15 | Will the total in SF 49ers vs. LA Chargers be more than 10.5 | 10.5 | tsc-nfl-sf-lac-2026-12-17-3q-10pt5 @0.43; tsc-nfl-sf-lac-2026-12-17-3q-10pt5 @0.46 |
+| nfl | FOOTBALL_GAME_TOTAL_DEFENSIVE_SPECIAL_TEAMS_TOUCHDOWNS | OTHER/UNKNOWN | 1 | Total Defensive/Special Teams Touchdowns: Over 0.5 | 0.5 | astatc-nfl-sf-lac-2026-12-17-dstd-0pt5 @0.20; astatc-nfl-sf-lac-2026-12-17-dstd-0pt5 @0.26 |
+| nfl | FOOTBALL_GAME_TOTAL_TWO_POINT_CONVERSIONS | OTHER/UNKNOWN | 1 | Total Successful Two-Point Conversions: Over 0.5 | 0.5 | astatc-nfl-sf-lac-2026-12-17-2pc-0pt5 @0.07; astatc-nfl-sf-lac-2026-12-17-2pc-0pt5 @0.35 |
+| nfl | FOOTBALL_PLAYER_FANTASY_POINTS_PPR | OTHER/UNKNOWN | 8 | Will Charlie Kolar record 3+ fantasy points (PPR scoring)? | 3 | astatc-nfl-sf-lac-2026-12-17-fpts-chakol-gte3 (team 65) @0.49; astatc-nfl-sf-lac-2026-12-1 |
+| nfl | FOOTBALL_PLAYER_FIRST_TOUCHDOWN | OTHER/UNKNOWN | 19 | Will Brayden Willis score the first touchdown? |  | astatc-nfl-sf-lac-2026-12-17-firsttd-braywil (team 76) @0.01; astatc-nfl-sf-lac-2026-12-17 |
+| nfl | FOOTBALL_PLAYER_INTERCEPTIONS_THROWN | OTHER/UNKNOWN | 4 | Will Brock Purdy throw 1+ interceptions? | 1 | astatc-nfl-sf-lac-2026-12-17-int-bropur-gte1 (team 76) @0.41; astatc-nfl-sf-lac-2026-12-17 |
+| nfl | FOOTBALL_PLAYER_LONGEST_RECEPTION | OTHER/UNKNOWN | 2 | Will George Kittle record 25+ longest reception? | 25 | astatc-nfl-sf-lac-2026-12-17-lrec-geokit-gte25 (team 76) @0.14; astatc-nfl-sf-lac-2026-12- |
+| nfl | FOOTBALL_PLAYER_MOST_PASSING_YARDS | OTHER/UNKNOWN | 2 | Will Brock Purdy record the most passing yards? |  | astatc-nfl-sf-lac-2026-12-17-mpyd-bropur (team 76) @0.02; astatc-nfl-sf-lac-2026-12-17-mpy |
+| nfl | FOOTBALL_PLAYER_PASSING_ATTEMPTS | OTHER/UNKNOWN | 6 | Will Brock Purdy record 28+ passing attempts? | 28 | astatc-nfl-sf-lac-2026-12-17-patt-bropur-gte28 (team 76) @0.42; astatc-nfl-sf-lac-2026-12- |
+| nfl | FOOTBALL_PLAYER_PASSING_COMPLETIONS | OTHER/UNKNOWN | 6 | Will Brock Purdy record 20+ passing completions? | 20 | astatc-nfl-sf-lac-2026-12-17-pcmp-bropur-gte20 (team 76) @0.46; astatc-nfl-sf-lac-2026-12- |
+| nfl | FOOTBALL_PLAYER_PASSING_TOUCHDOWNS | OTHER/UNKNOWN | 8 | Will Brock Purdy record 1+ passing touchdowns? | 1 | astatc-nfl-sf-lac-2026-12-17-ptd-bropur-gte1 (team 76) @0.89; astatc-nfl-sf-lac-2026-12-17 |
+| nfl | FOOTBALL_PLAYER_PASSING_YARDS | OTHER/UNKNOWN | 18 | Will Brock Purdy record 150+ passing yards? | 150 | astatc-nfl-sf-lac-2026-12-17-pyd-bropur-gte150 (team 76) @0.84; astatc-nfl-sf-lac-2026-12- |
+| nfl | FOOTBALL_PLAYER_RECEIVING_YARDS | OTHER/UNKNOWN | 46 | Will Charlie Kolar record 10+ receiving yards? | 10 | astatc-nfl-sf-lac-2026-12-17-recyd-chakol-gte10 (team 65) @0.40; astatc-nfl-sf-lac-2026-12 |
+| nfl | FOOTBALL_PLAYER_RECEPTIONS | OTHER/UNKNOWN | 29 | Will Charlie Kolar record 1+ receptions? | 1 | astatc-nfl-sf-lac-2026-12-17-rec-chakol-gte1 (team 65) @0.14; astatc-nfl-sf-lac-2026-12-17 |
+| nfl | FOOTBALL_PLAYER_RUSHING_ATTEMPTS | OTHER/UNKNOWN | 6 | Will Christian McCaffrey record 12+ rushing attempts? | 12 | astatc-nfl-sf-lac-2026-12-17-ratt-chrmcc-gte12 (team 76) @0.73; astatc-nfl-sf-lac-2026-12- |
+| nfl | FOOTBALL_PLAYER_RUSHING_YARDS | OTHER/UNKNOWN | 45 | Will Brock Purdy record 10+ rushing yards? | 10 | astatc-nfl-sf-lac-2026-12-17-ryd-bropur-gte10 (team 76) @0.72; astatc-nfl-sf-lac-2026-12-1 |
+| nfl | FOOTBALL_PLAYER_SCRIMMAGE_YARDS | OTHER/UNKNOWN | 3 | Will Christian McCaffrey record 100+ scrimmage yards? | 100 | astatc-nfl-sf-lac-2026-12-17-scrim-chrmcc-gte100 (team 76) @0.52; astatc-nfl-sf-lac-2026-1 |
+| nfl | FOOTBALL_PLAYER_TEAM_FIRST_TOUCHDOWN | OTHER/UNKNOWN | 20 | Will Charlie Kolar score the first Los Angeles Chargers touc |  | astatc-nfl-sf-lac-2026-12-17-tftd-lac-chakol (team 65) @0.06; astatc-nfl-sf-lac-2026-12-17 |
+| nfl | FOOTBALL_PLAYER_TOUCHDOWNS | OTHER/UNKNOWN | 36 | Will Brayden Willis record 1+ touchdowns? | 1 | astatc-nfl-sf-lac-2026-12-17-td-braywil-gte1 (team 76) @0.03; astatc-nfl-sf-lac-2026-12-17 |
+| nfl | FOOTBALL_TEAM_FIRST_HALF_SPREAD | SPREAD/FIRST_HALF | 31 | Will the San Francisco 49ers cover -7.5 vs the Los Angeles C | -7.5 | asc-nfl-sf-lac-2026-12-17-1h-neg-7pt5 (team 76) @0.46; asc-nfl-sf-lac-2026-12-17-1h-neg-7p |
+| nfl | FOOTBALL_TEAM_FIRST_HALF_TOTAL | TEAM_TOTAL/FIRST_HALF | 16 | Will the total in SF 49ers vs. LA Chargers be more than 9.5? | 9.5 | tsc-nfl-sf-lac-2026-12-17-tt1h-lac-9pt5 (team 65) @0.49; tsc-nfl-sf-lac-2026-12-17-tt1h-la |
+| nfl | FOOTBALL_TEAM_FIRST_HALF_WINNER | WINNER/FIRST_HALF | 3 | Will San Francisco 49ers win the first half? |  | atc-nfl-sf-lac-2026-12-17-winner-1h-sf (team 76) @0.72; atc-nfl-sf-lac-2026-12-17-winner-1 |
+| nfl | FOOTBALL_TEAM_FIRST_QUARTER_SPREAD | SPREAD/FIRST_QUARTER | 5 | Will the San Francisco 49ers cover -3.5 vs the Los Angeles C | -3.5 | asc-nfl-sf-lac-2026-12-17-1q-neg-3pt5 (team 76) @0.46; asc-nfl-sf-lac-2026-12-17-1q-neg-3p |
+| nfl | FOOTBALL_TEAM_FIRST_QUARTER_WINNER | WINNER/FIRST_QUARTER | 3 | Will San Francisco 49ers win the first quarter? |  | atc-nfl-sf-lac-2026-12-17-winner-1q-sf (team 76) @0.56; atc-nfl-sf-lac-2026-12-17-winner-1 |
+| nfl | FOOTBALL_TEAM_FOURTH_QUARTER_SPREAD | SPREAD/FOURTH_QUARTER | 5 | Will the San Francisco 49ers cover -2.5 vs the Los Angeles C | -2.5 | asc-nfl-sf-lac-2026-12-17-4q-neg-2pt5 (team 76) @0.48; asc-nfl-sf-lac-2026-12-17-4q-neg-2p |
+| nfl | FOOTBALL_TEAM_FOURTH_QUARTER_WINNER | WINNER/FOURTH_QUARTER | 3 | Will San Francisco 49ers win the fourth quarter? |  | atc-nfl-sf-lac-2026-12-17-winner-4q-sf (team 76) @0.53; atc-nfl-sf-lac-2026-12-17-winner-4 |
+| nfl | FOOTBALL_TEAM_FULL_GAME_SPREAD | SPREAD/FULL_GAME | 41 | Will the San Francisco 49ers cover -10.5 vs the Los Angeles  | -10.5 | asc-nfl-sf-lac-2026-12-17-neg-10pt5 (team 76) @0.51; asc-nfl-sf-lac-2026-12-17-neg-10pt5 ( |
+| nfl | FOOTBALL_TEAM_FULL_GAME_TOTAL | TOTAL/FULL_GAME | 29 | Will the total in SF 49ers vs. LA Chargers be more than 50.5 | 50.5 | tsc-nfl-sf-lac-2026-12-17-total-50pt5 @0.51; tsc-nfl-sf-lac-2026-12-17-total-50pt5 @0.51 |
+| nfl | FOOTBALL_TEAM_FULL_GAME_WINNER | WINNER/FULL_GAME | 32 | Who will win in the upcoming football event San Francisco 49 |  | aec-nfl-sf-lac-2026-12-17 (team 76) @0.84; aec-nfl-sf-lac-2026-12-17 (team 65) @0.84 |
+| nfl | FOOTBALL_TEAM_POINTS_FULL_GAME_TOTAL | TEAM_TOTAL/FULL_GAME | 34 | Will the total in SF 49ers vs. LA Chargers be more than 19.5 | 19.5 | tsc-nfl-sf-lac-2026-12-17-tt-lac-19pt5 (team 65) @0.50; tsc-nfl-sf-lac-2026-12-17-tt-lac-1 |
+| nfl | FOOTBALL_TEAM_SECOND_HALF_SPREAD | SPREAD/SECOND_HALF | 31 | Will the San Francisco 49ers cover -4.5 vs the Los Angeles C | -4.5 | asc-nfl-sf-lac-2026-12-17-2h-neg-4pt5 (team 76) @0.50; asc-nfl-sf-lac-2026-12-17-2h-neg-4p |
+| nfl | FOOTBALL_TEAM_SECOND_HALF_TOTAL | TEAM_TOTAL/SECOND_HALF | 16 | Will the total in SF 49ers vs. LA Chargers be more than 9.5? | 9.5 | tsc-nfl-sf-lac-2026-12-17-tt2h-lac-9pt5 (team 65) @0.41; tsc-nfl-sf-lac-2026-12-17-tt2h-la |
+| nfl | FOOTBALL_TEAM_SECOND_HALF_WINNER | WINNER/SECOND_HALF | 3 | Will San Francisco 49ers win the second half? |  | atc-nfl-sf-lac-2026-12-17-winner-2h-sf (team 76) @0.65; atc-nfl-sf-lac-2026-12-17-winner-2 |
+| nfl | FOOTBALL_TEAM_SECOND_QUARTER_SPREAD | SPREAD/SECOND_QUARTER | 5 | Will the San Francisco 49ers cover -3.5 vs the Los Angeles C | -3.5 | asc-nfl-sf-lac-2026-12-17-2q-neg-3pt5 (team 76) @0.52; asc-nfl-sf-lac-2026-12-17-2q-neg-3p |
+| nfl | FOOTBALL_TEAM_SECOND_QUARTER_WINNER | WINNER/SECOND_QUARTER | 3 | Will San Francisco 49ers win the second quarter? |  | atc-nfl-sf-lac-2026-12-17-winner-2q-sf (team 76) @0.64; atc-nfl-sf-lac-2026-12-17-winner-2 |
+| nfl | FOOTBALL_TEAM_THIRD_QUARTER_SPREAD | SPREAD/THIRD_QUARTER | 5 | Will the San Francisco 49ers cover -2.5 vs the Los Angeles C | -2.5 | asc-nfl-sf-lac-2026-12-17-3q-neg-2pt5 (team 76) @0.52; asc-nfl-sf-lac-2026-12-17-3q-neg-2p |
+| nfl | FOOTBALL_TEAM_THIRD_QUARTER_WINNER | WINNER/THIRD_QUARTER | 3 | Will San Francisco 49ers win the third quarter? |  | atc-nfl-sf-lac-2026-12-17-winner-3q-sf (team 76) @0.55; atc-nfl-sf-lac-2026-12-17-winner-3 |
+| nfl | FOOTBALL_TEAM_TOTAL_FIELD_GOALS_MADE | OTHER/UNKNOWN | 6 | Team Total Field Goals Made: Over 0.5 | 0.5 | astatc-nfl-sf-lac-2026-12-17-tfg-lac-0pt5 (team 65) @0.74; astatc-nfl-sf-lac-2026-12-17-tf |
+| nfl | FOOTBALL_TEAM_TOTAL_OFFENSIVE_YARDS | OTHER/UNKNOWN | 6 | Team Total Offensive Yards: Over 250.5 | 250.5 | astatc-nfl-sf-lac-2026-12-17-toyd-lac-250pt5 (team 65) @0.58; astatc-nfl-sf-lac-2026-12-17 |
+| nfl | FOOTBALL_TEAM_TOTAL_TOUCHDOWNS | OTHER/UNKNOWN | 6 | Team Total Touchdowns: Over 0.5 | 0.5 | astatc-nfl-sf-lac-2026-12-17-ttds-lac-0pt5 (team 65) @0.74; astatc-nfl-sf-lac-2026-12-17-t |
+| cs2 | ESPORTS_MAP_WINNER_1 | WINNER/MAP_1 | 22 | Will MASQ win Map 1 vs 1wing Lab? |  | astatc-cs2-masq-wli-2026-12-15-map1 (team 11817) @0.26; astatc-cs2-masq-wli-2026-12-15-map |
+| cs2 | ESPORTS_MAP_WINNER_2 | WINNER/MAP_2 | 22 | Will MASQ win Map 2 vs 1wing Lab? |  | astatc-cs2-masq-wli-2026-12-15-map2 (team 11817) @0.21; astatc-cs2-masq-wli-2026-12-15-map |
+| cs2 | ESPORTS_MATCH_WINNER | WINNER/MATCH | 43 | Who will win in the upcoming esports event B8 vs Hype Tech s |  | aec-cs2-b8-ht-2026-12-16 (team 5154) @0.80; aec-cs2-b8-ht-2026-12-16 (team 46516) @0.82 |
+| cs2 | ESPORTS_SERIES_MAP_HANDICAP | SPREAD/SERIES | 7 | Will the Inner Circle Esports cover -1.5 vs the PURE in Inne | -1.5 | asc-cs2-ice-pure-2026-12-16-hcap-neg-1pt5 (team 5170) @0.36; asc-cs2-ice-pure-2026-12-16-h |
+| cs2 | ESPORTS_SERIES_TOTAL_MAPS | TOTAL/SERIES | 7 | Will the total in Inner Circle Esports vs. PURE be more than | 2.5 | tsc-cs2-ice-pure-2026-12-16-tot-2pt5 @0.39; tsc-cs2-ice-pure-2026-12-16-tot-2pt5 @0.45 |
 | epl | SOCCER_TEAM_FULL_TIME_WINNER | WINNER/FULL_TIME | 30 | Will Brentford FC win against Newcastle United FC in the Pre |  | atc-epl-bre-new-2026-12-19-bre (team 2714) @0.49; atc-epl-bre-new-2026-12-19-bre (team 271 |
 | laliga | SOCCER_TEAM_FULL_TIME_WINNER | WINNER/FULL_TIME | 30 | Will Sevilla FC win against Real Racing Club in the La Liga  |  | atc-lal-sev-rrc-2026-12-19-sev (team 3443) @0.63; atc-lal-sev-rrc-2026-12-19-sev (team 344 |
 | bundesliga | SOCCER_TEAM_FULL_TIME_WINNER | WINNER/FULL_TIME | 27 | Will FC Bayern Munchen win against SV Werder Bremen in the B |  | atc-bun-fcb-bre-2026-12-18-fcb (team 3409) @0.73; atc-bun-fcb-bre-2026-12-18-fcb (team 340 |
@@ -502,9 +554,7 @@
 | jpbl2 | Japan B.League One | True |
 | itsc | Supercoppa Italiana | True |
 | austpgac | Australian PGA Championship | True |
-| masttour | Masters Tournament | True |
 | heroworl | Hero World Challenge | True |
-| sonycham | Sony Championship Hawaii | True |
 | smat | SMAT | True |
 | maharaja | Maharaja Trophy | True |
 | adt10 | Abu Dhabi T10 | True |
@@ -520,7 +570,9 @@
 | npl | NPL | True |
 | shpageeza | Shpageeza Cricket League | True |
 | thait20 | Thailand T20 Super League | True |
+| masttour | Masters Tournament | True |
 | maur | Mauritius Open | True |
+| sonycham | Sony Championship Hawaii | True |
 | aust | Australian Open | True |
 | nedbgolf | Nedbank Golf Challenge | True |
 | ausodc | Australia One-Day Cup | True |
