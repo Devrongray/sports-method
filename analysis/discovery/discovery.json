@@ -1,6 +1,6 @@
 {
-  "ts": "2026-12-15T04:57:53+00:00",
-  "n_leagues": 464,
+  "ts": "2026-12-16T03:40:12+00:00",
+  "n_leagues": 465,
   "leagues": [
     {
       "slug": "testcr",
@@ -2445,6 +2445,12 @@
       "sportId": 7
     },
     {
+      "slug": "sonycham",
+      "name": "Sony Championship Hawaii",
+      "isOperational": true,
+      "sportId": 7
+    },
+    {
       "slug": "smat",
       "name": "SMAT",
       "isOperational": true,
@@ -2809,176 +2815,106 @@
       "sport": "nba",
       "slug": "nba",
       "slug_listed": true,
-      "events": 102,
-      "upcoming_in_horizon": 2,
+      "events": 110,
+      "upcoming_in_horizon": 14,
       "market_types": {
-        "BASKETBALL_TEAM_FULL_GAME_WINNER": 102,
-        "BASKETBALL_PLAYER_REBOUNDS": 83,
-        "BASKETBALL_TEAM_FULL_GAME_SPREAD": 66,
-        "BASKETBALL_PLAYER_POINTS": 78,
-        "BASKETBALL_PLAYER_POINTS_REBOUNDS_ASSISTS": 71,
-        "BASKETBALL_TEAM_FULL_GAME_TOTAL": 60,
-        "BASKETBALL_PLAYER_ASSISTS": 58,
-        "BASKETBALL_PLAYER_BLOCKS": 4,
-        "BASKETBALL_PLAYER_THREES": 68,
-        "BASKETBALL_PLAYER_STEALS": 20,
-        "BASKETBALL_PLAYER_DOUBLE_DOUBLE": 11,
-        "BASKETBALL_TEAM_SECOND_HALF_WINNER": 6,
-        "BASKETBALL_TEAM_FIRST_HALF_WINNER": 6,
-        "BASKETBALL_GAME_RACE_TO_POINTS": 58,
-        "BASKETBALL_TEAM_SECOND_QUARTER_WINNER": 6,
-        "BASKETBALL_TEAM_FIRST_QUARTER_WINNER": 6,
-        "BASKETBALL_TEAM_THIRD_QUARTER_WINNER": 6,
-        "BASKETBALL_TEAM_FOURTH_QUARTER_WINNER": 6,
-        "BASKETBALL_GAME_WINNING_MARGIN": 20,
-        "BASKETBALL_GAME_OVERTIME": 2,
-        "BASKETBALL_PLAYER_TRIPLE_DOUBLE": 3
+        "BASKETBALL_TEAM_FULL_GAME_WINNER": 110,
+        "BASKETBALL_PLAYER_ASSISTS": 150,
+        "BASKETBALL_PLAYER_REBOUNDS": 204,
+        "BASKETBALL_TEAM_FIRST_HALF_SPREAD": 19,
+        "BASKETBALL_TEAM_FULL_GAME_SPREAD": 399,
+        "BASKETBALL_TEAM_FOURTH_QUARTER_SPREAD": 12,
+        "BASKETBALL_TEAM_SECOND_HALF_SPREAD": 19,
+        "BASKETBALL_PLAYER_POINTS_REBOUNDS_ASSISTS": 187,
+        "BASKETBALL_PLAYER_POINTS": 203,
+        "BASKETBALL_PLAYER_THREES": 175,
+        "BASKETBALL_TEAM_FULL_GAME_TOTAL": 360,
+        "BASKETBALL_TEAM_TOTAL_POINTS": 38,
+        "BASKETBALL_TEAM_FIRST_QUARTER_TOTAL": 13,
+        "BASKETBALL_TEAM_SECOND_QUARTER_TOTAL": 13,
+        "BASKETBALL_TEAM_SECOND_QUARTER_SPREAD": 12,
+        "BASKETBALL_TEAM_FIRST_HALF_TOTAL": 17,
+        "BASKETBALL_TEAM_SECOND_HALF_TOTAL": 19,
+        "BASKETBALL_TEAM_THIRD_QUARTER_TOTAL": 13,
+        "BASKETBALL_TEAM_FOURTH_QUARTER_TOTAL": 13,
+        "BASKETBALL_TEAM_TOTAL_POINTS_FIRST_HALF": 22,
+        "BASKETBALL_TEAM_THIRD_QUARTER_SPREAD": 12,
+        "BASKETBALL_TEAM_TOTAL_POINTS_SECOND_HALF": 10,
+        "BASKETBALL_TEAM_FIRST_QUARTER_SPREAD": 10,
+        "BASKETBALL_PLAYER_BLOCKS": 27,
+        "BASKETBALL_PLAYER_DOUBLE_DOUBLE": 27,
+        "BASKETBALL_PLAYER_STEALS": 55,
+        "BASKETBALL_GAME_RACE_TO_POINTS": 406,
+        "BASKETBALL_TEAM_FIRST_HALF_WINNER": 42,
+        "BASKETBALL_TEAM_FIRST_QUARTER_WINNER": 42,
+        "BASKETBALL_TEAM_SECOND_HALF_WINNER": 42,
+        "BASKETBALL_TEAM_SECOND_QUARTER_WINNER": 42,
+        "BASKETBALL_TEAM_THIRD_QUARTER_WINNER": 42,
+        "BASKETBALL_TEAM_FOURTH_QUARTER_WINNER": 42,
+        "BASKETBALL_PLAYER_TRIPLE_DOUBLE": 5,
+        "BASKETBALL_GAME_WINNING_MARGIN": 140,
+        "BASKETBALL_GAME_OVERTIME": 14
       },
       "market_classes": {
-        "WINNER/FULL_GAME": 102,
-        "OTHER/UNKNOWN": 476,
-        "SPREAD/FULL_GAME": 66,
-        "TOTAL/FULL_GAME": 60,
-        "WINNER/SECOND_HALF": 6,
-        "WINNER/FIRST_HALF": 6,
-        "WINNER/SECOND_QUARTER": 6,
-        "WINNER/FIRST_QUARTER": 6,
-        "WINNER/THIRD_QUARTER": 6,
-        "WINNER/FOURTH_QUARTER": 6
+        "WINNER/FULL_GAME": 110,
+        "OTHER/UNKNOWN": 1663,
+        "SPREAD/FIRST_HALF": 19,
+        "SPREAD/FULL_GAME": 399,
+        "SPREAD/FOURTH_QUARTER": 12,
+        "SPREAD/SECOND_HALF": 19,
+        "TOTAL/FULL_GAME": 360,
+        "TOTAL/FIRST_QUARTER": 13,
+        "TOTAL/SECOND_QUARTER": 13,
+        "SPREAD/SECOND_QUARTER": 12,
+        "TOTAL/FIRST_HALF": 17,
+        "TOTAL/SECOND_HALF": 19,
+        "TOTAL/THIRD_QUARTER": 13,
+        "TOTAL/FOURTH_QUARTER": 13,
+        "SPREAD/THIRD_QUARTER": 12,
+        "SPREAD/FIRST_QUARTER": 10,
+        "WINNER/FIRST_HALF": 42,
+        "WINNER/FIRST_QUARTER": 42,
+        "WINNER/SECOND_HALF": 42,
+        "WINNER/SECOND_QUARTER": 42,
+        "WINNER/THIRD_QUARTER": 42,
+        "WINNER/FOURTH_QUARTER": 42
       },
-      "main_lines_in_horizon": 42,
+      "main_lines_in_horizon": 302,
       "unclassified": [
-        "BASKETBALL_PLAYER_REBOUNDS",
-        "BASKETBALL_PLAYER_POINTS",
-        "BASKETBALL_PLAYER_POINTS_REBOUNDS_ASSISTS",
         "BASKETBALL_PLAYER_ASSISTS",
-        "BASKETBALL_PLAYER_BLOCKS",
+        "BASKETBALL_PLAYER_REBOUNDS",
+        "BASKETBALL_PLAYER_POINTS_REBOUNDS_ASSISTS",
+        "BASKETBALL_PLAYER_POINTS",
         "BASKETBALL_PLAYER_THREES",
-        "BASKETBALL_PLAYER_STEALS",
+        "BASKETBALL_TEAM_TOTAL_POINTS",
+        "BASKETBALL_TEAM_TOTAL_POINTS_FIRST_HALF",
+        "BASKETBALL_TEAM_TOTAL_POINTS_SECOND_HALF",
+        "BASKETBALL_PLAYER_BLOCKS",
         "BASKETBALL_PLAYER_DOUBLE_DOUBLE",
+        "BASKETBALL_PLAYER_STEALS",
         "BASKETBALL_GAME_RACE_TO_POINTS",
+        "BASKETBALL_PLAYER_TRIPLE_DOUBLE",
         "BASKETBALL_GAME_WINNING_MARGIN",
-        "BASKETBALL_GAME_OVERTIME",
-        "BASKETBALL_PLAYER_TRIPLE_DOUBLE"
+        "BASKETBALL_GAME_OVERTIME"
       ],
       "examples": {
         "BASKETBALL_TEAM_FULL_GAME_WINNER": {
           "class": "WINNER",
           "segment": "FULL_GAME",
           "is_main": true,
-          "question": "Who will win in the upcoming basketball event NO Pelicans vs LA Lakers scheduled for December 15, 2026 at 3:00 AM UTC?",
+          "question": "Who will win in the upcoming basketball event SA Spurs vs CLE Cavaliers scheduled for December 16, 2026 at 1:00 AM UTC?",
           "line": null,
-          "slug": "aec-nba-no-lal-2026-12-14",
+          "slug": "aec-nba-sa-cle-2026-12-15",
           "sides": [
             {
-              "identifier": "aec-nba-no-lal-2026-12-14",
-              "teamId": 42,
-              "price": 0.3
-            },
-            {
-              "identifier": "aec-nba-no-lal-2026-12-14",
-              "teamId": 24,
-              "price": 0.32
-            }
-          ]
-        },
-        "BASKETBALL_PLAYER_REBOUNDS": {
-          "class": "OTHER",
-          "segment": "UNKNOWN",
-          "is_main": true,
-          "question": "Will Jarrett Allen record at least 8 total rebounds in SA Spurs vs. CLE Cavaliers?",
-          "line": 8,
-          "slug": "astatc-nba-sa-cle-2026-12-15-reb-jarall-gte8",
-          "sides": [
-            {
-              "identifier": "astatc-nba-sa-cle-2026-12-15-reb-jarall-gte8",
-              "teamId": 38,
-              "price": 0.49
-            },
-            {
-              "identifier": "astatc-nba-sa-cle-2026-12-15-reb-jarall-gte8",
-              "teamId": 38,
-              "price": 0.51
-            }
-          ]
-        },
-        "BASKETBALL_TEAM_FULL_GAME_SPREAD": {
-          "class": "SPREAD",
-          "segment": "FULL_GAME",
-          "is_main": true,
-          "question": "Will the SA Spurs cover -5.5 vs the CLE Cavaliers in SA Spurs vs. CLE Cavaliers?",
-          "line": -5.5,
-          "slug": "asc-nba-sa-cle-2026-12-15-neg-5pt5",
-          "sides": [
-            {
-              "identifier": "asc-nba-sa-cle-2026-12-15-neg-5pt5",
+              "identifier": "aec-nba-sa-cle-2026-12-15",
               "teamId": 33,
-              "price": 0.48
+              "price": 0.65
             },
             {
-              "identifier": "asc-nba-sa-cle-2026-12-15-neg-5pt5",
+              "identifier": "aec-nba-sa-cle-2026-12-15",
               "teamId": 38,
-              "price": 0.49
-            }
-          ]
-        },
-        "BASKETBALL_PLAYER_POINTS": {
-          "class": "OTHER",
-          "segment": "UNKNOWN",
-          "is_main": false,
-          "question": "Will Donovan Mitchell record at least 10 points in SA Spurs vs. CLE Cavaliers?",
-          "line": 10,
-          "slug": "astatc-nba-sa-cle-2026-12-15-pts-donmit-gte10",
-          "sides": [
-            {
-              "identifier": "astatc-nba-sa-cle-2026-12-15-pts-donmit-gte10",
-              "teamId": 38,
-              "price": 0.92
-            },
-            {
-              "identifier": "astatc-nba-sa-cle-2026-12-15-pts-donmit-gte10",
-              "teamId": 38,
-              "price": 0.98
-            }
-          ]
-        },
-        "BASKETBALL_PLAYER_POINTS_REBOUNDS_ASSISTS": {
-          "class": "OTHER",
-          "segment": "UNKNOWN",
-          "is_main": false,
-          "question": "Will Evan Mobley record at least 15 combined points, rebounds and assists in SA Spurs vs. CLE Cavaliers?",
-          "line": 15,
-          "slug": "astatc-nba-sa-cle-2026-12-15-pra-evamob-gte15",
-          "sides": [
-            {
-              "identifier": "astatc-nba-sa-cle-2026-12-15-pra-evamob-gte15",
-              "teamId": 38,
-              "price": 0.83
-            },
-            {
-              "identifier": "astatc-nba-sa-cle-2026-12-15-pra-evamob-gte15",
-              "teamId": 38,
-              "price": 0.97
-            }
-          ]
-        },
-        "BASKETBALL_TEAM_FULL_GAME_TOTAL": {
-          "class": "TOTAL",
-          "segment": "FULL_GAME",
-          "is_main": true,
-          "question": "Will the total in SA Spurs vs. CLE Cavaliers be more than 225.5?",
-          "line": 225.5,
-          "slug": "tsc-nba-sa-cle-2026-12-15-225pt5",
-          "sides": [
-            {
-              "identifier": "tsc-nba-sa-cle-2026-12-15-225pt5",
-              "teamId": null,
-              "price": 0.5
-            },
-            {
-              "identifier": "tsc-nba-sa-cle-2026-12-15-225pt5",
-              "teamId": null,
-              "price": 0.51
+              "price": 0.66
             }
           ]
         },
@@ -2986,352 +2922,59 @@
           "class": "OTHER",
           "segment": "UNKNOWN",
           "is_main": false,
-          "question": "Will Stephon Castle record at least 4 assists in SA Spurs vs. CLE Cavaliers?",
-          "line": 4,
-          "slug": "astatc-nba-sa-cle-2026-12-15-ast-stecas-gte4",
-          "sides": [
-            {
-              "identifier": "astatc-nba-sa-cle-2026-12-15-ast-stecas-gte4",
-              "teamId": 33,
-              "price": 0.85
-            },
-            {
-              "identifier": "astatc-nba-sa-cle-2026-12-15-ast-stecas-gte4",
-              "teamId": 33,
-              "price": 0.93
-            }
-          ]
-        },
-        "BASKETBALL_PLAYER_BLOCKS": {
-          "class": "OTHER",
-          "segment": "UNKNOWN",
-          "is_main": false,
-          "question": "Will Victor Wembanyama record at least 2 blocks in SA Spurs vs. CLE Cavaliers?",
+          "question": "Will Deni Avdija record at least 2 assists in DEN Nuggets vs. POR Trail Blazers?",
           "line": 2,
-          "slug": "astatc-nba-sa-cle-2026-12-15-blk-vicwem-gte2",
+          "slug": "astatc-nba-den-por-2026-12-15-ast-denavd-gte2",
           "sides": [
             {
-              "identifier": "astatc-nba-sa-cle-2026-12-15-blk-vicwem-gte2",
-              "teamId": 33,
-              "price": 0.75
+              "identifier": "astatc-nba-den-por-2026-12-15-ast-denavd-gte2",
+              "teamId": 31,
+              "price": 0.98
             },
             {
-              "identifier": "astatc-nba-sa-cle-2026-12-15-blk-vicwem-gte2",
-              "teamId": 33,
-              "price": 0.92
+              "identifier": "astatc-nba-den-por-2026-12-15-ast-denavd-gte2",
+              "teamId": 31,
+              "price": 0.99
             }
           ]
         },
-        "BASKETBALL_PLAYER_THREES": {
+        "BASKETBALL_PLAYER_REBOUNDS": {
           "class": "OTHER",
           "segment": "UNKNOWN",
           "is_main": false,
-          "question": "Will James Harden record at least 1 three-point field goals made in SA Spurs vs. CLE Cavaliers?",
-          "line": 1,
-          "slug": "astatc-nba-sa-cle-2026-12-15-3pm-jamhar-gte1",
+          "question": "Will Deni Avdija record at least 2 total rebounds in DEN Nuggets vs. POR Trail Blazers?",
+          "line": 2,
+          "slug": "astatc-nba-den-por-2026-12-15-reb-denavd-gte2",
           "sides": [
             {
-              "identifier": "astatc-nba-sa-cle-2026-12-15-3pm-jamhar-gte1",
-              "teamId": 38,
-              "price": 0.86
+              "identifier": "astatc-nba-den-por-2026-12-15-reb-denavd-gte2",
+              "teamId": 31,
+              "price": 0.98
             },
             {
-              "identifier": "astatc-nba-sa-cle-2026-12-15-3pm-jamhar-gte1",
-              "teamId": 38,
-              "price": 0.91
+              "identifier": "astatc-nba-den-por-2026-12-15-reb-denavd-gte2",
+              "teamId": 31,
+              "price": 0.99
             }
           ]
         },
-        "BASKETBALL_PLAYER_STEALS": {
-          "class": "OTHER",
-          "segment": "UNKNOWN",
-          "is_main": false,
-          "question": "Will Devin Vassell record at least 1 steals in SA Spurs vs. CLE Cavaliers?",
-          "line": 1,
-          "slug": "astatc-nba-sa-cle-2026-12-15-stl-devvas-gte1",
-          "sides": [
-            {
-              "identifier": "astatc-nba-sa-cle-2026-12-15-stl-devvas-gte1",
-              "teamId": 33,
-              "price": 0.66
-            },
-            {
-              "identifier": "astatc-nba-sa-cle-2026-12-15-stl-devvas-gte1",
-              "teamId": 33,
-              "price": 0.86
-            }
-          ]
-        },
-        "BASKETBALL_PLAYER_DOUBLE_DOUBLE": {
-          "class": "OTHER",
-          "segment": "UNKNOWN",
-          "is_main": false,
-          "question": "Will Victor Wembanyama record a double-double in SA Spurs vs. CLE Cavaliers?",
-          "line": null,
-          "slug": "astatc-nba-sa-cle-2026-12-15-dd-vicwem",
-          "sides": [
-            {
-              "identifier": "astatc-nba-sa-cle-2026-12-15-dd-vicwem",
-              "teamId": 33,
-              "price": 0.71
-            },
-            {
-              "identifier": "astatc-nba-sa-cle-2026-12-15-dd-vicwem",
-              "teamId": 33,
-              "price": 0.8
-            }
-          ]
-        },
-        "BASKETBALL_TEAM_SECOND_HALF_WINNER": {
-          "class": "WINNER",
-          "segment": "SECOND_HALF",
-          "is_main": true,
-          "question": "Will the SA Spurs win the second half vs the CLE Cavaliers?",
-          "line": null,
-          "slug": "atc-nba-sa-cle-2026-12-15-sh-sa",
-          "sides": [
-            {
-              "identifier": "atc-nba-sa-cle-2026-12-15-sh-sa",
-              "teamId": 33,
-              "price": 0.46
-            },
-            {
-              "identifier": "atc-nba-sa-cle-2026-12-15-sh-sa",
-              "teamId": 33,
-              "price": 0.64
-            }
-          ]
-        },
-        "BASKETBALL_TEAM_FIRST_HALF_WINNER": {
-          "class": "WINNER",
+        "BASKETBALL_TEAM_FIRST_HALF_SPREAD": {
+          "class": "SPREAD",
           "segment": "FIRST_HALF",
           "is_main": true,
-          "question": "Will the SA Spurs win the first half vs the CLE Cavaliers?",
-          "line": null,
-          "slug": "atc-nba-sa-cle-2026-12-15-fh-sa",
+          "question": "Will the DEN Nuggets cover -0.5 vs the POR Trail Blazers in the first half of DEN Nuggets vs. POR Trail Blazers?",
+          "line": -0.5,
+          "slug": "asc-nba-den-por-2026-12-15-fh-neg-0pt5",
           "sides": [
             {
-              "identifier": "atc-nba-sa-cle-2026-12-15-fh-sa",
-              "teamId": 33,
+              "identifier": "asc-nba-den-por-2026-12-15-fh-neg-0pt5",
+              "teamId": 40,
               "price": 0.51
             },
             {
-              "identifier": "atc-nba-sa-cle-2026-12-15-fh-sa",
-              "teamId": 33,
-              "price": 0.6
-            }
-          ]
-        },
-        "BASKETBALL_GAME_RACE_TO_POINTS": {
-          "class": "OTHER",
-          "segment": "UNKNOWN",
-          "is_main": true,
-          "question": "Will the DEN Nuggets reach 10 points before the POR Trail Blazers?",
-          "line": 10,
-          "slug": "astatc-nba-den-por-2026-12-15-race10-den",
-          "sides": [
-            {
-              "identifier": "astatc-nba-den-por-2026-12-15-race10-den",
-              "teamId": 40,
-              "price": 0.46
-            },
-            {
-              "identifier": "astatc-nba-den-por-2026-12-15-race10-den",
-              "teamId": 40,
-              "price": 0.54
-            }
-          ]
-        },
-        "BASKETBALL_TEAM_SECOND_QUARTER_WINNER": {
-          "class": "WINNER",
-          "segment": "SECOND_QUARTER",
-          "is_main": true,
-          "question": "Will the SA Spurs win the second quarter vs the CLE Cavaliers?",
-          "line": null,
-          "slug": "atc-nba-sa-cle-2026-12-15-q2-sa",
-          "sides": [
-            {
-              "identifier": "atc-nba-sa-cle-2026-12-15-q2-sa",
-              "teamId": 33,
-              "price": 0.47
-            },
-            {
-              "identifier": "atc-nba-sa-cle-2026-12-15-q2-sa",
-              "teamId": 33,
-              "price": 0.58
-            }
-          ]
-        },
-        "BASKETBALL_TEAM_FIRST_QUARTER_WINNER": {
-          "class": "WINNER",
-          "segment": "FIRST_QUARTER",
-          "is_main": true,
-          "question": "Will the SA Spurs win the first quarter vs the CLE Cavaliers?",
-          "line": null,
-          "slug": "atc-nba-sa-cle-2026-12-15-q1-sa",
-          "sides": [
-            {
-              "identifier": "atc-nba-sa-cle-2026-12-15-q1-sa",
-              "teamId": 33,
-              "price": 0.49
-            },
-            {
-              "identifier": "atc-nba-sa-cle-2026-12-15-q1-sa",
-              "teamId": 33,
-              "price": 0.56
-            }
-          ]
-        },
-        "BASKETBALL_TEAM_THIRD_QUARTER_WINNER": {
-          "class": "WINNER",
-          "segment": "THIRD_QUARTER",
-          "is_main": true,
-          "question": "Will the SA Spurs win the third quarter vs the CLE Cavaliers?",
-          "line": null,
-          "slug": "atc-nba-sa-cle-2026-12-15-q3-sa",
-          "sides": [
-            {
-              "identifier": "atc-nba-sa-cle-2026-12-15-q3-sa",
-              "teamId": 33,
-              "price": 0.43
-            },
-            {
-              "identifier": "atc-nba-sa-cle-2026-12-15-q3-sa",
-              "teamId": 33,
-              "price": 0.55
-            }
-          ]
-        },
-        "BASKETBALL_TEAM_FOURTH_QUARTER_WINNER": {
-          "class": "WINNER",
-          "segment": "FOURTH_QUARTER",
-          "is_main": true,
-          "question": "Will the CLE Cavaliers win the fourth quarter vs the SA Spurs?",
-          "line": null,
-          "slug": "atc-nba-sa-cle-2026-12-15-q4-cle",
-          "sides": [
-            {
-              "identifier": "atc-nba-sa-cle-2026-12-15-q4-cle",
-              "teamId": 38,
-              "price": 0.35
-            },
-            {
-              "identifier": "atc-nba-sa-cle-2026-12-15-q4-cle",
-              "teamId": 38,
-              "price": 0.53
-            }
-          ]
-        },
-        "BASKETBALL_GAME_WINNING_MARGIN": {
-          "class": "OTHER",
-          "segment": "UNKNOWN",
-          "is_main": false,
-          "question": "Will the SA Spurs beat the CLE Cavaliers by 6-10 points?",
-          "line": null,
-          "slug": "astatc-nba-sa-cle-2026-12-15-wm-sa-6-10",
-          "sides": [
-            {
-              "identifier": "astatc-nba-sa-cle-2026-12-15-wm-sa-6-10",
-              "teamId": null,
-              "price": 0.1
-            },
-            {
-              "identifier": "astatc-nba-sa-cle-2026-12-15-wm-sa-6-10",
-              "teamId": null,
-              "price": 0.18
-            }
-          ]
-        },
-        "BASKETBALL_GAME_OVERTIME": {
-          "class": "OTHER",
-          "segment": "UNKNOWN",
-          "is_main": false,
-          "question": "Will SA Spurs vs. CLE Cavaliers go to overtime?",
-          "line": 0.5,
-          "slug": "astatc-nba-sa-cle-2026-12-15-ot",
-          "sides": [
-            {
-              "identifier": "astatc-nba-sa-cle-2026-12-15-ot",
-              "teamId": null,
-              "price": 0.04
-            },
-            {
-              "identifier": "astatc-nba-sa-cle-2026-12-15-ot",
-              "teamId": null,
-              "price": 0.06
-            }
-          ]
-        },
-        "BASKETBALL_PLAYER_TRIPLE_DOUBLE": {
-          "class": "OTHER",
-          "segment": "UNKNOWN",
-          "is_main": false,
-          "question": "Will Stephon Castle record a triple-double in SA Spurs vs. CLE Cavaliers?",
-          "line": null,
-          "slug": "astatc-nba-sa-cle-2026-12-15-td-stecas",
-          "sides": [
-            {
-              "identifier": "astatc-nba-sa-cle-2026-12-15-td-stecas",
-              "teamId": 33,
-              "price": 0.03
-            },
-            {
-              "identifier": "astatc-nba-sa-cle-2026-12-15-td-stecas",
-              "teamId": 33,
-              "price": 0.04
-            }
-          ]
-        }
-      },
-      "error": null,
-      "example_event": {
-        "slug": "nba-sa-cle-2026-12-15",
-        "title": "SA Spurs vs. CLE Cavaliers",
-        "start": "2026-12-16T01:00:00Z"
-      }
-    },
-    {
-      "sport": "ncaab",
-      "slug": "cbb",
-      "slug_listed": true,
-      "events": 384,
-      "upcoming_in_horizon": 35,
-      "market_types": {
-        "BASKETBALL_TEAM_FULL_GAME_WINNER": 384,
-        "BASKETBALL_TEAM_FULL_GAME_SPREAD": 906,
-        "BASKETBALL_TEAM_FULL_GAME_TOTAL": 930,
-        "BASKETBALL_TEAM_TOTAL_POINTS": 210,
-        "BASKETBALL_GAME_RACE_TO_POINTS": 290
-      },
-      "market_classes": {
-        "WINNER/FULL_GAME": 384,
-        "SPREAD/FULL_GAME": 906,
-        "TOTAL/FULL_GAME": 930,
-        "OTHER/UNKNOWN": 500
-      },
-      "main_lines_in_horizon": 105,
-      "unclassified": [
-        "BASKETBALL_TEAM_TOTAL_POINTS",
-        "BASKETBALL_GAME_RACE_TO_POINTS"
-      ],
-      "examples": {
-        "BASKETBALL_TEAM_FULL_GAME_WINNER": {
-          "class": "WINNER",
-          "segment": "FULL_GAME",
-          "is_main": true,
-          "question": "Who will win in the upcoming basketball event Arizona State vs Ore. State scheduled for December 14, 2026 at 10:00PM ET?",
-          "line": null,
-          "slug": "aec-cbb-arzst-oregst-2026-12-14",
-          "sides": [
-            {
-              "identifier": "aec-cbb-arzst-oregst-2026-12-14",
-              "teamId": 1912,
-              "price": 0.26
-            },
-            {
-              "identifier": "aec-cbb-arzst-oregst-2026-12-14",
-              "teamId": 1909,
-              "price": 0.27
+              "identifier": "asc-nba-den-por-2026-12-15-fh-neg-0pt5",
+              "teamId": 31,
+              "price": 0.52
             }
           ]
         },
@@ -3339,19 +2982,119 @@
           "class": "SPREAD",
           "segment": "FULL_GAME",
           "is_main": true,
-          "question": "Will North Alabama cover -1.5 vs Morehead State in North Alabama vs. Morehead State?",
-          "line": -1.5,
-          "slug": "asc-cbb-nal-mhst-2026-12-15-neg-1pt5",
+          "question": "Will the DEN Nuggets cover -2.5 vs the POR Trail Blazers in DEN Nuggets vs. POR Trail Blazers?",
+          "line": -2.5,
+          "slug": "asc-nba-den-por-2026-12-15-neg-2pt5",
           "sides": [
             {
-              "identifier": "asc-cbb-nal-mhst-2026-12-15-neg-1pt5",
-              "teamId": 2011,
+              "identifier": "asc-nba-den-por-2026-12-15-neg-2pt5",
+              "teamId": 40,
+              "price": 0.48
+            },
+            {
+              "identifier": "asc-nba-den-por-2026-12-15-neg-2pt5",
+              "teamId": 31,
+              "price": 0.49
+            }
+          ]
+        },
+        "BASKETBALL_TEAM_FOURTH_QUARTER_SPREAD": {
+          "class": "SPREAD",
+          "segment": "FOURTH_QUARTER",
+          "is_main": true,
+          "question": "Will the DEN Nuggets cover -1.5 vs the POR Trail Blazers in the fourth quarter of DEN Nuggets vs. POR Trail Blazers?",
+          "line": -1.5,
+          "slug": "asc-nba-den-por-2026-12-15-q4-neg-1pt5",
+          "sides": [
+            {
+              "identifier": "asc-nba-den-por-2026-12-15-q4-neg-1pt5",
+              "teamId": 40,
+              "price": 0.44
+            },
+            {
+              "identifier": "asc-nba-den-por-2026-12-15-q4-neg-1pt5",
+              "teamId": 31,
+              "price": 0.45
+            }
+          ]
+        },
+        "BASKETBALL_TEAM_SECOND_HALF_SPREAD": {
+          "class": "SPREAD",
+          "segment": "SECOND_HALF",
+          "is_main": true,
+          "question": "Will the DEN Nuggets cover -0.5 vs the POR Trail Blazers in the second half of DEN Nuggets vs. POR Trail Blazers?",
+          "line": -0.5,
+          "slug": "asc-nba-den-por-2026-12-15-sh-neg-0pt5",
+          "sides": [
+            {
+              "identifier": "asc-nba-den-por-2026-12-15-sh-neg-0pt5",
+              "teamId": 40,
+              "price": 0.46
+            },
+            {
+              "identifier": "asc-nba-den-por-2026-12-15-sh-neg-0pt5",
+              "teamId": 31,
+              "price": 0.47
+            }
+          ]
+        },
+        "BASKETBALL_PLAYER_POINTS_REBOUNDS_ASSISTS": {
+          "class": "OTHER",
+          "segment": "UNKNOWN",
+          "is_main": false,
+          "question": "Will Toumani Camara record at least 15 combined points, rebounds and assists in DEN Nuggets vs. POR Trail Blazers?",
+          "line": 15,
+          "slug": "astatc-nba-den-por-2026-12-15-pra-toucam-gte15",
+          "sides": [
+            {
+              "identifier": "astatc-nba-den-por-2026-12-15-pra-toucam-gte15",
+              "teamId": 31,
+              "price": 0.7
+            },
+            {
+              "identifier": "astatc-nba-den-por-2026-12-15-pra-toucam-gte15",
+              "teamId": 31,
+              "price": 0.98
+            }
+          ]
+        },
+        "BASKETBALL_PLAYER_POINTS": {
+          "class": "OTHER",
+          "segment": "UNKNOWN",
+          "is_main": true,
+          "question": "Will Miles Bridges record at least 15 points in PHO Suns vs. DET Pistons?",
+          "line": 15,
+          "slug": "astatc-nba-pho-det-2026-12-16-pts-milbri-gte15",
+          "sides": [
+            {
+              "identifier": "astatc-nba-pho-det-2026-12-16-pts-milbri-gte15",
+              "teamId": 30,
               "price": 0.49
             },
             {
-              "identifier": "asc-cbb-nal-mhst-2026-12-15-neg-1pt5",
-              "teamId": 1893,
+              "identifier": "astatc-nba-pho-det-2026-12-16-pts-milbri-gte15",
+              "teamId": 30,
+              "price": 0.51
+            }
+          ]
+        },
+        "BASKETBALL_PLAYER_THREES": {
+          "class": "OTHER",
+          "segment": "UNKNOWN",
+          "is_main": true,
+          "question": "Will Nikola Jokic record at least 2 three-point field goals made in DEN Nuggets vs. POR Trail Blazers?",
+          "line": 2,
+          "slug": "astatc-nba-den-por-2026-12-15-3pm-nikjok-gte2",
+          "sides": [
+            {
+              "identifier": "astatc-nba-den-por-2026-12-15-3pm-nikjok-gte2",
+              "teamId": 40,
               "price": 0.5
+            },
+            {
+              "identifier": "astatc-nba-den-por-2026-12-15-3pm-nikjok-gte2",
+              "teamId": 40,
+              "price": 0.51
             }
           ]
         },
@@ -3359,39 +3102,319 @@
           "class": "TOTAL",
           "segment": "FULL_GAME",
           "is_main": true,
-          "question": "Will the total in North Alabama vs. Morehead State be more than 150.5?",
-          "line": 150.5,
-          "slug": "tsc-cbb-nal-mhst-2026-12-15-150pt5",
+          "question": "Will the total in DEN Nuggets vs. POR Trail Blazers be more than 234.5?",
+          "line": 234.5,
+          "slug": "tsc-nba-den-por-2026-12-15-234pt5",
           "sides": [
             {
-              "identifier": "tsc-cbb-nal-mhst-2026-12-15-150pt5",
+              "identifier": "tsc-nba-den-por-2026-12-15-234pt5",
               "teamId": null,
-              "price": 0.51
+              "price": 0.49
             },
             {
-              "identifier": "tsc-cbb-nal-mhst-2026-12-15-150pt5",
+              "identifier": "tsc-nba-den-por-2026-12-15-234pt5",
               "teamId": null,
-              "price": 0.53
+              "price": 0.5
             }
           ]
         },
         "BASKETBALL_TEAM_TOTAL_POINTS": {
           "class": "OTHER",
           "segment": "UNKNOWN",
-          "is_main": true,
-          "question": "Will Morehead State score more than 75.5 points in North Alabama vs. Morehead State?",
-          "line": 75.5,
-          "slug": "tsc-cbb-nal-mhst-2026-12-15-tt-mhst-fg-75pt5",
+          "is_main": false,
+          "question": "Will DEN Nuggets score more than 98.5 points in DEN Nuggets vs. POR Trail Blazers?",
+          "line": 98.5,
+          "slug": "tsc-nba-den-por-2026-12-15-tt-den-fg-98pt5",
           "sides": [
             {
-              "identifier": "tsc-cbb-nal-mhst-2026-12-15-tt-mhst-fg-75pt5",
-              "teamId": 1893,
+              "identifier": "tsc-nba-den-por-2026-12-15-tt-den-fg-98pt5",
+              "teamId": 40,
+              "price": 0.95
+            },
+            {
+              "identifier": "tsc-nba-den-por-2026-12-15-tt-den-fg-98pt5",
+              "teamId": 40,
+              "price": 0.97
+            }
+          ]
+        },
+        "BASKETBALL_TEAM_FIRST_QUARTER_TOTAL": {
+          "class": "TOTAL",
+          "segment": "FIRST_QUARTER",
+          "is_main": true,
+          "question": "Will the first quarter total in DEN Nuggets vs. POR Trail Blazers be more than 58.5?",
+          "line": 58.5,
+          "slug": "tsc-nba-den-por-2026-12-15-q1-58pt5",
+          "sides": [
+            {
+              "identifier": "tsc-nba-den-por-2026-12-15-q1-58pt5",
+              "teamId": null,
               "price": 0.45
             },
             {
-              "identifier": "tsc-cbb-nal-mhst-2026-12-15-tt-mhst-fg-75pt5",
-              "teamId": 1893,
+              "identifier": "tsc-nba-den-por-2026-12-15-q1-58pt5",
+              "teamId": null,
+              "price": 0.46
+            }
+          ]
+        },
+        "BASKETBALL_TEAM_SECOND_QUARTER_TOTAL": {
+          "class": "TOTAL",
+          "segment": "SECOND_QUARTER",
+          "is_main": true,
+          "question": "Will the second quarter total in DEN Nuggets vs. POR Trail Blazers be more than 57.5?",
+          "line": 57.5,
+          "slug": "tsc-nba-den-por-2026-12-15-q2-57pt5",
+          "sides": [
+            {
+              "identifier": "tsc-nba-den-por-2026-12-15-q2-57pt5",
+              "teamId": null,
+              "price": 0.46
+            },
+            {
+              "identifier": "tsc-nba-den-por-2026-12-15-q2-57pt5",
+              "teamId": null,
+              "price": 0.47
+            }
+          ]
+        },
+        "BASKETBALL_TEAM_SECOND_QUARTER_SPREAD": {
+          "class": "SPREAD",
+          "segment": "SECOND_QUARTER",
+          "is_main": true,
+          "question": "Will the DEN Nuggets cover +1.5 vs the POR Trail Blazers in the second quarter of DEN Nuggets vs. POR Trail Blazers?",
+          "line": 1.5,
+          "slug": "asc-nba-den-por-2026-12-15-q2-pos-1pt5",
+          "sides": [
+            {
+              "identifier": "asc-nba-den-por-2026-12-15-q2-pos-1pt5",
+              "teamId": 40,
+              "price": 0.58
+            },
+            {
+              "identifier": "asc-nba-den-por-2026-12-15-q2-pos-1pt5",
+              "teamId": 31,
+              "price": 0.59
+            }
+          ]
+        },
+        "BASKETBALL_TEAM_FIRST_HALF_TOTAL": {
+          "class": "TOTAL",
+          "segment": "FIRST_HALF",
+          "is_main": true,
+          "question": "Will the first half total in DEN Nuggets vs. POR Trail Blazers be more than 114.5?",
+          "line": 114.5,
+          "slug": "tsc-nba-den-por-2026-12-15-fh-114pt5",
+          "sides": [
+            {
+              "identifier": "tsc-nba-den-por-2026-12-15-fh-114pt5",
+              "teamId": null,
+              "price": 0.49
+            },
+            {
+              "identifier": "tsc-nba-den-por-2026-12-15-fh-114pt5",
+              "teamId": null,
+              "price": 0.5
+            }
+          ]
+        },
+        "BASKETBALL_TEAM_SECOND_HALF_TOTAL": {
+          "class": "TOTAL",
+          "segment": "SECOND_HALF",
+          "is_main": true,
+          "question": "Will the second half total in DEN Nuggets vs. POR Trail Blazers be more than 117.5?",
+          "line": 117.5,
+          "slug": "tsc-nba-den-por-2026-12-15-sh-117pt5",
+          "sides": [
+            {
+              "identifier": "tsc-nba-den-por-2026-12-15-sh-117pt5",
+              "teamId": null,
+              "price": 0.52
+            },
+            {
+              "identifier": "tsc-nba-den-por-2026-12-15-sh-117pt5",
+              "teamId": null,
               "price": 0.53
+            }
+          ]
+        },
+        "BASKETBALL_TEAM_THIRD_QUARTER_TOTAL": {
+          "class": "TOTAL",
+          "segment": "THIRD_QUARTER",
+          "is_main": true,
+          "question": "Will the third quarter total in DEN Nuggets vs. POR Trail Blazers be more than 60.5?",
+          "line": 60.5,
+          "slug": "tsc-nba-den-por-2026-12-15-q3-60pt5",
+          "sides": [
+            {
+              "identifier": "tsc-nba-den-por-2026-12-15-q3-60pt5",
+              "teamId": null,
+              "price": 0.48
+            },
+            {
+              "identifier": "tsc-nba-den-por-2026-12-15-q3-60pt5",
+              "teamId": null,
+              "price": 0.49
+            }
+          ]
+        },
+        "BASKETBALL_TEAM_FOURTH_QUARTER_TOTAL": {
+          "class": "TOTAL",
+          "segment": "FOURTH_QUARTER",
+          "is_main": true,
+          "question": "Will the fourth quarter total in DEN Nuggets vs. POR Trail Blazers be more than 57.5?",
+          "line": 57.5,
+          "slug": "tsc-nba-den-por-2026-12-15-q4-57pt5",
+          "sides": [
+            {
+              "identifier": "tsc-nba-den-por-2026-12-15-q4-57pt5",
+              "teamId": null,
+              "price": 0.52
+            },
+            {
+              "identifier": "tsc-nba-den-por-2026-12-15-q4-57pt5",
+              "teamId": null,
+              "price": 0.53
+            }
+          ]
+        },
+        "BASKETBALL_TEAM_TOTAL_POINTS_FIRST_HALF": {
+          "class": "OTHER",
+          "segment": "UNKNOWN",
+          "is_main": false,
+          "question": "Will DEN Nuggets score more than 46.5 points in the first half of DEN Nuggets vs. POR Trail Blazers?",
+          "line": 46.5,
+          "slug": "tsc-nba-den-por-2026-12-15-tt-den-fh-46pt5",
+          "sides": [
+            {
+              "identifier": "tsc-nba-den-por-2026-12-15-tt-den-fh-46pt5",
+              "teamId": 40,
+              "price": 0.91
+            },
+            {
+              "identifier": "tsc-nba-den-por-2026-12-15-tt-den-fh-46pt5",
+              "teamId": 40,
+              "price": 0.93
+            }
+          ]
+        },
+        "BASKETBALL_TEAM_THIRD_QUARTER_SPREAD": {
+          "class": "SPREAD",
+          "segment": "THIRD_QUARTER",
+          "is_main": true,
+          "question": "Will the DEN Nuggets cover -2.5 vs the POR Trail Blazers in the third quarter of DEN Nuggets vs. POR Trail Blazers?",
+          "line": -2.5,
+          "slug": "asc-nba-den-por-2026-12-15-q3-neg-2pt5",
+          "sides": [
+            {
+              "identifier": "asc-nba-den-por-2026-12-15-q3-neg-2pt5",
+              "teamId": 40,
+              "price": 0.4
+            },
+            {
+              "identifier": "asc-nba-den-por-2026-12-15-q3-neg-2pt5",
+              "teamId": 31,
+              "price": 0.41
+            }
+          ]
+        },
+        "BASKETBALL_TEAM_TOTAL_POINTS_SECOND_HALF": {
+          "class": "OTHER",
+          "segment": "UNKNOWN",
+          "is_main": false,
+          "question": "Will DEN Nuggets score more than 56.5 points in the second half of DEN Nuggets vs. POR Trail Blazers?",
+          "line": 56.5,
+          "slug": "tsc-nba-den-por-2026-12-15-tt-den-sh-56pt5",
+          "sides": [
+            {
+              "identifier": "tsc-nba-den-por-2026-12-15-tt-den-sh-56pt5",
+              "teamId": 40,
+              "price": 0.42
+            },
+            {
+              "identifier": "tsc-nba-den-por-2026-12-15-tt-den-sh-56pt5",
+              "teamId": 40,
+              "price": 0.88
+            }
+          ]
+        },
+        "BASKETBALL_TEAM_FIRST_QUARTER_SPREAD": {
+          "class": "SPREAD",
+          "segment": "FIRST_QUARTER",
+          "is_main": true,
+          "question": "Will the DEN Nuggets cover +1.5 vs the POR Trail Blazers in the first quarter of DEN Nuggets vs. POR Trail Blazers?",
+          "line": 1.5,
+          "slug": "asc-nba-den-por-2026-12-15-q1-pos-1pt5",
+          "sides": [
+            {
+              "identifier": "asc-nba-den-por-2026-12-15-q1-pos-1pt5",
+              "teamId": 40,
+              "price": 0.59
+            },
+            {
+              "identifier": "asc-nba-den-por-2026-12-15-q1-pos-1pt5",
+              "teamId": 31,
+              "price": 0.6
+            }
+          ]
+        },
+        "BASKETBALL_PLAYER_BLOCKS": {
+          "class": "OTHER",
+          "segment": "UNKNOWN",
+          "is_main": false,
+          "question": "Will Donovan Clingan record at least 1 blocks in DEN Nuggets vs. POR Trail Blazers?",
+          "line": 1,
+          "slug": "astatc-nba-den-por-2026-12-15-blk-doncli-gte1",
+          "sides": [
+            {
+              "identifier": "astatc-nba-den-por-2026-12-15-blk-doncli-gte1",
+              "teamId": 31,
+              "price": 0.8
+            },
+            {
+              "identifier": "astatc-nba-den-por-2026-12-15-blk-doncli-gte1",
+              "teamId": 31,
+              "price": 0.82
+            }
+          ]
+        },
+        "BASKETBALL_PLAYER_DOUBLE_DOUBLE": {
+          "class": "OTHER",
+          "segment": "UNKNOWN",
+          "is_main": false,
+          "question": "Will Nikola Jokic record a double-double in DEN Nuggets vs. POR Trail Blazers?",
+          "line": null,
+          "slug": "astatc-nba-den-por-2026-12-15-dd-nikjok",
+          "sides": [
+            {
+              "identifier": "astatc-nba-den-por-2026-12-15-dd-nikjok",
+              "teamId": 40,
+              "price": 0.76
+            },
+            {
+              "identifier": "astatc-nba-den-por-2026-12-15-dd-nikjok",
+              "teamId": 40,
+              "price": 0.79
+            }
+          ]
+        },
+        "BASKETBALL_PLAYER_STEALS": {
+          "class": "OTHER",
+          "segment": "UNKNOWN",
+          "is_main": false,
+          "question": "Will Nikola Jokic record at least 1 steals in DEN Nuggets vs. POR Trail Blazers?",
+          "line": 1,
+          "slug": "astatc-nba-den-por-2026-12-15-stl-nikjok-gte1",
+          "sides": [
+            {
+              "identifier": "astatc-nba-den-por-2026-12-15-stl-nikjok-gte1",
+              "teamId": 40,
+              "price": 0.75
+            },
+            {
+              "identifier": "astatc-nba-den-por-2026-12-15-stl-nikjok-gte1",
+              "teamId": 40,
+              "price": 0.77
             }
           ]
         },
@@ -3399,73 +3422,430 @@
           "class": "OTHER",
           "segment": "UNKNOWN",
           "is_main": true,
-          "question": "Will NC State reach 50 points before North Carolina?",
-          "line": 50,
-          "slug": "astatc-cbb-ncar-ncst-2026-12-15-race50-ncst",
+          "question": "Will the BOS Celtics reach 10 points before the WAS Wizards?",
+          "line": 10,
+          "slug": "astatc-nba-was-bos-2026-12-16-race10-bos",
           "sides": [
             {
-              "identifier": "astatc-cbb-ncar-ncst-2026-12-15-race50-ncst",
-              "teamId": 1692,
-              "price": 0.44
+              "identifier": "astatc-nba-was-bos-2026-12-16-race10-bos",
+              "teamId": 17,
+              "price": 0.59
             },
             {
-              "identifier": "astatc-cbb-ncar-ncst-2026-12-15-race50-ncst",
-              "teamId": 1692,
-              "price": 0.56
+              "identifier": "astatc-nba-was-bos-2026-12-16-race10-bos",
+              "teamId": 17,
+              "price": 0.67
+            }
+          ]
+        },
+        "BASKETBALL_TEAM_FIRST_HALF_WINNER": {
+          "class": "WINNER",
+          "segment": "FIRST_HALF",
+          "is_main": true,
+          "question": "Will the DEN Nuggets win the first half vs the POR Trail Blazers?",
+          "line": null,
+          "slug": "atc-nba-den-por-2026-12-15-fh-den",
+          "sides": [
+            {
+              "identifier": "atc-nba-den-por-2026-12-15-fh-den",
+              "teamId": 40,
+              "price": 0.51
+            },
+            {
+              "identifier": "atc-nba-den-por-2026-12-15-fh-den",
+              "teamId": 40,
+              "price": 0.53
+            }
+          ]
+        },
+        "BASKETBALL_TEAM_FIRST_QUARTER_WINNER": {
+          "class": "WINNER",
+          "segment": "FIRST_QUARTER",
+          "is_main": true,
+          "question": "Will the DEN Nuggets win the first quarter vs the POR Trail Blazers?",
+          "line": null,
+          "slug": "atc-nba-den-por-2026-12-15-q1-den",
+          "sides": [
+            {
+              "identifier": "atc-nba-den-por-2026-12-15-q1-den",
+              "teamId": 40,
+              "price": 0.49
+            },
+            {
+              "identifier": "atc-nba-den-por-2026-12-15-q1-den",
+              "teamId": 40,
+              "price": 0.51
+            }
+          ]
+        },
+        "BASKETBALL_TEAM_SECOND_HALF_WINNER": {
+          "class": "WINNER",
+          "segment": "SECOND_HALF",
+          "is_main": true,
+          "question": "Will the DEN Nuggets win the second half vs the POR Trail Blazers?",
+          "line": null,
+          "slug": "atc-nba-den-por-2026-12-15-sh-den",
+          "sides": [
+            {
+              "identifier": "atc-nba-den-por-2026-12-15-sh-den",
+              "teamId": 40,
+              "price": 0.5
+            },
+            {
+              "identifier": "atc-nba-den-por-2026-12-15-sh-den",
+              "teamId": 40,
+              "price": 0.51
+            }
+          ]
+        },
+        "BASKETBALL_TEAM_SECOND_QUARTER_WINNER": {
+          "class": "WINNER",
+          "segment": "SECOND_QUARTER",
+          "is_main": true,
+          "question": "Will the DEN Nuggets win the second quarter vs the POR Trail Blazers?",
+          "line": null,
+          "slug": "atc-nba-den-por-2026-12-15-q2-den",
+          "sides": [
+            {
+              "identifier": "atc-nba-den-por-2026-12-15-q2-den",
+              "teamId": 40,
+              "price": 0.48
+            },
+            {
+              "identifier": "atc-nba-den-por-2026-12-15-q2-den",
+              "teamId": 40,
+              "price": 0.5
+            }
+          ]
+        },
+        "BASKETBALL_TEAM_THIRD_QUARTER_WINNER": {
+          "class": "WINNER",
+          "segment": "THIRD_QUARTER",
+          "is_main": true,
+          "question": "Will the DEN Nuggets win the third quarter vs the POR Trail Blazers?",
+          "line": null,
+          "slug": "atc-nba-den-por-2026-12-15-q3-den",
+          "sides": [
+            {
+              "identifier": "atc-nba-den-por-2026-12-15-q3-den",
+              "teamId": 40,
+              "price": 0.48
+            },
+            {
+              "identifier": "atc-nba-den-por-2026-12-15-q3-den",
+              "teamId": 40,
+              "price": 0.5
+            }
+          ]
+        },
+        "BASKETBALL_TEAM_FOURTH_QUARTER_WINNER": {
+          "class": "WINNER",
+          "segment": "FOURTH_QUARTER",
+          "is_main": true,
+          "question": "Will the DEN Nuggets win the fourth quarter vs the POR Trail Blazers?",
+          "line": null,
+          "slug": "atc-nba-den-por-2026-12-15-q4-den",
+          "sides": [
+            {
+              "identifier": "atc-nba-den-por-2026-12-15-q4-den",
+              "teamId": 40,
+              "price": 0.48
+            },
+            {
+              "identifier": "atc-nba-den-por-2026-12-15-q4-den",
+              "teamId": 40,
+              "price": 0.49
+            }
+          ]
+        },
+        "BASKETBALL_PLAYER_TRIPLE_DOUBLE": {
+          "class": "OTHER",
+          "segment": "UNKNOWN",
+          "is_main": false,
+          "question": "Will Nikola Jokic record a triple-double in DEN Nuggets vs. POR Trail Blazers?",
+          "line": null,
+          "slug": "astatc-nba-den-por-2026-12-15-td-nikjok",
+          "sides": [
+            {
+              "identifier": "astatc-nba-den-por-2026-12-15-td-nikjok",
+              "teamId": 40,
+              "price": 0.32
+            },
+            {
+              "identifier": "astatc-nba-den-por-2026-12-15-td-nikjok",
+              "teamId": 40,
+              "price": 0.37
+            }
+          ]
+        },
+        "BASKETBALL_GAME_WINNING_MARGIN": {
+          "class": "OTHER",
+          "segment": "UNKNOWN",
+          "is_main": false,
+          "question": "Will the DEN Nuggets beat the POR Trail Blazers by 1-5 points?",
+          "line": null,
+          "slug": "astatc-nba-den-por-2026-12-15-wm-den-1-5",
+          "sides": [
+            {
+              "identifier": "astatc-nba-den-por-2026-12-15-wm-den-1-5",
+              "teamId": null,
+              "price": 0.14
+            },
+            {
+              "identifier": "astatc-nba-den-por-2026-12-15-wm-den-1-5",
+              "teamId": null,
+              "price": 0.15
+            }
+          ]
+        },
+        "BASKETBALL_GAME_OVERTIME": {
+          "class": "OTHER",
+          "segment": "UNKNOWN",
+          "is_main": false,
+          "question": "Will DEN Nuggets vs. POR Trail Blazers go to overtime?",
+          "line": 0.5,
+          "slug": "astatc-nba-den-por-2026-12-15-ot",
+          "sides": [
+            {
+              "identifier": "astatc-nba-den-por-2026-12-15-ot",
+              "teamId": null,
+              "price": 0.06
+            },
+            {
+              "identifier": "astatc-nba-den-por-2026-12-15-ot",
+              "teamId": null,
+              "price": 0.07
             }
           ]
         }
       },
       "error": null,
       "example_event": {
-        "slug": "cbb-nal-mhst-2026-12-15",
-        "title": "North Alabama vs. Morehead State",
-        "start": "2026-12-15T22:00:00Z"
+        "slug": "nba-den-por-2026-12-15",
+        "title": "DEN Nuggets vs. POR Trail Blazers",
+        "start": "2026-12-16T04:00:00Z"
+      }
+    },
+    {
+      "sport": "ncaab",
+      "slug": "cbb",
+      "slug_listed": true,
+      "events": 410,
+      "upcoming_in_horizon": 44,
+      "market_types": {
+        "BASKETBALL_TEAM_FULL_GAME_WINNER": 410,
+        "BASKETBALL_TEAM_FULL_GAME_SPREAD": 1076,
+        "BASKETBALL_GAME_RACE_TO_POINTS": 310,
+        "BASKETBALL_TEAM_FULL_GAME_TOTAL": 1133,
+        "BASKETBALL_TEAM_TOTAL_POINTS": 252,
+        "BASKETBALL_TEAM_FIRST_HALF_SPREAD": 85,
+        "BASKETBALL_TEAM_FIRST_HALF_TOTAL": 85
+      },
+      "market_classes": {
+        "WINNER/FULL_GAME": 410,
+        "SPREAD/FULL_GAME": 1076,
+        "OTHER/UNKNOWN": 562,
+        "TOTAL/FULL_GAME": 1133,
+        "SPREAD/FIRST_HALF": 85,
+        "TOTAL/FIRST_HALF": 85
+      },
+      "main_lines_in_horizon": 165,
+      "unclassified": [
+        "BASKETBALL_GAME_RACE_TO_POINTS",
+        "BASKETBALL_TEAM_TOTAL_POINTS"
+      ],
+      "examples": {
+        "BASKETBALL_TEAM_FULL_GAME_WINNER": {
+          "class": "WINNER",
+          "segment": "FULL_GAME",
+          "is_main": true,
+          "question": "Who will win in the upcoming basketball event Sam Houston vs Omaha scheduled for December 15, 2026 at 8:45PM ET?",
+          "line": null,
+          "slug": "aec-cbb-smho-neom-2026-12-15",
+          "sides": [
+            {
+              "identifier": "aec-cbb-smho-neom-2026-12-15",
+              "teamId": 1952,
+              "price": 0.79
+            },
+            {
+              "identifier": "aec-cbb-smho-neom-2026-12-15",
+              "teamId": 1973,
+              "price": 0.8
+            }
+          ]
+        },
+        "BASKETBALL_TEAM_FULL_GAME_SPREAD": {
+          "class": "SPREAD",
+          "segment": "FULL_GAME",
+          "is_main": true,
+          "question": "Will West Ga. cover +31.5 vs Georgia in West Ga. vs. Georgia?",
+          "line": 31.5,
+          "slug": "asc-cbb-uwg-ga-2026-12-16-pos-31pt5",
+          "sides": [
+            {
+              "identifier": "asc-cbb-uwg-ga-2026-12-16-pos-31pt5",
+              "teamId": 2024,
+              "price": 0.54
+            },
+            {
+              "identifier": "asc-cbb-uwg-ga-2026-12-16-pos-31pt5",
+              "teamId": 1929,
+              "price": 0.55
+            }
+          ]
+        },
+        "BASKETBALL_GAME_RACE_TO_POINTS": {
+          "class": "OTHER",
+          "segment": "UNKNOWN",
+          "is_main": true,
+          "question": "Will Georgetown reach 10 points before Sacred Heart?",
+          "line": 10,
+          "slug": "astatc-cbb-sacred-george-2026-12-16-race10-george",
+          "sides": [
+            {
+              "identifier": "astatc-cbb-sacred-george-2026-12-16-race10-george",
+              "teamId": 1721,
+              "price": 0.7
+            },
+            {
+              "identifier": "astatc-cbb-sacred-george-2026-12-16-race10-george",
+              "teamId": 1721,
+              "price": 0.81
+            }
+          ]
+        },
+        "BASKETBALL_TEAM_FULL_GAME_TOTAL": {
+          "class": "TOTAL",
+          "segment": "FULL_GAME",
+          "is_main": true,
+          "question": "Will the total in West Ga. vs. Georgia be more than 160.5?",
+          "line": 160.5,
+          "slug": "tsc-cbb-uwg-ga-2026-12-16-160pt5",
+          "sides": [
+            {
+              "identifier": "tsc-cbb-uwg-ga-2026-12-16-160pt5",
+              "teamId": null,
+              "price": 0.5
+            },
+            {
+              "identifier": "tsc-cbb-uwg-ga-2026-12-16-160pt5",
+              "teamId": null,
+              "price": 0.52
+            }
+          ]
+        },
+        "BASKETBALL_TEAM_TOTAL_POINTS": {
+          "class": "OTHER",
+          "segment": "UNKNOWN",
+          "is_main": true,
+          "question": "Will West Ga. score more than 64.5 points in West Ga. vs. Georgia?",
+          "line": 64.5,
+          "slug": "tsc-cbb-uwg-ga-2026-12-16-tt-uwg-fg-64pt5",
+          "sides": [
+            {
+              "identifier": "tsc-cbb-uwg-ga-2026-12-16-tt-uwg-fg-64pt5",
+              "teamId": 2024,
+              "price": 0.43
+            },
+            {
+              "identifier": "tsc-cbb-uwg-ga-2026-12-16-tt-uwg-fg-64pt5",
+              "teamId": 2024,
+              "price": 0.56
+            }
+          ]
+        },
+        "BASKETBALL_TEAM_FIRST_HALF_SPREAD": {
+          "class": "SPREAD",
+          "segment": "FIRST_HALF",
+          "is_main": true,
+          "question": "Will Norfolk State cover +6.5 vs Columbia in the first half of Norfolk State vs. Columbia?",
+          "line": 6.5,
+          "slug": "asc-cbb-norfst-colmb-2026-12-16-fh-pos-6pt5",
+          "sides": [
+            {
+              "identifier": "asc-cbb-norfst-colmb-2026-12-16-fh-pos-6pt5",
+              "teamId": 1850,
+              "price": 0.22
+            },
+            {
+              "identifier": "asc-cbb-norfst-colmb-2026-12-16-fh-pos-6pt5",
+              "teamId": 1818,
+              "price": 0.71
+            }
+          ]
+        },
+        "BASKETBALL_TEAM_FIRST_HALF_TOTAL": {
+          "class": "TOTAL",
+          "segment": "FIRST_HALF",
+          "is_main": true,
+          "question": "Will the first half total in Norfolk State vs. Columbia be more than 67.5?",
+          "line": 67.5,
+          "slug": "tsc-cbb-norfst-colmb-2026-12-16-fh-67pt5",
+          "sides": [
+            {
+              "identifier": "tsc-cbb-norfst-colmb-2026-12-16-fh-67pt5",
+              "teamId": null,
+              "price": 0.27
+            },
+            {
+              "identifier": "tsc-cbb-norfst-colmb-2026-12-16-fh-67pt5",
+              "teamId": null,
+              "price": 0.78
+            }
+          ]
+        }
+      },
+      "error": null,
+      "example_event": {
+        "slug": "cbb-uwg-ga-2026-12-16",
+        "title": "West Georgia vs. Georgia",
+        "start": "2026-12-16T23:00:00Z"
       }
     },
     {
       "sport": "nhl",
       "slug": "nhl",
       "slug_listed": true,
-      "events": 32,
-      "upcoming_in_horizon": 11,
+      "events": 34,
+      "upcoming_in_horizon": 4,
       "market_types": {
-        "HOCKEY_TEAM_FULL_GAME_WINNER": 32,
-        "HOCKEY_TEAM_SECOND_PERIOD_SPREAD": 22,
-        "HOCKEY_TEAM_FIRST_PERIOD_SPREAD": 22,
-        "HOCKEY_TEAM_FULL_GAME_TOTAL": 88,
-        "HOCKEY_TEAM_TOTAL_GOALS": 132,
-        "HOCKEY_TEAM_SECOND_PERIOD_TOTAL": 44,
-        "HOCKEY_TEAM_FULL_GAME_SPREAD": 66,
-        "HOCKEY_TEAM_FIRST_PERIOD_TOTAL": 44,
-        "HOCKEY_TEAM_THIRD_PERIOD_TOTAL": 44,
-        "HOCKEY_PLAYER_POINTS": 298,
-        "HOCKEY_TEAM_THIRD_PERIOD_WINNER": 33,
-        "HOCKEY_TEAM_SECOND_PERIOD_WINNER": 33,
-        "HOCKEY_PLAYER_ASSISTS": 206,
-        "HOCKEY_TEAM_FIRST_PERIOD_WINNER": 33,
-        "HOCKEY_TEAM_REGULATION_WINNER": 33,
-        "HOCKEY_PLAYER_GOALS": 403,
-        "HOCKEY_GAME_OVERTIME": 11,
-        "HOCKEY_TEAM_THIRD_PERIOD_SPREAD": 22
+        "HOCKEY_TEAM_FULL_GAME_WINNER": 34,
+        "HOCKEY_TEAM_THIRD_PERIOD_TOTAL": 16,
+        "HOCKEY_TEAM_TOTAL_GOALS": 48,
+        "HOCKEY_TEAM_FULL_GAME_TOTAL": 32,
+        "HOCKEY_TEAM_FIRST_PERIOD_SPREAD": 8,
+        "HOCKEY_TEAM_SECOND_PERIOD_TOTAL": 16,
+        "HOCKEY_TEAM_SECOND_PERIOD_SPREAD": 8,
+        "HOCKEY_TEAM_THIRD_PERIOD_SPREAD": 8,
+        "HOCKEY_TEAM_FULL_GAME_SPREAD": 24,
+        "HOCKEY_TEAM_FIRST_PERIOD_TOTAL": 16,
+        "HOCKEY_PLAYER_POINTS": 45,
+        "HOCKEY_PLAYER_ASSISTS": 34,
+        "HOCKEY_TEAM_SECOND_PERIOD_WINNER": 12,
+        "HOCKEY_TEAM_REGULATION_WINNER": 12,
+        "HOCKEY_TEAM_THIRD_PERIOD_WINNER": 12,
+        "HOCKEY_TEAM_FIRST_PERIOD_WINNER": 12,
+        "HOCKEY_PLAYER_GOALS": 148,
+        "HOCKEY_GAME_OVERTIME": 4
       },
       "market_classes": {
-        "WINNER/FULL_GAME": 32,
-        "SPREAD/SECOND_PERIOD": 22,
-        "SPREAD/FIRST_PERIOD": 22,
-        "TOTAL/FULL_GAME": 88,
-        "OTHER/UNKNOWN": 1050,
-        "TOTAL/SECOND_PERIOD": 44,
-        "SPREAD/FULL_GAME": 66,
-        "TOTAL/FIRST_PERIOD": 44,
-        "TOTAL/THIRD_PERIOD": 44,
-        "WINNER/THIRD_PERIOD": 33,
-        "WINNER/SECOND_PERIOD": 33,
-        "WINNER/FIRST_PERIOD": 33,
-        "WINNER/REGULATION": 33,
-        "SPREAD/THIRD_PERIOD": 22
+        "WINNER/FULL_GAME": 34,
+        "TOTAL/THIRD_PERIOD": 16,
+        "OTHER/UNKNOWN": 279,
+        "TOTAL/FULL_GAME": 32,
+        "SPREAD/FIRST_PERIOD": 8,
+        "TOTAL/SECOND_PERIOD": 16,
+        "SPREAD/SECOND_PERIOD": 8,
+        "SPREAD/THIRD_PERIOD": 8,
+        "SPREAD/FULL_GAME": 24,
+        "TOTAL/FIRST_PERIOD": 16,
+        "WINNER/SECOND_PERIOD": 12,
+        "WINNER/REGULATION": 12,
+        "WINNER/THIRD_PERIOD": 12,
+        "WINNER/FIRST_PERIOD": 12
       },
-      "main_lines_in_horizon": 231,
+      "main_lines_in_horizon": 84,
       "unclassified": [
         "HOCKEY_TEAM_TOTAL_GOALS",
         "HOCKEY_PLAYER_POINTS",
@@ -3478,159 +3858,19 @@
           "class": "WINNER",
           "segment": "FULL_GAME",
           "is_main": true,
-          "question": "Who will win in the upcoming hockey event VAN Canucks vs SJS Sharks scheduled for December 15, 2026 at 3:00 AM UTC?",
+          "question": "Who will win in the upcoming hockey event WPG Jets vs STL Blues scheduled for December 16, 2026 at 1:00 AM UTC?",
           "line": null,
-          "slug": "aec-nhl-van-sj-2026-12-14",
+          "slug": "aec-nhl-wpg-stl-2026-12-15",
           "sides": [
             {
-              "identifier": "aec-nhl-van-sj-2026-12-14",
-              "teamId": 1511,
-              "price": 0.06
+              "identifier": "aec-nhl-wpg-stl-2026-12-15",
+              "teamId": 1505,
+              "price": null
             },
             {
-              "identifier": "aec-nhl-van-sj-2026-12-14",
-              "teamId": 1510,
-              "price": 0.07
-            }
-          ]
-        },
-        "HOCKEY_TEAM_SECOND_PERIOD_SPREAD": {
-          "class": "SPREAD",
-          "segment": "SECOND_PERIOD",
-          "is_main": true,
-          "question": "Will TBL Lightning cover +1.5 vs PIT Penguins in the second period of TBL vs PIT?",
-          "line": 1.5,
-          "slug": "asc-nhl-tb-pit-2026-12-15-p2-pos-1pt5",
-          "sides": [
-            {
-              "identifier": "asc-nhl-tb-pit-2026-12-15-p2-pos-1pt5",
-              "teamId": 1489,
-              "price": 0.62
-            },
-            {
-              "identifier": "asc-nhl-tb-pit-2026-12-15-p2-pos-1pt5",
-              "teamId": 1497,
+              "identifier": "aec-nhl-wpg-stl-2026-12-15",
+              "teamId": 1503,
               "price": 0.99
-            }
-          ]
-        },
-        "HOCKEY_TEAM_FIRST_PERIOD_SPREAD": {
-          "class": "SPREAD",
-          "segment": "FIRST_PERIOD",
-          "is_main": true,
-          "question": "Will TBL Lightning cover +1.5 vs PIT Penguins in the first period of TBL vs PIT?",
-          "line": 1.5,
-          "slug": "asc-nhl-tb-pit-2026-12-15-p1-pos-1pt5",
-          "sides": [
-            {
-              "identifier": "asc-nhl-tb-pit-2026-12-15-p1-pos-1pt5",
-              "teamId": 1489,
-              "price": 0.64
-            },
-            {
-              "identifier": "asc-nhl-tb-pit-2026-12-15-p1-pos-1pt5",
-              "teamId": 1497,
-              "price": 0.98
-            }
-          ]
-        },
-        "HOCKEY_TEAM_FULL_GAME_TOTAL": {
-          "class": "TOTAL",
-          "segment": "FULL_GAME",
-          "is_main": true,
-          "question": "Will the total in TBL vs PIT be more than 6.5?",
-          "line": 6.5,
-          "slug": "tsc-nhl-tb-pit-2026-12-15-6pt5",
-          "sides": [
-            {
-              "identifier": "tsc-nhl-tb-pit-2026-12-15-6pt5",
-              "teamId": null,
-              "price": 0.46
-            },
-            {
-              "identifier": "tsc-nhl-tb-pit-2026-12-15-6pt5",
-              "teamId": null,
-              "price": 0.47
-            }
-          ]
-        },
-        "HOCKEY_TEAM_TOTAL_GOALS": {
-          "class": "OTHER",
-          "segment": "UNKNOWN",
-          "is_main": true,
-          "question": "Will BUF Sabres score more than 3.5 goals in CGY vs BUF?",
-          "line": 3.5,
-          "slug": "tsc-nhl-cgy-buf-2026-12-15-tt-buf-3pt5",
-          "sides": [
-            {
-              "identifier": "tsc-nhl-cgy-buf-2026-12-15-tt-buf-3pt5",
-              "teamId": 1485,
-              "price": 0.44
-            },
-            {
-              "identifier": "tsc-nhl-cgy-buf-2026-12-15-tt-buf-3pt5",
-              "teamId": 1485,
-              "price": 0.5
-            }
-          ]
-        },
-        "HOCKEY_TEAM_SECOND_PERIOD_TOTAL": {
-          "class": "TOTAL",
-          "segment": "SECOND_PERIOD",
-          "is_main": true,
-          "question": "Will TBL vs PIT have more than 1.5 goals in the second period?",
-          "line": 1.5,
-          "slug": "tsc-nhl-tb-pit-2026-12-15-p2-1pt5",
-          "sides": [
-            {
-              "identifier": "tsc-nhl-tb-pit-2026-12-15-p2-1pt5",
-              "teamId": null,
-              "price": 0.51
-            },
-            {
-              "identifier": "tsc-nhl-tb-pit-2026-12-15-p2-1pt5",
-              "teamId": null,
-              "price": 0.76
-            }
-          ]
-        },
-        "HOCKEY_TEAM_FULL_GAME_SPREAD": {
-          "class": "SPREAD",
-          "segment": "FULL_GAME",
-          "is_main": true,
-          "question": "Will the TBL Lightning cover -1.5 vs the PIT Penguins in TBL vs PIT?",
-          "line": -1.5,
-          "slug": "asc-nhl-tb-pit-2026-12-15-neg-1pt5",
-          "sides": [
-            {
-              "identifier": "asc-nhl-tb-pit-2026-12-15-neg-1pt5",
-              "teamId": 1489,
-              "price": 0.3
-            },
-            {
-              "identifier": "asc-nhl-tb-pit-2026-12-15-neg-1pt5",
-              "teamId": 1497,
-              "price": 0.31
-            }
-          ]
-        },
-        "HOCKEY_TEAM_FIRST_PERIOD_TOTAL": {
-          "class": "TOTAL",
-          "segment": "FIRST_PERIOD",
-          "is_main": true,
-          "question": "Will TBL vs PIT have more than 1.5 goals in the first period?",
-          "line": 1.5,
-          "slug": "tsc-nhl-tb-pit-2026-12-15-p1-1pt5",
-          "sides": [
-            {
-              "identifier": "tsc-nhl-tb-pit-2026-12-15-p1-1pt5",
-              "teamId": null,
-              "price": 0.45
-            },
-            {
-              "identifier": "tsc-nhl-tb-pit-2026-12-15-p1-1pt5",
-              "teamId": null,
-              "price": 0.66
             }
           ]
         },
@@ -3638,79 +3878,199 @@
           "class": "TOTAL",
           "segment": "THIRD_PERIOD",
           "is_main": true,
-          "question": "Will TBL vs PIT have more than 2.5 goals in the third period?",
+          "question": "Will NYR vs PHI have more than 2.5 goals in the third period?",
           "line": 2.5,
-          "slug": "tsc-nhl-tb-pit-2026-12-15-p3-2pt5",
+          "slug": "tsc-nhl-nyr-phi-2026-12-16-p3-2pt5",
           "sides": [
             {
-              "identifier": "tsc-nhl-tb-pit-2026-12-15-p3-2pt5",
+              "identifier": "tsc-nhl-nyr-phi-2026-12-16-p3-2pt5",
               "teamId": null,
-              "price": 0.19
+              "price": 0.31
             },
             {
-              "identifier": "tsc-nhl-tb-pit-2026-12-15-p3-2pt5",
+              "identifier": "tsc-nhl-nyr-phi-2026-12-16-p3-2pt5",
               "teamId": null,
-              "price": 0.6
+              "price": 0.46
+            }
+          ]
+        },
+        "HOCKEY_TEAM_TOTAL_GOALS": {
+          "class": "OTHER",
+          "segment": "UNKNOWN",
+          "is_main": true,
+          "question": "Will NYR Rangers score more than 2.5 goals in NYR vs PHI?",
+          "line": 2.5,
+          "slug": "tsc-nhl-nyr-phi-2026-12-16-tt-nyr-2pt5",
+          "sides": [
+            {
+              "identifier": "tsc-nhl-nyr-phi-2026-12-16-tt-nyr-2pt5",
+              "teamId": 1495,
+              "price": 0.52
+            },
+            {
+              "identifier": "tsc-nhl-nyr-phi-2026-12-16-tt-nyr-2pt5",
+              "teamId": 1495,
+              "price": 0.54
+            }
+          ]
+        },
+        "HOCKEY_TEAM_FULL_GAME_TOTAL": {
+          "class": "TOTAL",
+          "segment": "FULL_GAME",
+          "is_main": true,
+          "question": "Will the total in NYR vs PHI be more than 6.5?",
+          "line": 6.5,
+          "slug": "tsc-nhl-nyr-phi-2026-12-16-6pt5",
+          "sides": [
+            {
+              "identifier": "tsc-nhl-nyr-phi-2026-12-16-6pt5",
+              "teamId": null,
+              "price": 0.44
+            },
+            {
+              "identifier": "tsc-nhl-nyr-phi-2026-12-16-6pt5",
+              "teamId": null,
+              "price": 0.45
+            }
+          ]
+        },
+        "HOCKEY_TEAM_FIRST_PERIOD_SPREAD": {
+          "class": "SPREAD",
+          "segment": "FIRST_PERIOD",
+          "is_main": true,
+          "question": "Will NYR Rangers cover +1.5 vs PHI Flyers in the first period of NYR vs PHI?",
+          "line": 1.5,
+          "slug": "asc-nhl-nyr-phi-2026-12-16-p1-pos-1pt5",
+          "sides": [
+            {
+              "identifier": "asc-nhl-nyr-phi-2026-12-16-p1-pos-1pt5",
+              "teamId": 1495,
+              "price": 0.78
+            },
+            {
+              "identifier": "asc-nhl-nyr-phi-2026-12-16-p1-pos-1pt5",
+              "teamId": 1496,
+              "price": 0.94
+            }
+          ]
+        },
+        "HOCKEY_TEAM_SECOND_PERIOD_TOTAL": {
+          "class": "TOTAL",
+          "segment": "SECOND_PERIOD",
+          "is_main": true,
+          "question": "Will NYR vs PHI have more than 1.5 goals in the second period?",
+          "line": 1.5,
+          "slug": "tsc-nhl-nyr-phi-2026-12-16-p2-1pt5",
+          "sides": [
+            {
+              "identifier": "tsc-nhl-nyr-phi-2026-12-16-p2-1pt5",
+              "teamId": null,
+              "price": 0.53
+            },
+            {
+              "identifier": "tsc-nhl-nyr-phi-2026-12-16-p2-1pt5",
+              "teamId": null,
+              "price": 0.65
+            }
+          ]
+        },
+        "HOCKEY_TEAM_SECOND_PERIOD_SPREAD": {
+          "class": "SPREAD",
+          "segment": "SECOND_PERIOD",
+          "is_main": true,
+          "question": "Will NYR Rangers cover +1.5 vs PHI Flyers in the second period of NYR vs PHI?",
+          "line": 1.5,
+          "slug": "asc-nhl-nyr-phi-2026-12-16-p2-pos-1pt5",
+          "sides": [
+            {
+              "identifier": "asc-nhl-nyr-phi-2026-12-16-p2-pos-1pt5",
+              "teamId": 1495,
+              "price": 0.8
+            },
+            {
+              "identifier": "asc-nhl-nyr-phi-2026-12-16-p2-pos-1pt5",
+              "teamId": 1496,
+              "price": 0.92
+            }
+          ]
+        },
+        "HOCKEY_TEAM_THIRD_PERIOD_SPREAD": {
+          "class": "SPREAD",
+          "segment": "THIRD_PERIOD",
+          "is_main": true,
+          "question": "Will NYR Rangers cover +1.5 vs PHI Flyers in the third period of NYR vs PHI?",
+          "line": 1.5,
+          "slug": "asc-nhl-nyr-phi-2026-12-16-p3-pos-1pt5",
+          "sides": [
+            {
+              "identifier": "asc-nhl-nyr-phi-2026-12-16-p3-pos-1pt5",
+              "teamId": 1495,
+              "price": 0.72
+            },
+            {
+              "identifier": "asc-nhl-nyr-phi-2026-12-16-p3-pos-1pt5",
+              "teamId": 1496,
+              "price": 0.92
+            }
+          ]
+        },
+        "HOCKEY_TEAM_FULL_GAME_SPREAD": {
+          "class": "SPREAD",
+          "segment": "FULL_GAME",
+          "is_main": true,
+          "question": "Will the NYR Rangers cover 1.5 vs the PHI Flyers in NYR vs PHI?",
+          "line": 1.5,
+          "slug": "asc-nhl-nyr-phi-2026-12-16-pos-1pt5",
+          "sides": [
+            {
+              "identifier": "asc-nhl-nyr-phi-2026-12-16-pos-1pt5",
+              "teamId": 1495,
+              "price": 0.63
+            },
+            {
+              "identifier": "asc-nhl-nyr-phi-2026-12-16-pos-1pt5",
+              "teamId": 1496,
+              "price": 0.64
+            }
+          ]
+        },
+        "HOCKEY_TEAM_FIRST_PERIOD_TOTAL": {
+          "class": "TOTAL",
+          "segment": "FIRST_PERIOD",
+          "is_main": true,
+          "question": "Will NYR vs PHI have more than 1.5 goals in the first period?",
+          "line": 1.5,
+          "slug": "tsc-nhl-nyr-phi-2026-12-16-p1-1pt5",
+          "sides": [
+            {
+              "identifier": "tsc-nhl-nyr-phi-2026-12-16-p1-1pt5",
+              "teamId": null,
+              "price": 0.47
+            },
+            {
+              "identifier": "tsc-nhl-nyr-phi-2026-12-16-p1-1pt5",
+              "teamId": null,
+              "price": 0.55
             }
           ]
         },
         "HOCKEY_PLAYER_POINTS": {
           "class": "OTHER",
           "segment": "UNKNOWN",
-          "is_main": true,
-          "question": "Will John Carlson record at least 1 points in TBL vs PIT?",
+          "is_main": false,
+          "question": "Will Mika Zibanejad record at least 1 points in NYR vs PHI?",
           "line": 1,
-          "slug": "astatc-nhl-tb-pit-2026-12-15-pts-johcar-gte1",
+          "slug": "astatc-nhl-nyr-phi-2026-12-16-pts-mikzib-gte1",
           "sides": [
             {
-              "identifier": "astatc-nhl-tb-pit-2026-12-15-pts-johcar-gte1",
-              "teamId": 1489,
-              "price": 0.54
+              "identifier": "astatc-nhl-nyr-phi-2026-12-16-pts-mikzib-gte1",
+              "teamId": 1495,
+              "price": 0.15
             },
             {
-              "identifier": "astatc-nhl-tb-pit-2026-12-15-pts-johcar-gte1",
-              "teamId": 1489,
-              "price": 0.56
-            }
-          ]
-        },
-        "HOCKEY_TEAM_THIRD_PERIOD_WINNER": {
-          "class": "WINNER",
-          "segment": "THIRD_PERIOD",
-          "is_main": true,
-          "question": "Will TBL Lightning win the third period of TBL vs PIT?",
-          "line": null,
-          "slug": "atc-nhl-tb-pit-2026-12-15-p3-tb",
-          "sides": [
-            {
-              "identifier": "atc-nhl-tb-pit-2026-12-15-p3-tb",
-              "teamId": 1489,
-              "price": 0.28
-            },
-            {
-              "identifier": "atc-nhl-tb-pit-2026-12-15-p3-tb",
-              "teamId": 1489,
-              "price": 0.59
-            }
-          ]
-        },
-        "HOCKEY_TEAM_SECOND_PERIOD_WINNER": {
-          "class": "WINNER",
-          "segment": "SECOND_PERIOD",
-          "is_main": true,
-          "question": "Will TBL Lightning win the second period of TBL vs PIT?",
-          "line": null,
-          "slug": "atc-nhl-tb-pit-2026-12-15-p2-tb",
-          "sides": [
-            {
-              "identifier": "atc-nhl-tb-pit-2026-12-15-p2-tb",
-              "teamId": 1489,
-              "price": 0.36
-            },
-            {
-              "identifier": "atc-nhl-tb-pit-2026-12-15-p2-tb",
-              "teamId": 1489,
-              "price": 0.51
+              "identifier": "astatc-nhl-nyr-phi-2026-12-16-pts-mikzib-gte1",
+              "teamId": 1495,
+              "price": 0.6
             }
           ]
         },
@@ -3718,38 +4078,38 @@
           "class": "OTHER",
           "segment": "UNKNOWN",
           "is_main": false,
-          "question": "Will Jake Guentzel record at least 1 assists in TBL vs PIT?",
+          "question": "Will Adam Fox record at least 1 assists in NYR vs PHI?",
           "line": 1,
-          "slug": "astatc-nhl-tb-pit-2026-12-15-ast-jakgue-gte1",
+          "slug": "astatc-nhl-nyr-phi-2026-12-16-ast-adafox-gte1",
           "sides": [
             {
-              "identifier": "astatc-nhl-tb-pit-2026-12-15-ast-jakgue-gte1",
-              "teamId": 1489,
-              "price": 0.03
+              "identifier": "astatc-nhl-nyr-phi-2026-12-16-ast-adafox-gte1",
+              "teamId": 1495,
+              "price": 0.51
             },
             {
-              "identifier": "astatc-nhl-tb-pit-2026-12-15-ast-jakgue-gte1",
-              "teamId": 1489,
-              "price": 0.5
+              "identifier": "astatc-nhl-nyr-phi-2026-12-16-ast-adafox-gte1",
+              "teamId": 1495,
+              "price": null
             }
           ]
         },
-        "HOCKEY_TEAM_FIRST_PERIOD_WINNER": {
+        "HOCKEY_TEAM_SECOND_PERIOD_WINNER": {
           "class": "WINNER",
-          "segment": "FIRST_PERIOD",
+          "segment": "SECOND_PERIOD",
           "is_main": true,
-          "question": "Will TBL Lightning win the first period of TBL vs PIT?",
+          "question": "Will PHI Flyers win the second period of NYR vs PHI?",
           "line": null,
-          "slug": "atc-nhl-tb-pit-2026-12-15-p1-tb",
+          "slug": "atc-nhl-nyr-phi-2026-12-16-p2-phi",
           "sides": [
             {
-              "identifier": "atc-nhl-tb-pit-2026-12-15-p1-tb",
-              "teamId": 1489,
-              "price": 0.33
+              "identifier": "atc-nhl-nyr-phi-2026-12-16-p2-phi",
+              "teamId": 1496,
+              "price": 0.39
             },
             {
-              "identifier": "atc-nhl-tb-pit-2026-12-15-p1-tb",
-              "teamId": 1489,
+              "identifier": "atc-nhl-nyr-phi-2026-12-16-p2-phi",
+              "teamId": 1496,
               "price": 0.48
             }
           ]
@@ -3758,39 +4118,79 @@
           "class": "WINNER",
           "segment": "REGULATION",
           "is_main": true,
-          "question": "Will TBL Lightning lead after regulation of TBL vs PIT?",
+          "question": "Will PHI Flyers lead after regulation of NYR vs PHI?",
           "line": null,
-          "slug": "atc-nhl-tb-pit-2026-12-15-reg-tb",
+          "slug": "atc-nhl-nyr-phi-2026-12-16-reg-phi",
           "sides": [
             {
-              "identifier": "atc-nhl-tb-pit-2026-12-15-reg-tb",
-              "teamId": 1489,
+              "identifier": "atc-nhl-nyr-phi-2026-12-16-reg-phi",
+              "teamId": 1496,
+              "price": 0.36
+            },
+            {
+              "identifier": "atc-nhl-nyr-phi-2026-12-16-reg-phi",
+              "teamId": 1496,
+              "price": 0.46
+            }
+          ]
+        },
+        "HOCKEY_TEAM_THIRD_PERIOD_WINNER": {
+          "class": "WINNER",
+          "segment": "THIRD_PERIOD",
+          "is_main": true,
+          "question": "Will PHI Flyers win the third period of NYR vs PHI?",
+          "line": null,
+          "slug": "atc-nhl-nyr-phi-2026-12-16-p3-phi",
+          "sides": [
+            {
+              "identifier": "atc-nhl-nyr-phi-2026-12-16-p3-phi",
+              "teamId": 1496,
               "price": 0.41
             },
             {
-              "identifier": "atc-nhl-tb-pit-2026-12-15-reg-tb",
-              "teamId": 1489,
+              "identifier": "atc-nhl-nyr-phi-2026-12-16-p3-phi",
+              "teamId": 1496,
               "price": 0.45
+            }
+          ]
+        },
+        "HOCKEY_TEAM_FIRST_PERIOD_WINNER": {
+          "class": "WINNER",
+          "segment": "FIRST_PERIOD",
+          "is_main": true,
+          "question": "Will PHI Flyers win the first period of NYR vs PHI?",
+          "line": null,
+          "slug": "atc-nhl-nyr-phi-2026-12-16-p1-phi",
+          "sides": [
+            {
+              "identifier": "atc-nhl-nyr-phi-2026-12-16-p1-phi",
+              "teamId": 1496,
+              "price": 0.4
+            },
+            {
+              "identifier": "atc-nhl-nyr-phi-2026-12-16-p1-phi",
+              "teamId": 1496,
+              "price": 0.43
             }
           ]
         },
         "HOCKEY_PLAYER_GOALS": {
           "class": "OTHER",
           "segment": "UNKNOWN",
-          "is_main": true,
-          "question": "Will Sam Reinhart record at least 1 goals in FLA vs BOS?",
+          "is_main": false,
+          "question": "Will Mika Zibanejad record at least 1 goals in NYR vs PHI?",
           "line": 1,
-          "slug": "astatc-nhl-fla-bos-2026-12-15-goals-samrei-gte1",
+          "slug": "astatc-nhl-nyr-phi-2026-12-16-goals-mikzib-gte1",
           "sides": [
             {
-              "identifier": "astatc-nhl-fla-bos-2026-12-15-goals-samrei-gte1",
-              "teamId": 1491,
-              "price": 0.31
+              "identifier": "astatc-nhl-nyr-phi-2026-12-16-goals-mikzib-gte1",
+              "teamId": 1495,
+              "price": 0.27
             },
             {
-              "identifier": "astatc-nhl-fla-bos-2026-12-15-goals-samrei-gte1",
-              "teamId": 1491,
-              "price": 0.33
+              "identifier": "astatc-nhl-nyr-phi-2026-12-16-goals-mikzib-gte1",
+              "teamId": 1495,
+              "price": 0.32
             }
           ]
         },
@@ -3798,61 +4198,41 @@
           "class": "OTHER",
           "segment": "UNKNOWN",
           "is_main": false,
-          "question": "Will the NHL hockey game between Lightning and Penguins on 2026-12-15 go into Overtime?",
+          "question": "Will the NHL hockey game between Rangers and Flyers on 2026-12-16 go into Overtime?",
           "line": 0.5,
-          "slug": "astatc-nhl-tb-pit-2026-12-15-ot",
+          "slug": "astatc-nhl-nyr-phi-2026-12-16-ot",
           "sides": [
             {
-              "identifier": "astatc-nhl-tb-pit-2026-12-15-ot",
-              "teamId": 1497,
-              "price": 0.18
+              "identifier": "astatc-nhl-nyr-phi-2026-12-16-ot",
+              "teamId": 1496,
+              "price": 0.2
             },
             {
-              "identifier": "astatc-nhl-tb-pit-2026-12-15-ot",
-              "teamId": 1497,
-              "price": 0.24
-            }
-          ]
-        },
-        "HOCKEY_TEAM_THIRD_PERIOD_SPREAD": {
-          "class": "SPREAD",
-          "segment": "THIRD_PERIOD",
-          "is_main": true,
-          "question": "Will TBL Lightning cover +1.5 vs PIT Penguins in the third period of TBL vs PIT?",
-          "line": 1.5,
-          "slug": "asc-nhl-tb-pit-2026-12-15-p3-pos-1pt5",
-          "sides": [
-            {
-              "identifier": "asc-nhl-tb-pit-2026-12-15-p3-pos-1pt5",
-              "teamId": 1489,
-              "price": 0.01
-            },
-            {
-              "identifier": "asc-nhl-tb-pit-2026-12-15-p3-pos-1pt5",
-              "teamId": 1497,
-              "price": 0.99
+              "identifier": "astatc-nhl-nyr-phi-2026-12-16-ot",
+              "teamId": 1496,
+              "price": 0.23
             }
           ]
         }
       },
       "error": null,
       "example_event": {
-        "slug": "nhl-tb-pit-2026-12-15",
-        "title": "TBL Lightning vs. PIT Penguins",
-        "start": "2026-12-16T00:00:00Z"
+        "slug": "nhl-nyr-phi-2026-12-16",
+        "title": "NYR Rangers vs. PHI Flyers",
+        "start": "2026-12-17T00:30:00Z"
       }
     },
     {
       "sport": "nfl",
       "slug": "nfl",
       "slug_listed": true,
-      "events": 28,
+      "events": 32,
       "upcoming_in_horizon": 0,
       "market_types": {
-        "FOOTBALL_TEAM_FULL_GAME_WINNER": 28
+        "FOOTBALL_TEAM_FULL_GAME_WINNER": 32
       },
       "market_classes": {
-        "WINNER/FULL_GAME": 28
+        "WINNER/FULL_GAME": 32
       },
       "main_lines_in_horizon": 0,
       "unclassified": [],
@@ -3868,12 +4248,12 @@
             {
               "identifier": "aec-nfl-sf-lac-2026-12-17",
               "teamId": 76,
-              "price": 0.8575
+              "price": 0.85
             },
             {
               "identifier": "aec-nfl-sf-lac-2026-12-17",
               "teamId": 65,
-              "price": 0.86
+              "price": 0.8525
             }
           ]
         }
@@ -3885,42 +4265,42 @@
       "sport": "cs2",
       "slug": "cs2",
       "slug_listed": true,
-      "events": 56,
-      "upcoming_in_horizon": 42,
+      "events": 53,
+      "upcoming_in_horizon": 51,
       "market_types": {
-        "ESPORTS_SERIES_TOTAL_MAPS": 5,
-        "ESPORTS_MAP_WINNER_1": 19,
-        "ESPORTS_MAP_WINNER_2": 19,
-        "ESPORTS_MATCH_WINNER": 56,
-        "ESPORTS_SERIES_MAP_HANDICAP": 6
+        "ESPORTS_MATCH_WINNER": 53,
+        "ESPORTS_MAP_WINNER_1": 26,
+        "ESPORTS_MAP_WINNER_2": 26,
+        "ESPORTS_SERIES_TOTAL_MAPS": 13,
+        "ESPORTS_SERIES_MAP_HANDICAP": 13
       },
       "market_classes": {
-        "TOTAL/SERIES": 5,
-        "WINNER/MAP_1": 19,
-        "WINNER/MAP_2": 19,
-        "WINNER/MATCH": 56,
-        "SPREAD/SERIES": 6
+        "WINNER/MATCH": 53,
+        "WINNER/MAP_1": 26,
+        "WINNER/MAP_2": 26,
+        "TOTAL/SERIES": 13,
+        "SPREAD/SERIES": 13
       },
-      "main_lines_in_horizon": 90,
+      "main_lines_in_horizon": 129,
       "unclassified": [],
       "examples": {
-        "ESPORTS_SERIES_TOTAL_MAPS": {
-          "class": "TOTAL",
-          "segment": "SERIES",
+        "ESPORTS_MATCH_WINNER": {
+          "class": "WINNER",
+          "segment": "MATCH",
           "is_main": true,
-          "question": "Will the total in GenOne vs. G2 Ares be more than 2.5?",
-          "line": 2.5,
-          "slug": "tsc-cs2-g1-g2a-2026-12-15-tot-2pt5",
+          "question": "Who will win in the upcoming esports event Lazer Cats vs REVENIX scheduled for December 16, 2026 at 9:00 AM UTC?",
+          "line": null,
+          "slug": "aec-cs2-lc-rev-2026-12-16",
           "sides": [
             {
-              "identifier": "tsc-cs2-g1-g2a-2026-12-15-tot-2pt5",
-              "teamId": null,
-              "price": 0.46
+              "identifier": "aec-cs2-lc-rev-2026-12-16",
+              "teamId": 11706,
+              "price": 0.76
             },
             {
-              "identifier": "tsc-cs2-g1-g2a-2026-12-15-tot-2pt5",
-              "teamId": null,
-              "price": 0.56
+              "identifier": "aec-cs2-lc-rev-2026-12-16",
+              "teamId": 25335,
+              "price": 0.77
             }
           ]
         },
@@ -3928,19 +4308,19 @@
           "class": "WINNER",
           "segment": "MAP_1",
           "is_main": true,
-          "question": "Will GenOne win Map 1 vs G2 Ares?",
+          "question": "Will FORZE Reload win Map 1 vs Tulpar?",
           "line": null,
-          "slug": "astatc-cs2-g1-g2a-2026-12-15-map1",
+          "slug": "astatc-cs2-forzer-tlpr-2026-12-16-map1",
           "sides": [
             {
-              "identifier": "astatc-cs2-g1-g2a-2026-12-15-map1",
-              "teamId": 7718,
-              "price": 0.49
+              "identifier": "astatc-cs2-forzer-tlpr-2026-12-16-map1",
+              "teamId": 27383,
+              "price": 0.73
             },
             {
-              "identifier": "astatc-cs2-g1-g2a-2026-12-15-map1",
-              "teamId": 7718,
-              "price": 0.5
+              "identifier": "astatc-cs2-forzer-tlpr-2026-12-16-map1",
+              "teamId": 27383,
+              "price": 0.74
             }
           ]
         },
@@ -3948,39 +4328,39 @@
           "class": "WINNER",
           "segment": "MAP_2",
           "is_main": true,
-          "question": "Will GenOne win Map 2 vs G2 Ares?",
+          "question": "Will FORZE Reload win Map 2 vs Tulpar?",
           "line": null,
-          "slug": "astatc-cs2-g1-g2a-2026-12-15-map2",
+          "slug": "astatc-cs2-forzer-tlpr-2026-12-16-map2",
           "sides": [
             {
-              "identifier": "astatc-cs2-g1-g2a-2026-12-15-map2",
-              "teamId": 7718,
-              "price": 0.48
+              "identifier": "astatc-cs2-forzer-tlpr-2026-12-16-map2",
+              "teamId": 27383,
+              "price": 0.67
             },
             {
-              "identifier": "astatc-cs2-g1-g2a-2026-12-15-map2",
-              "teamId": 7718,
-              "price": 0.49
+              "identifier": "astatc-cs2-forzer-tlpr-2026-12-16-map2",
+              "teamId": 27383,
+              "price": 0.68
             }
           ]
         },
-        "ESPORTS_MATCH_WINNER": {
-          "class": "WINNER",
-          "segment": "MATCH",
+        "ESPORTS_SERIES_TOTAL_MAPS": {
+          "class": "TOTAL",
+          "segment": "SERIES",
           "is_main": true,
-          "question": "Who will win in the upcoming esports event GenOne vs G2 Ares scheduled for December 15, 2026 at 9:00 AM UTC?",
-          "line": null,
-          "slug": "aec-cs2-g1-g2a-2026-12-15",
+          "question": "Will the total in FORZE Reload vs. Tulpar be more than 2.5?",
+          "line": 2.5,
+          "slug": "tsc-cs2-forzer-tlpr-2026-12-16-tot-2pt5",
           "sides": [
             {
-              "identifier": "aec-cs2-g1-g2a-2026-12-15",
-              "teamId": 7718,
-              "price": 0.43
+              "identifier": "tsc-cs2-forzer-tlpr-2026-12-16-tot-2pt5",
+              "teamId": null,
+              "price": 0.36
             },
             {
-              "identifier": "aec-cs2-g1-g2a-2026-12-15",
-              "teamId": 11748,
-              "price": 0.45
+              "identifier": "tsc-cs2-forzer-tlpr-2026-12-16-tot-2pt5",
+              "teamId": null,
+              "price": 0.41
             }
           ]
         },
@@ -3988,18 +4368,18 @@
           "class": "SPREAD",
           "segment": "SERIES",
           "is_main": true,
-          "question": "Will the GenOne cover 1.5 vs the G2 Ares in GenOne vs. G2 Ares?",
-          "line": 1.5,
-          "slug": "asc-cs2-g1-g2a-2026-12-15-hcap-pos-1pt5",
+          "question": "Will the FORZE Reload cover -1.5 vs the Tulpar in FORZE Reload vs. Tulpar?",
+          "line": -1.5,
+          "slug": "asc-cs2-forzer-tlpr-2026-12-16-hcap-neg-1pt5",
           "sides": [
             {
-              "identifier": "asc-cs2-g1-g2a-2026-12-15-hcap-pos-1pt5",
-              "teamId": 7718,
-              "price": null
+              "identifier": "asc-cs2-forzer-tlpr-2026-12-16-hcap-neg-1pt5",
+              "teamId": 27383,
+              "price": 0.85
             },
             {
-              "identifier": "asc-cs2-g1-g2a-2026-12-15-hcap-pos-1pt5",
-              "teamId": 11748,
+              "identifier": "asc-cs2-forzer-tlpr-2026-12-16-hcap-neg-1pt5",
+              "teamId": 46107,
               "price": null
             }
           ]
@@ -4007,9 +4387,9 @@
       },
       "error": null,
       "example_event": {
-        "slug": "cs2-g1-g2a-2026-12-15",
-        "title": "GenOne vs. G2 Ares",
-        "start": "2026-12-15T09:00:00Z"
+        "slug": "cs2-lc-rev-2026-12-16",
+        "title": "Lazer Cats vs. REVENIX",
+        "start": "2026-12-16T09:00:00Z"
       }
     },
     {
@@ -4147,12 +4527,12 @@
             {
               "identifier": "atc-bun-fcb-bre-2026-12-18-fcb",
               "teamId": 3409,
-              "price": 0.71
+              "price": 0.73
             },
             {
               "identifier": "atc-bun-fcb-bre-2026-12-18-fcb",
               "teamId": 3409,
-              "price": 0.72
+              "price": 0.74
             }
           ]
         }
