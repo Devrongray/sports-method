@@ -1,6 +1,6 @@
 {
-  "ts": "2026-12-24T15:38:17+00:00",
-  "n_leagues": 469,
+  "ts": "2026-12-25T15:39:06+00:00",
+  "n_leagues": 470,
   "leagues": [
     {
       "slug": "testcr",
@@ -2295,6 +2295,12 @@
       "sportId": 28
     },
     {
+      "slug": "bahagrea",
+      "name": "Bahamas Great Abaco Classic",
+      "isOperational": true,
+      "sportId": 7
+    },
+    {
       "slug": "wbbl",
       "name": "WBBL",
       "isOperational": true,
@@ -2445,6 +2451,12 @@
       "sportId": 7
     },
     {
+      "slug": "masttour",
+      "name": "Masters Tournament",
+      "isOperational": true,
+      "sportId": 7
+    },
+    {
       "slug": "sonycham",
       "name": "Sony Championship Hawaii",
       "isOperational": true,
@@ -2561,12 +2573,6 @@
     {
       "slug": "nedbgolf",
       "name": "Nedbank Golf Challenge",
-      "isOperational": true,
-      "sportId": 7
-    },
-    {
-      "slug": "masttour",
-      "name": "Masters Tournament",
       "isOperational": true,
       "sportId": 7
     },
@@ -2840,102 +2846,88 @@
       "slug": "nba",
       "slug_listed": true,
       "events": 83,
-      "upcoming_in_horizon": 5,
+      "upcoming_in_horizon": 13,
       "market_types": {
-        "BASKETBALL_TEAM_FIRST_HALF_SPREAD": 95,
         "BASKETBALL_TEAM_FULL_GAME_SPREAD": 167,
-        "BASKETBALL_PLAYER_POINTS_REBOUNDS_ASSISTS": 203,
-        "BASKETBALL_PLAYER_POINTS": 213,
-        "BASKETBALL_PLAYER_REBOUNDS": 226,
-        "BASKETBALL_TEAM_THIRD_QUARTER_TOTAL": 52,
-        "BASKETBALL_TEAM_FOURTH_QUARTER_TOTAL": 52,
+        "BASKETBALL_PLAYER_ASSISTS": 215,
+        "BASKETBALL_PLAYER_POINTS_REBOUNDS_ASSISTS": 275,
+        "BASKETBALL_PLAYER_REBOUNDS": 343,
+        "BASKETBALL_TEAM_FIRST_HALF_SPREAD": 95,
         "BASKETBALL_TEAM_FOURTH_QUARTER_SPREAD": 60,
-        "BASKETBALL_PLAYER_ASSISTS": 175,
+        "BASKETBALL_PLAYER_POINTS": 347,
+        "BASKETBALL_TEAM_TOTAL_POINTS": 190,
         "BASKETBALL_TEAM_FULL_GAME_TOTAL": 146,
-        "BASKETBALL_TEAM_SECOND_QUARTER_SPREAD": 60,
-        "BASKETBALL_TEAM_TOTAL_POINTS": 152,
-        "BASKETBALL_TEAM_FIRST_QUARTER_TOTAL": 52,
-        "BASKETBALL_PLAYER_THREES": 189,
-        "BASKETBALL_TEAM_FIRST_HALF_TOTAL": 76,
-        "BASKETBALL_TEAM_FIRST_QUARTER_SPREAD": 50,
-        "BASKETBALL_PLAYER_BLOCKS": 14,
-        "BASKETBALL_TEAM_SECOND_QUARTER_TOTAL": 52,
+        "BASKETBALL_TEAM_SECOND_QUARTER_TOTAL": 65,
+        "BASKETBALL_TEAM_THIRD_QUARTER_TOTAL": 65,
         "BASKETBALL_TEAM_THIRD_QUARTER_SPREAD": 60,
-        "BASKETBALL_TEAM_TOTAL_POINTS_FIRST_HALF": 88,
-        "BASKETBALL_PLAYER_DOUBLE_DOUBLE": 35,
-        "BASKETBALL_GAME_RACE_TO_POINTS": 145,
-        "BASKETBALL_PLAYER_STEALS": 75,
+        "BASKETBALL_TEAM_SECOND_HALF_SPREAD": 95,
+        "BASKETBALL_TEAM_SECOND_QUARTER_SPREAD": 60,
+        "BASKETBALL_TEAM_FIRST_QUARTER_TOTAL": 65,
+        "BASKETBALL_TEAM_FIRST_HALF_TOTAL": 85,
+        "BASKETBALL_TEAM_FOURTH_QUARTER_TOTAL": 65,
+        "BASKETBALL_TEAM_FIRST_QUARTER_SPREAD": 50,
+        "BASKETBALL_PLAYER_THREES": 292,
+        "BASKETBALL_TEAM_SECOND_HALF_TOTAL": 95,
+        "BASKETBALL_TEAM_TOTAL_POINTS_FIRST_HALF": 110,
+        "BASKETBALL_PLAYER_BLOCKS": 91,
+        "BASKETBALL_PLAYER_DOUBLE_DOUBLE": 42,
+        "BASKETBALL_GAME_RACE_TO_POINTS": 377,
+        "BASKETBALL_PLAYER_STEALS": 146,
         "BASKETBALL_TEAM_FULL_GAME_WINNER": 83,
-        "BASKETBALL_TEAM_SECOND_HALF_WINNER": 15,
-        "BASKETBALL_TEAM_FIRST_HALF_WINNER": 15,
-        "BASKETBALL_TEAM_FIRST_QUARTER_WINNER": 15,
-        "BASKETBALL_TEAM_FOURTH_QUARTER_WINNER": 15,
-        "BASKETBALL_TEAM_THIRD_QUARTER_WINNER": 15,
-        "BASKETBALL_TEAM_SECOND_QUARTER_WINNER": 15,
-        "BASKETBALL_GAME_WINNING_MARGIN": 50,
-        "BASKETBALL_GAME_OVERTIME": 5,
-        "BASKETBALL_PLAYER_TRIPLE_DOUBLE": 10
+        "BASKETBALL_TEAM_TOTAL_POINTS_SECOND_HALF": 50,
+        "BASKETBALL_TEAM_FIRST_HALF_WINNER": 39,
+        "BASKETBALL_TEAM_FIRST_QUARTER_WINNER": 39,
+        "BASKETBALL_TEAM_SECOND_HALF_WINNER": 39,
+        "BASKETBALL_TEAM_SECOND_QUARTER_WINNER": 39,
+        "BASKETBALL_TEAM_THIRD_QUARTER_WINNER": 39,
+        "BASKETBALL_TEAM_FOURTH_QUARTER_WINNER": 39,
+        "BASKETBALL_GAME_WINNING_MARGIN": 130,
+        "BASKETBALL_GAME_OVERTIME": 13,
+        "BASKETBALL_PLAYER_TRIPLE_DOUBLE": 13
       },
       "market_classes": {
-        "SPREAD/FIRST_HALF": 95,
         "SPREAD/FULL_GAME": 167,
-        "OTHER/UNKNOWN": 1580,
-        "TOTAL/THIRD_QUARTER": 52,
-        "TOTAL/FOURTH_QUARTER": 52,
+        "OTHER/UNKNOWN": 2634,
+        "SPREAD/FIRST_HALF": 95,
         "SPREAD/FOURTH_QUARTER": 60,
         "TOTAL/FULL_GAME": 146,
-        "SPREAD/SECOND_QUARTER": 60,
-        "TOTAL/FIRST_QUARTER": 52,
-        "TOTAL/FIRST_HALF": 76,
-        "SPREAD/FIRST_QUARTER": 50,
-        "TOTAL/SECOND_QUARTER": 52,
+        "TOTAL/SECOND_QUARTER": 65,
+        "TOTAL/THIRD_QUARTER": 65,
         "SPREAD/THIRD_QUARTER": 60,
+        "SPREAD/SECOND_HALF": 95,
+        "SPREAD/SECOND_QUARTER": 60,
+        "TOTAL/FIRST_QUARTER": 65,
+        "TOTAL/FIRST_HALF": 85,
+        "TOTAL/FOURTH_QUARTER": 65,
+        "SPREAD/FIRST_QUARTER": 50,
+        "TOTAL/SECOND_HALF": 95,
         "WINNER/FULL_GAME": 83,
-        "WINNER/SECOND_HALF": 15,
-        "WINNER/FIRST_HALF": 15,
-        "WINNER/FIRST_QUARTER": 15,
-        "WINNER/FOURTH_QUARTER": 15,
-        "WINNER/THIRD_QUARTER": 15,
-        "WINNER/SECOND_QUARTER": 15
+        "WINNER/FIRST_HALF": 39,
+        "WINNER/FIRST_QUARTER": 39,
+        "WINNER/SECOND_HALF": 39,
+        "WINNER/SECOND_QUARTER": 39,
+        "WINNER/THIRD_QUARTER": 39,
+        "WINNER/FOURTH_QUARTER": 39
       },
-      "main_lines_in_horizon": 151,
+      "main_lines_in_horizon": 317,
       "unclassified": [
-        "BASKETBALL_PLAYER_POINTS_REBOUNDS_ASSISTS",
-        "BASKETBALL_PLAYER_POINTS",
-        "BASKETBALL_PLAYER_REBOUNDS",
         "BASKETBALL_PLAYER_ASSISTS",
+        "BASKETBALL_PLAYER_POINTS_REBOUNDS_ASSISTS",
+        "BASKETBALL_PLAYER_REBOUNDS",
+        "BASKETBALL_PLAYER_POINTS",
         "BASKETBALL_TEAM_TOTAL_POINTS",
         "BASKETBALL_PLAYER_THREES",
-        "BASKETBALL_PLAYER_BLOCKS",
         "BASKETBALL_TEAM_TOTAL_POINTS_FIRST_HALF",
+        "BASKETBALL_PLAYER_BLOCKS",
         "BASKETBALL_PLAYER_DOUBLE_DOUBLE",
         "BASKETBALL_GAME_RACE_TO_POINTS",
         "BASKETBALL_PLAYER_STEALS",
+        "BASKETBALL_TEAM_TOTAL_POINTS_SECOND_HALF",
         "BASKETBALL_GAME_WINNING_MARGIN",
         "BASKETBALL_GAME_OVERTIME",
         "BASKETBALL_PLAYER_TRIPLE_DOUBLE"
       ],
       "examples": {
-        "BASKETBALL_TEAM_FIRST_HALF_SPREAD": {
-          "class": "SPREAD",
-          "segment": "FIRST_HALF",
-          "is_main": true,
-          "question": "Will the SA Spurs cover -3.5 vs the NY Knicks in the first half of SA Spurs vs. NY Knicks?",
-          "line": -3.5,
-          "slug": "asc-nba-sa-ny-2026-12-25-fh-neg-3pt5",
-          "sides": [
-            {
-              "identifier": "asc-nba-sa-ny-2026-12-25-fh-neg-3pt5",
-              "teamId": 33,
-              "price": 0.44
-            },
-            {
-              "identifier": "asc-nba-sa-ny-2026-12-25-fh-neg-3pt5",
-              "teamId": 43,
-              "price": 0.48
-            }
-          ]
-        },
         "BASKETBALL_TEAM_FULL_GAME_SPREAD": {
           "class": "SPREAD",
           "segment": "FULL_GAME",
@@ -2956,41 +2948,41 @@
             }
           ]
         },
-        "BASKETBALL_PLAYER_POINTS_REBOUNDS_ASSISTS": {
+        "BASKETBALL_PLAYER_ASSISTS": {
           "class": "OTHER",
           "segment": "UNKNOWN",
           "is_main": true,
-          "question": "Will Jalen Brunson record at least 35 combined points, rebounds and assists in SA Spurs vs. NY Knicks?",
-          "line": 35,
-          "slug": "astatc-nba-sa-ny-2026-12-25-pra-jalbru-gte35",
+          "question": "Will Karl-Anthony Towns record at least 4 assists in SA Spurs vs. NY Knicks?",
+          "line": 4,
+          "slug": "astatc-nba-sa-ny-2026-12-25-ast-kartow-gte4",
           "sides": [
             {
-              "identifier": "astatc-nba-sa-ny-2026-12-25-pra-jalbru-gte35",
+              "identifier": "astatc-nba-sa-ny-2026-12-25-ast-kartow-gte4",
               "teamId": 43,
-              "price": 0.46
+              "price": 0.5
             },
             {
-              "identifier": "astatc-nba-sa-ny-2026-12-25-pra-jalbru-gte35",
+              "identifier": "astatc-nba-sa-ny-2026-12-25-ast-kartow-gte4",
               "teamId": 43,
-              "price": 0.54
+              "price": 0.51
             }
           ]
         },
-        "BASKETBALL_PLAYER_POINTS": {
+        "BASKETBALL_PLAYER_POINTS_REBOUNDS_ASSISTS": {
           "class": "OTHER",
           "segment": "UNKNOWN",
           "is_main": false,
-          "question": "Will Jalen Brunson record at least 10 points in SA Spurs vs. NY Knicks?",
+          "question": "Will Mikal Bridges record at least 10 combined points, rebounds and assists in SA Spurs vs. NY Knicks?",
           "line": 10,
-          "slug": "astatc-nba-sa-ny-2026-12-25-pts-jalbru-gte10",
+          "slug": "astatc-nba-sa-ny-2026-12-25-pra-mikbri-gte10",
           "sides": [
             {
-              "identifier": "astatc-nba-sa-ny-2026-12-25-pts-jalbru-gte10",
+              "identifier": "astatc-nba-sa-ny-2026-12-25-pra-mikbri-gte10",
               "teamId": 43,
-              "price": 0.82
+              "price": 0.98
             },
             {
-              "identifier": "astatc-nba-sa-ny-2026-12-25-pts-jalbru-gte10",
+              "identifier": "astatc-nba-sa-ny-2026-12-25-pra-mikbri-gte10",
               "teamId": 43,
               "price": 0.99
             }
@@ -3007,12 +2999,132 @@
             {
               "identifier": "astatc-nba-sa-ny-2026-12-25-reb-joshar-gte2",
               "teamId": 43,
-              "price": 0.78
+              "price": 0.98
             },
             {
               "identifier": "astatc-nba-sa-ny-2026-12-25-reb-joshar-gte2",
               "teamId": 43,
               "price": 0.99
+            }
+          ]
+        },
+        "BASKETBALL_TEAM_FIRST_HALF_SPREAD": {
+          "class": "SPREAD",
+          "segment": "FIRST_HALF",
+          "is_main": true,
+          "question": "Will the SA Spurs cover -3.5 vs the NY Knicks in the first half of SA Spurs vs. NY Knicks?",
+          "line": -3.5,
+          "slug": "asc-nba-sa-ny-2026-12-25-fh-neg-3pt5",
+          "sides": [
+            {
+              "identifier": "asc-nba-sa-ny-2026-12-25-fh-neg-3pt5",
+              "teamId": 33,
+              "price": 0.46
+            },
+            {
+              "identifier": "asc-nba-sa-ny-2026-12-25-fh-neg-3pt5",
+              "teamId": 43,
+              "price": 0.47
+            }
+          ]
+        },
+        "BASKETBALL_TEAM_FOURTH_QUARTER_SPREAD": {
+          "class": "SPREAD",
+          "segment": "FOURTH_QUARTER",
+          "is_main": true,
+          "question": "Will the SA Spurs cover -2.5 vs the NY Knicks in the fourth quarter of SA Spurs vs. NY Knicks?",
+          "line": -2.5,
+          "slug": "asc-nba-sa-ny-2026-12-25-q4-neg-2pt5",
+          "sides": [
+            {
+              "identifier": "asc-nba-sa-ny-2026-12-25-q4-neg-2pt5",
+              "teamId": 33,
+              "price": 0.38
+            },
+            {
+              "identifier": "asc-nba-sa-ny-2026-12-25-q4-neg-2pt5",
+              "teamId": 43,
+              "price": 0.39
+            }
+          ]
+        },
+        "BASKETBALL_PLAYER_POINTS": {
+          "class": "OTHER",
+          "segment": "UNKNOWN",
+          "is_main": false,
+          "question": "Will Jalen Brunson record at least 10 points in SA Spurs vs. NY Knicks?",
+          "line": 10,
+          "slug": "astatc-nba-sa-ny-2026-12-25-pts-jalbru-gte10",
+          "sides": [
+            {
+              "identifier": "astatc-nba-sa-ny-2026-12-25-pts-jalbru-gte10",
+              "teamId": 43,
+              "price": 0.97
+            },
+            {
+              "identifier": "astatc-nba-sa-ny-2026-12-25-pts-jalbru-gte10",
+              "teamId": 43,
+              "price": 0.98
+            }
+          ]
+        },
+        "BASKETBALL_TEAM_TOTAL_POINTS": {
+          "class": "OTHER",
+          "segment": "UNKNOWN",
+          "is_main": true,
+          "question": "Will DEN Nuggets score more than 119.5 points in DEN Nuggets vs. GS Warriors?",
+          "line": 119.5,
+          "slug": "tsc-nba-den-gs-2026-12-25-tt-den-fg-119pt5",
+          "sides": [
+            {
+              "identifier": "tsc-nba-den-gs-2026-12-25-tt-den-fg-119pt5",
+              "teamId": 40,
+              "price": 0.49
+            },
+            {
+              "identifier": "tsc-nba-den-gs-2026-12-25-tt-den-fg-119pt5",
+              "teamId": 40,
+              "price": 0.51
+            }
+          ]
+        },
+        "BASKETBALL_TEAM_FULL_GAME_TOTAL": {
+          "class": "TOTAL",
+          "segment": "FULL_GAME",
+          "is_main": true,
+          "question": "Will the total in SA Spurs vs. NY Knicks be more than 212.5?",
+          "line": 212.5,
+          "slug": "tsc-nba-sa-ny-2026-12-25-212pt5",
+          "sides": [
+            {
+              "identifier": "tsc-nba-sa-ny-2026-12-25-212pt5",
+              "teamId": null,
+              "price": 0.49
+            },
+            {
+              "identifier": "tsc-nba-sa-ny-2026-12-25-212pt5",
+              "teamId": null,
+              "price": 0.5
+            }
+          ]
+        },
+        "BASKETBALL_TEAM_SECOND_QUARTER_TOTAL": {
+          "class": "TOTAL",
+          "segment": "SECOND_QUARTER",
+          "is_main": true,
+          "question": "Will the second quarter total in SA Spurs vs. NY Knicks be more than 53.5?",
+          "line": 53.5,
+          "slug": "tsc-nba-sa-ny-2026-12-25-q2-53pt5",
+          "sides": [
+            {
+              "identifier": "tsc-nba-sa-ny-2026-12-25-q2-53pt5",
+              "teamId": null,
+              "price": 0.55
+            },
+            {
+              "identifier": "tsc-nba-sa-ny-2026-12-25-q2-53pt5",
+              "teamId": null,
+              "price": 0.56
             }
           ]
         },
@@ -3027,252 +3139,12 @@
             {
               "identifier": "tsc-nba-sa-ny-2026-12-25-q3-51pt5",
               "teamId": null,
-              "price": 0.56
+              "price": 0.5
             },
             {
               "identifier": "tsc-nba-sa-ny-2026-12-25-q3-51pt5",
               "teamId": null,
-              "price": 0.57
-            }
-          ]
-        },
-        "BASKETBALL_TEAM_FOURTH_QUARTER_TOTAL": {
-          "class": "TOTAL",
-          "segment": "FOURTH_QUARTER",
-          "is_main": true,
-          "question": "Will the fourth quarter total in SA Spurs vs. NY Knicks be more than 49.5?",
-          "line": 49.5,
-          "slug": "tsc-nba-sa-ny-2026-12-25-q4-49pt5",
-          "sides": [
-            {
-              "identifier": "tsc-nba-sa-ny-2026-12-25-q4-49pt5",
-              "teamId": null,
-              "price": 0.48
-            },
-            {
-              "identifier": "tsc-nba-sa-ny-2026-12-25-q4-49pt5",
-              "teamId": null,
-              "price": 0.61
-            }
-          ]
-        },
-        "BASKETBALL_TEAM_FOURTH_QUARTER_SPREAD": {
-          "class": "SPREAD",
-          "segment": "FOURTH_QUARTER",
-          "is_main": true,
-          "question": "Will the SA Spurs cover +1.5 vs the NY Knicks in the fourth quarter of SA Spurs vs. NY Knicks?",
-          "line": 1.5,
-          "slug": "asc-nba-sa-ny-2026-12-25-q4-pos-1pt5",
-          "sides": [
-            {
-              "identifier": "asc-nba-sa-ny-2026-12-25-q4-pos-1pt5",
-              "teamId": 33,
-              "price": 0.59
-            },
-            {
-              "identifier": "asc-nba-sa-ny-2026-12-25-q4-pos-1pt5",
-              "teamId": 43,
-              "price": 0.6
-            }
-          ]
-        },
-        "BASKETBALL_PLAYER_ASSISTS": {
-          "class": "OTHER",
-          "segment": "UNKNOWN",
-          "is_main": false,
-          "question": "Will Dylan Harper record at least 2 assists in SA Spurs vs. NY Knicks?",
-          "line": 2,
-          "slug": "astatc-nba-sa-ny-2026-12-25-ast-dylhar-gte2",
-          "sides": [
-            {
-              "identifier": "astatc-nba-sa-ny-2026-12-25-ast-dylhar-gte2",
-              "teamId": 33,
-              "price": 0.86
-            },
-            {
-              "identifier": "astatc-nba-sa-ny-2026-12-25-ast-dylhar-gte2",
-              "teamId": 33,
-              "price": 0.98
-            }
-          ]
-        },
-        "BASKETBALL_TEAM_FULL_GAME_TOTAL": {
-          "class": "TOTAL",
-          "segment": "FULL_GAME",
-          "is_main": true,
-          "question": "Will the total in SA Spurs vs. NY Knicks be more than 214.5?",
-          "line": 214.5,
-          "slug": "tsc-nba-sa-ny-2026-12-25-214pt5",
-          "sides": [
-            {
-              "identifier": "tsc-nba-sa-ny-2026-12-25-214pt5",
-              "teamId": null,
-              "price": 0.49
-            },
-            {
-              "identifier": "tsc-nba-sa-ny-2026-12-25-214pt5",
-              "teamId": null,
-              "price": 0.5
-            }
-          ]
-        },
-        "BASKETBALL_TEAM_SECOND_QUARTER_SPREAD": {
-          "class": "SPREAD",
-          "segment": "SECOND_QUARTER",
-          "is_main": true,
-          "question": "Will the SA Spurs cover -2.5 vs the NY Knicks in the second quarter of SA Spurs vs. NY Knicks?",
-          "line": -2.5,
-          "slug": "asc-nba-sa-ny-2026-12-25-q2-neg-2pt5",
-          "sides": [
-            {
-              "identifier": "asc-nba-sa-ny-2026-12-25-q2-neg-2pt5",
-              "teamId": 33,
-              "price": 0.36
-            },
-            {
-              "identifier": "asc-nba-sa-ny-2026-12-25-q2-neg-2pt5",
-              "teamId": 43,
-              "price": 0.5
-            }
-          ]
-        },
-        "BASKETBALL_TEAM_TOTAL_POINTS": {
-          "class": "OTHER",
-          "segment": "UNKNOWN",
-          "is_main": true,
-          "question": "Will BOS Celtics score more than 117.5 points in MIA Heat vs. BOS Celtics?",
-          "line": 117.5,
-          "slug": "tsc-nba-mia-bos-2026-12-25-tt-bos-fg-117pt5",
-          "sides": [
-            {
-              "identifier": "tsc-nba-mia-bos-2026-12-25-tt-bos-fg-117pt5",
-              "teamId": 17,
-              "price": 0.5
-            },
-            {
-              "identifier": "tsc-nba-mia-bos-2026-12-25-tt-bos-fg-117pt5",
-              "teamId": 17,
               "price": 0.51
-            }
-          ]
-        },
-        "BASKETBALL_TEAM_FIRST_QUARTER_TOTAL": {
-          "class": "TOTAL",
-          "segment": "FIRST_QUARTER",
-          "is_main": true,
-          "question": "Will the first quarter total in SA Spurs vs. NY Knicks be more than 55.5?",
-          "line": 55.5,
-          "slug": "tsc-nba-sa-ny-2026-12-25-q1-55pt5",
-          "sides": [
-            {
-              "identifier": "tsc-nba-sa-ny-2026-12-25-q1-55pt5",
-              "teamId": null,
-              "price": 0.46
-            },
-            {
-              "identifier": "tsc-nba-sa-ny-2026-12-25-q1-55pt5",
-              "teamId": null,
-              "price": 0.47
-            }
-          ]
-        },
-        "BASKETBALL_PLAYER_THREES": {
-          "class": "OTHER",
-          "segment": "UNKNOWN",
-          "is_main": false,
-          "question": "Will Julian Champagnie record at least 1 three-point field goals made in SA Spurs vs. NY Knicks?",
-          "line": 1,
-          "slug": "astatc-nba-sa-ny-2026-12-25-3pm-julcha-gte1",
-          "sides": [
-            {
-              "identifier": "astatc-nba-sa-ny-2026-12-25-3pm-julcha-gte1",
-              "teamId": 33,
-              "price": 0.86
-            },
-            {
-              "identifier": "astatc-nba-sa-ny-2026-12-25-3pm-julcha-gte1",
-              "teamId": 33,
-              "price": 0.93
-            }
-          ]
-        },
-        "BASKETBALL_TEAM_FIRST_HALF_TOTAL": {
-          "class": "TOTAL",
-          "segment": "FIRST_HALF",
-          "is_main": true,
-          "question": "Will the first half total in SA Spurs vs. NY Knicks be more than 110.5?",
-          "line": 110.5,
-          "slug": "tsc-nba-sa-ny-2026-12-25-fh-110pt5",
-          "sides": [
-            {
-              "identifier": "tsc-nba-sa-ny-2026-12-25-fh-110pt5",
-              "teamId": null,
-              "price": 0.52
-            },
-            {
-              "identifier": "tsc-nba-sa-ny-2026-12-25-fh-110pt5",
-              "teamId": null,
-              "price": 0.53
-            }
-          ]
-        },
-        "BASKETBALL_TEAM_FIRST_QUARTER_SPREAD": {
-          "class": "SPREAD",
-          "segment": "FIRST_QUARTER",
-          "is_main": true,
-          "question": "Will the SA Spurs cover -1.5 vs the NY Knicks in the first quarter of SA Spurs vs. NY Knicks?",
-          "line": -1.5,
-          "slug": "asc-nba-sa-ny-2026-12-25-q1-neg-1pt5",
-          "sides": [
-            {
-              "identifier": "asc-nba-sa-ny-2026-12-25-q1-neg-1pt5",
-              "teamId": 33,
-              "price": 0.45
-            },
-            {
-              "identifier": "asc-nba-sa-ny-2026-12-25-q1-neg-1pt5",
-              "teamId": 43,
-              "price": 0.52
-            }
-          ]
-        },
-        "BASKETBALL_PLAYER_BLOCKS": {
-          "class": "OTHER",
-          "segment": "UNKNOWN",
-          "is_main": false,
-          "question": "Will Victor Wembanyama record at least 2 blocks in SA Spurs vs. NY Knicks?",
-          "line": 2,
-          "slug": "astatc-nba-sa-ny-2026-12-25-blk-vicwem-gte2",
-          "sides": [
-            {
-              "identifier": "astatc-nba-sa-ny-2026-12-25-blk-vicwem-gte2",
-              "teamId": 33,
-              "price": 0.66
-            },
-            {
-              "identifier": "astatc-nba-sa-ny-2026-12-25-blk-vicwem-gte2",
-              "teamId": 33,
-              "price": 0.86
-            }
-          ]
-        },
-        "BASKETBALL_TEAM_SECOND_QUARTER_TOTAL": {
-          "class": "TOTAL",
-          "segment": "SECOND_QUARTER",
-          "is_main": true,
-          "question": "Will the second quarter total in SA Spurs vs. NY Knicks be more than 55.5?",
-          "line": 55.5,
-          "slug": "tsc-nba-sa-ny-2026-12-25-q2-55pt5",
-          "sides": [
-            {
-              "identifier": "tsc-nba-sa-ny-2026-12-25-q2-55pt5",
-              "teamId": null,
-              "price": 0.45
-            },
-            {
-              "identifier": "tsc-nba-sa-ny-2026-12-25-q2-55pt5",
-              "teamId": null,
-              "price": 0.46
             }
           ]
         },
@@ -3287,12 +3159,172 @@
             {
               "identifier": "asc-nba-sa-ny-2026-12-25-q3-neg-2pt5",
               "teamId": 33,
-              "price": 0.44
+              "price": 0.42
             },
             {
               "identifier": "asc-nba-sa-ny-2026-12-25-q3-neg-2pt5",
               "teamId": 43,
+              "price": 0.43
+            }
+          ]
+        },
+        "BASKETBALL_TEAM_SECOND_HALF_SPREAD": {
+          "class": "SPREAD",
+          "segment": "SECOND_HALF",
+          "is_main": true,
+          "question": "Will the SA Spurs cover -0.5 vs the NY Knicks in the second half of SA Spurs vs. NY Knicks?",
+          "line": -0.5,
+          "slug": "asc-nba-sa-ny-2026-12-25-sh-neg-0pt5",
+          "sides": [
+            {
+              "identifier": "asc-nba-sa-ny-2026-12-25-sh-neg-0pt5",
+              "teamId": 33,
+              "price": 0.54
+            },
+            {
+              "identifier": "asc-nba-sa-ny-2026-12-25-sh-neg-0pt5",
+              "teamId": 43,
+              "price": 0.55
+            }
+          ]
+        },
+        "BASKETBALL_TEAM_SECOND_QUARTER_SPREAD": {
+          "class": "SPREAD",
+          "segment": "SECOND_QUARTER",
+          "is_main": true,
+          "question": "Will the SA Spurs cover -2.5 vs the NY Knicks in the second quarter of SA Spurs vs. NY Knicks?",
+          "line": -2.5,
+          "slug": "asc-nba-sa-ny-2026-12-25-q2-neg-2pt5",
+          "sides": [
+            {
+              "identifier": "asc-nba-sa-ny-2026-12-25-q2-neg-2pt5",
+              "teamId": 33,
+              "price": 0.43
+            },
+            {
+              "identifier": "asc-nba-sa-ny-2026-12-25-q2-neg-2pt5",
+              "teamId": 43,
+              "price": 0.44
+            }
+          ]
+        },
+        "BASKETBALL_TEAM_FIRST_QUARTER_TOTAL": {
+          "class": "TOTAL",
+          "segment": "FIRST_QUARTER",
+          "is_main": true,
+          "question": "Will the first quarter total in SA Spurs vs. NY Knicks be more than 55.5?",
+          "line": 55.5,
+          "slug": "tsc-nba-sa-ny-2026-12-25-q1-55pt5",
+          "sides": [
+            {
+              "identifier": "tsc-nba-sa-ny-2026-12-25-q1-55pt5",
+              "teamId": null,
+              "price": 0.44
+            },
+            {
+              "identifier": "tsc-nba-sa-ny-2026-12-25-q1-55pt5",
+              "teamId": null,
               "price": 0.45
+            }
+          ]
+        },
+        "BASKETBALL_TEAM_FIRST_HALF_TOTAL": {
+          "class": "TOTAL",
+          "segment": "FIRST_HALF",
+          "is_main": true,
+          "question": "Will the first half total in SA Spurs vs. NY Knicks be more than 108.5?",
+          "line": 108.5,
+          "slug": "tsc-nba-sa-ny-2026-12-25-fh-108pt5",
+          "sides": [
+            {
+              "identifier": "tsc-nba-sa-ny-2026-12-25-fh-108pt5",
+              "teamId": null,
+              "price": 0.5
+            },
+            {
+              "identifier": "tsc-nba-sa-ny-2026-12-25-fh-108pt5",
+              "teamId": null,
+              "price": 0.51
+            }
+          ]
+        },
+        "BASKETBALL_TEAM_FOURTH_QUARTER_TOTAL": {
+          "class": "TOTAL",
+          "segment": "FOURTH_QUARTER",
+          "is_main": true,
+          "question": "Will the fourth quarter total in SA Spurs vs. NY Knicks be more than 51.5?",
+          "line": 51.5,
+          "slug": "tsc-nba-sa-ny-2026-12-25-q4-51pt5",
+          "sides": [
+            {
+              "identifier": "tsc-nba-sa-ny-2026-12-25-q4-51pt5",
+              "teamId": null,
+              "price": 0.45
+            },
+            {
+              "identifier": "tsc-nba-sa-ny-2026-12-25-q4-51pt5",
+              "teamId": null,
+              "price": 0.46
+            }
+          ]
+        },
+        "BASKETBALL_TEAM_FIRST_QUARTER_SPREAD": {
+          "class": "SPREAD",
+          "segment": "FIRST_QUARTER",
+          "is_main": true,
+          "question": "Will the SA Spurs cover -1.5 vs the NY Knicks in the first quarter of SA Spurs vs. NY Knicks?",
+          "line": -1.5,
+          "slug": "asc-nba-sa-ny-2026-12-25-q1-neg-1pt5",
+          "sides": [
+            {
+              "identifier": "asc-nba-sa-ny-2026-12-25-q1-neg-1pt5",
+              "teamId": 33,
+              "price": 0.51
+            },
+            {
+              "identifier": "asc-nba-sa-ny-2026-12-25-q1-neg-1pt5",
+              "teamId": 43,
+              "price": 0.53
+            }
+          ]
+        },
+        "BASKETBALL_PLAYER_THREES": {
+          "class": "OTHER",
+          "segment": "UNKNOWN",
+          "is_main": true,
+          "question": "Will Jaden McDaniels record at least 2 three-point field goals made in OKC Thunder vs. MIN Timberwolves?",
+          "line": 2,
+          "slug": "astatc-nba-okc-min-2026-12-25-3pm-jadmcd-gte2",
+          "sides": [
+            {
+              "identifier": "astatc-nba-okc-min-2026-12-25-3pm-jadmcd-gte2",
+              "teamId": 15,
+              "price": 0.48
+            },
+            {
+              "identifier": "astatc-nba-okc-min-2026-12-25-3pm-jadmcd-gte2",
+              "teamId": 15,
+              "price": 0.52
+            }
+          ]
+        },
+        "BASKETBALL_TEAM_SECOND_HALF_TOTAL": {
+          "class": "TOTAL",
+          "segment": "SECOND_HALF",
+          "is_main": true,
+          "question": "Will the second half total in SA Spurs vs. NY Knicks be more than 102.5?",
+          "line": 102.5,
+          "slug": "tsc-nba-sa-ny-2026-12-25-sh-102pt5",
+          "sides": [
+            {
+              "identifier": "tsc-nba-sa-ny-2026-12-25-sh-102pt5",
+              "teamId": null,
+              "price": 0.51
+            },
+            {
+              "identifier": "tsc-nba-sa-ny-2026-12-25-sh-102pt5",
+              "teamId": null,
+              "price": 0.52
             }
           ]
         },
@@ -3307,12 +3339,32 @@
             {
               "identifier": "tsc-nba-sa-ny-2026-12-25-tt-ny-fh-44pt5",
               "teamId": 43,
-              "price": 0.82
+              "price": 0.84
             },
             {
               "identifier": "tsc-nba-sa-ny-2026-12-25-tt-ny-fh-44pt5",
               "teamId": 43,
-              "price": 0.83
+              "price": 0.88
+            }
+          ]
+        },
+        "BASKETBALL_PLAYER_BLOCKS": {
+          "class": "OTHER",
+          "segment": "UNKNOWN",
+          "is_main": false,
+          "question": "Will Victor Wembanyama record at least 2 blocks in SA Spurs vs. NY Knicks?",
+          "line": 2,
+          "slug": "astatc-nba-sa-ny-2026-12-25-blk-vicwem-gte2",
+          "sides": [
+            {
+              "identifier": "astatc-nba-sa-ny-2026-12-25-blk-vicwem-gte2",
+              "teamId": 33,
+              "price": 0.79
+            },
+            {
+              "identifier": "astatc-nba-sa-ny-2026-12-25-blk-vicwem-gte2",
+              "teamId": 33,
+              "price": 0.8
             }
           ]
         },
@@ -3327,12 +3379,12 @@
             {
               "identifier": "astatc-nba-sa-ny-2026-12-25-dd-kartow",
               "teamId": 43,
-              "price": 0.74
+              "price": 0.77
             },
             {
               "identifier": "astatc-nba-sa-ny-2026-12-25-dd-kartow",
               "teamId": 43,
-              "price": 0.8
+              "price": 0.79
             }
           ]
         },
@@ -3340,39 +3392,39 @@
           "class": "OTHER",
           "segment": "UNKNOWN",
           "is_main": true,
-          "question": "Will the DEN Nuggets reach 30 points before the GS Warriors?",
+          "question": "Will the LA Lakers reach 30 points before the PHI 76ers?",
           "line": 30,
-          "slug": "astatc-nba-den-gs-2026-12-25-race30-den",
+          "slug": "astatc-nba-phi-lal-2026-12-25-race30-lal",
           "sides": [
             {
-              "identifier": "astatc-nba-den-gs-2026-12-25-race30-den",
-              "teamId": 40,
-              "price": 0.43
+              "identifier": "astatc-nba-phi-lal-2026-12-25-race30-lal",
+              "teamId": 24,
+              "price": 0.48
             },
             {
-              "identifier": "astatc-nba-den-gs-2026-12-25-race30-den",
-              "teamId": 40,
-              "price": 0.58
+              "identifier": "astatc-nba-phi-lal-2026-12-25-race30-lal",
+              "teamId": 24,
+              "price": 0.52
             }
           ]
         },
         "BASKETBALL_PLAYER_STEALS": {
           "class": "OTHER",
           "segment": "UNKNOWN",
-          "is_main": false,
-          "question": "Will Devin Vassell record at least 1 steals in SA Spurs vs. NY Knicks?",
+          "is_main": true,
+          "question": "Will Payton Pritchard record at least 1 steals in MIA Heat vs. BOS Celtics?",
           "line": 1,
-          "slug": "astatc-nba-sa-ny-2026-12-25-stl-devvas-gte1",
+          "slug": "astatc-nba-mia-bos-2026-12-25-stl-paypri-gte1",
           "sides": [
             {
-              "identifier": "astatc-nba-sa-ny-2026-12-25-stl-devvas-gte1",
-              "teamId": 33,
-              "price": 0.61
+              "identifier": "astatc-nba-mia-bos-2026-12-25-stl-paypri-gte1",
+              "teamId": 17,
+              "price": 0.49
             },
             {
-              "identifier": "astatc-nba-sa-ny-2026-12-25-stl-devvas-gte1",
-              "teamId": 33,
-              "price": 0.77
+              "identifier": "astatc-nba-mia-bos-2026-12-25-stl-paypri-gte1",
+              "teamId": 17,
+              "price": 0.51
             }
           ]
         },
@@ -3387,32 +3439,32 @@
             {
               "identifier": "aec-nba-sa-ny-2026-12-25-v2",
               "teamId": 33,
-              "price": 0.648
+              "price": 0.633
             },
             {
               "identifier": "aec-nba-sa-ny-2026-12-25-v2",
               "teamId": 43,
-              "price": 0.65
+              "price": 0.634
             }
           ]
         },
-        "BASKETBALL_TEAM_SECOND_HALF_WINNER": {
-          "class": "WINNER",
-          "segment": "SECOND_HALF",
-          "is_main": true,
-          "question": "Will the SA Spurs win the second half vs the NY Knicks?",
-          "line": null,
-          "slug": "atc-nba-sa-ny-2026-12-25-sh-sa",
+        "BASKETBALL_TEAM_TOTAL_POINTS_SECOND_HALF": {
+          "class": "OTHER",
+          "segment": "UNKNOWN",
+          "is_main": false,
+          "question": "Will SA Spurs score more than 50.5 points in the second half of SA Spurs vs. NY Knicks?",
+          "line": 50.5,
+          "slug": "tsc-nba-sa-ny-2026-12-25-tt-sa-sh-50pt5",
           "sides": [
             {
-              "identifier": "atc-nba-sa-ny-2026-12-25-sh-sa",
+              "identifier": "tsc-nba-sa-ny-2026-12-25-tt-sa-sh-50pt5",
               "teamId": 33,
-              "price": 0.49
+              "price": 0.61
             },
             {
-              "identifier": "atc-nba-sa-ny-2026-12-25-sh-sa",
+              "identifier": "tsc-nba-sa-ny-2026-12-25-tt-sa-sh-50pt5",
               "teamId": 33,
-              "price": 0.59
+              "price": 0.62
             }
           ]
         },
@@ -3427,7 +3479,7 @@
             {
               "identifier": "atc-nba-sa-ny-2026-12-25-fh-sa",
               "teamId": 33,
-              "price": 0.51
+              "price": 0.57
             },
             {
               "identifier": "atc-nba-sa-ny-2026-12-25-fh-sa",
@@ -3447,50 +3499,30 @@
             {
               "identifier": "atc-nba-sa-ny-2026-12-25-q1-sa",
               "teamId": 33,
-              "price": 0.49
+              "price": 0.54
             },
             {
               "identifier": "atc-nba-sa-ny-2026-12-25-q1-sa",
               "teamId": 33,
-              "price": 0.58
+              "price": 0.57
             }
           ]
         },
-        "BASKETBALL_TEAM_FOURTH_QUARTER_WINNER": {
+        "BASKETBALL_TEAM_SECOND_HALF_WINNER": {
           "class": "WINNER",
-          "segment": "FOURTH_QUARTER",
+          "segment": "SECOND_HALF",
           "is_main": true,
-          "question": "Will the SA Spurs win the fourth quarter vs the NY Knicks?",
+          "question": "Will the SA Spurs win the second half vs the NY Knicks?",
           "line": null,
-          "slug": "atc-nba-sa-ny-2026-12-25-q4-sa",
+          "slug": "atc-nba-sa-ny-2026-12-25-sh-sa",
           "sides": [
             {
-              "identifier": "atc-nba-sa-ny-2026-12-25-q4-sa",
+              "identifier": "atc-nba-sa-ny-2026-12-25-sh-sa",
               "teamId": 33,
-              "price": 0.48
+              "price": 0.53
             },
             {
-              "identifier": "atc-nba-sa-ny-2026-12-25-q4-sa",
-              "teamId": 33,
-              "price": 0.58
-            }
-          ]
-        },
-        "BASKETBALL_TEAM_THIRD_QUARTER_WINNER": {
-          "class": "WINNER",
-          "segment": "THIRD_QUARTER",
-          "is_main": true,
-          "question": "Will the SA Spurs win the third quarter vs the NY Knicks?",
-          "line": null,
-          "slug": "atc-nba-sa-ny-2026-12-25-q3-sa",
-          "sides": [
-            {
-              "identifier": "atc-nba-sa-ny-2026-12-25-q3-sa",
-              "teamId": 33,
-              "price": 0.47
-            },
-            {
-              "identifier": "atc-nba-sa-ny-2026-12-25-q3-sa",
+              "identifier": "atc-nba-sa-ny-2026-12-25-sh-sa",
               "teamId": 33,
               "price": 0.56
             }
@@ -3507,12 +3539,52 @@
             {
               "identifier": "atc-nba-sa-ny-2026-12-25-q2-sa",
               "teamId": 33,
-              "price": 0.48
+              "price": 0.52
             },
             {
               "identifier": "atc-nba-sa-ny-2026-12-25-q2-sa",
               "teamId": 33,
-              "price": 0.55
+              "price": 0.54
+            }
+          ]
+        },
+        "BASKETBALL_TEAM_THIRD_QUARTER_WINNER": {
+          "class": "WINNER",
+          "segment": "THIRD_QUARTER",
+          "is_main": true,
+          "question": "Will the SA Spurs win the third quarter vs the NY Knicks?",
+          "line": null,
+          "slug": "atc-nba-sa-ny-2026-12-25-q3-sa",
+          "sides": [
+            {
+              "identifier": "atc-nba-sa-ny-2026-12-25-q3-sa",
+              "teamId": 33,
+              "price": 0.51
+            },
+            {
+              "identifier": "atc-nba-sa-ny-2026-12-25-q3-sa",
+              "teamId": 33,
+              "price": 0.53
+            }
+          ]
+        },
+        "BASKETBALL_TEAM_FOURTH_QUARTER_WINNER": {
+          "class": "WINNER",
+          "segment": "FOURTH_QUARTER",
+          "is_main": true,
+          "question": "Will the SA Spurs win the fourth quarter vs the NY Knicks?",
+          "line": null,
+          "slug": "atc-nba-sa-ny-2026-12-25-q4-sa",
+          "sides": [
+            {
+              "identifier": "atc-nba-sa-ny-2026-12-25-q4-sa",
+              "teamId": 33,
+              "price": 0.5
+            },
+            {
+              "identifier": "atc-nba-sa-ny-2026-12-25-q4-sa",
+              "teamId": 33,
+              "price": 0.52
             }
           ]
         },
@@ -3520,39 +3592,39 @@
           "class": "OTHER",
           "segment": "UNKNOWN",
           "is_main": false,
-          "question": "Will the SA Spurs beat the NY Knicks by 21+ points?",
+          "question": "Will the SA Spurs beat the NY Knicks by 6-10 points?",
           "line": null,
-          "slug": "astatc-nba-sa-ny-2026-12-25-wm-sa-21p",
+          "slug": "astatc-nba-sa-ny-2026-12-25-wm-sa-6-10",
           "sides": [
             {
-              "identifier": "astatc-nba-sa-ny-2026-12-25-wm-sa-21p",
+              "identifier": "astatc-nba-sa-ny-2026-12-25-wm-sa-6-10",
               "teamId": null,
-              "price": 0.12
+              "price": 0.2
             },
             {
-              "identifier": "astatc-nba-sa-ny-2026-12-25-wm-sa-21p",
+              "identifier": "astatc-nba-sa-ny-2026-12-25-wm-sa-6-10",
               "teamId": null,
-              "price": 0.13
+              "price": 0.21
             }
           ]
         },
         "BASKETBALL_GAME_OVERTIME": {
           "class": "OTHER",
           "segment": "UNKNOWN",
-          "is_main": false,
-          "question": "Will SA Spurs vs. NY Knicks go to overtime?",
+          "is_main": true,
+          "question": "Will NO Pelicans vs. BKN Nets go to overtime?",
           "line": 0.5,
-          "slug": "astatc-nba-sa-ny-2026-12-25-ot",
+          "slug": "astatc-nba-no-bkn-2026-12-26-ot",
           "sides": [
             {
-              "identifier": "astatc-nba-sa-ny-2026-12-25-ot",
+              "identifier": "astatc-nba-no-bkn-2026-12-26-ot",
               "teamId": null,
-              "price": 0.05
+              "price": 0.01
             },
             {
-              "identifier": "astatc-nba-sa-ny-2026-12-25-ot",
+              "identifier": "astatc-nba-no-bkn-2026-12-26-ot",
               "teamId": null,
-              "price": 0.06
+              "price": 0.1
             }
           ]
         },
@@ -3567,12 +3639,12 @@
             {
               "identifier": "astatc-nba-sa-ny-2026-12-25-td-stecas",
               "teamId": 33,
-              "price": 0.01
+              "price": 0.03
             },
             {
               "identifier": "astatc-nba-sa-ny-2026-12-25-td-stecas",
               "teamId": 33,
-              "price": 0.05
+              "price": 0.04
             }
           ]
         }
@@ -3588,13 +3660,13 @@
       "sport": "ncaab",
       "slug": "cbb",
       "slug_listed": true,
-      "events": 485,
+      "events": 504,
       "upcoming_in_horizon": 0,
       "market_types": {
-        "BASKETBALL_TEAM_FULL_GAME_WINNER": 485
+        "BASKETBALL_TEAM_FULL_GAME_WINNER": 504
       },
       "market_classes": {
-        "WINNER/FULL_GAME": 485
+        "WINNER/FULL_GAME": 504
       },
       "main_lines_in_horizon": 0,
       "unclassified": [],
@@ -3610,12 +3682,12 @@
             {
               "identifier": "aec-cbb-chsou-old-2026-12-28",
               "teamId": 1747,
-              "price": 0.1
+              "price": 0.12
             },
             {
               "identifier": "aec-cbb-chsou-old-2026-12-28",
               "teamId": 1797,
-              "price": 0.28
+              "price": 0.14
             }
           ]
         }
@@ -3627,17 +3699,267 @@
       "sport": "nhl",
       "slug": "nhl",
       "slug_listed": true,
-      "events": 25,
-      "upcoming_in_horizon": 0,
+      "events": 36,
+      "upcoming_in_horizon": 11,
       "market_types": {
-        "HOCKEY_TEAM_FULL_GAME_WINNER": 25
+        "HOCKEY_TEAM_TOTAL_GOALS": 132,
+        "HOCKEY_TEAM_THIRD_PERIOD_SPREAD": 22,
+        "HOCKEY_TEAM_FULL_GAME_TOTAL": 88,
+        "HOCKEY_TEAM_THIRD_PERIOD_TOTAL": 44,
+        "HOCKEY_TEAM_SECOND_PERIOD_TOTAL": 44,
+        "HOCKEY_TEAM_FULL_GAME_SPREAD": 66,
+        "HOCKEY_TEAM_FIRST_PERIOD_SPREAD": 22,
+        "HOCKEY_TEAM_SECOND_PERIOD_SPREAD": 22,
+        "HOCKEY_TEAM_FIRST_PERIOD_TOTAL": 44,
+        "HOCKEY_TEAM_THIRD_PERIOD_WINNER": 33,
+        "HOCKEY_TEAM_SECOND_PERIOD_WINNER": 33,
+        "HOCKEY_TEAM_FULL_GAME_WINNER": 36,
+        "HOCKEY_TEAM_FIRST_PERIOD_WINNER": 33,
+        "HOCKEY_TEAM_REGULATION_WINNER": 33,
+        "HOCKEY_GAME_OVERTIME": 11
       },
       "market_classes": {
-        "WINNER/FULL_GAME": 25
+        "OTHER/UNKNOWN": 143,
+        "SPREAD/THIRD_PERIOD": 22,
+        "TOTAL/FULL_GAME": 88,
+        "TOTAL/THIRD_PERIOD": 44,
+        "TOTAL/SECOND_PERIOD": 44,
+        "SPREAD/FULL_GAME": 66,
+        "SPREAD/FIRST_PERIOD": 22,
+        "SPREAD/SECOND_PERIOD": 22,
+        "TOTAL/FIRST_PERIOD": 44,
+        "WINNER/THIRD_PERIOD": 33,
+        "WINNER/SECOND_PERIOD": 33,
+        "WINNER/FULL_GAME": 36,
+        "WINNER/FIRST_PERIOD": 33,
+        "WINNER/REGULATION": 33
       },
-      "main_lines_in_horizon": 0,
-      "unclassified": [],
+      "main_lines_in_horizon": 231,
+      "unclassified": [
+        "HOCKEY_TEAM_TOTAL_GOALS",
+        "HOCKEY_GAME_OVERTIME"
+      ],
       "examples": {
+        "HOCKEY_TEAM_TOTAL_GOALS": {
+          "class": "OTHER",
+          "segment": "UNKNOWN",
+          "is_main": true,
+          "question": "Will TBL Lightning score more than 2.5 goals in TBL vs FLA?",
+          "line": 2.5,
+          "slug": "tsc-nhl-tb-fla-2026-12-26-tt-tb-2pt5",
+          "sides": [
+            {
+              "identifier": "tsc-nhl-tb-fla-2026-12-26-tt-tb-2pt5",
+              "teamId": 1489,
+              "price": 0.54
+            },
+            {
+              "identifier": "tsc-nhl-tb-fla-2026-12-26-tt-tb-2pt5",
+              "teamId": 1489,
+              "price": 0.6
+            }
+          ]
+        },
+        "HOCKEY_TEAM_THIRD_PERIOD_SPREAD": {
+          "class": "SPREAD",
+          "segment": "THIRD_PERIOD",
+          "is_main": true,
+          "question": "Will TBL Lightning cover -1.5 vs FLA Panthers in the third period of TBL vs FLA?",
+          "line": -1.5,
+          "slug": "asc-nhl-tb-fla-2026-12-26-p3-neg-1pt5",
+          "sides": [
+            {
+              "identifier": "asc-nhl-tb-fla-2026-12-26-p3-neg-1pt5",
+              "teamId": 1489,
+              "price": 0.02
+            },
+            {
+              "identifier": "asc-nhl-tb-fla-2026-12-26-p3-neg-1pt5",
+              "teamId": 1491,
+              "price": 0.25
+            }
+          ]
+        },
+        "HOCKEY_TEAM_FULL_GAME_TOTAL": {
+          "class": "TOTAL",
+          "segment": "FULL_GAME",
+          "is_main": true,
+          "question": "Will the total in TBL vs FLA be more than 5.5?",
+          "line": 5.5,
+          "slug": "tsc-nhl-tb-fla-2026-12-26-5pt5",
+          "sides": [
+            {
+              "identifier": "tsc-nhl-tb-fla-2026-12-26-5pt5",
+              "teamId": null,
+              "price": 0.54
+            },
+            {
+              "identifier": "tsc-nhl-tb-fla-2026-12-26-5pt5",
+              "teamId": null,
+              "price": 0.55
+            }
+          ]
+        },
+        "HOCKEY_TEAM_THIRD_PERIOD_TOTAL": {
+          "class": "TOTAL",
+          "segment": "THIRD_PERIOD",
+          "is_main": true,
+          "question": "Will TBL vs FLA have more than 2.5 goals in the third period?",
+          "line": 2.5,
+          "slug": "tsc-nhl-tb-fla-2026-12-26-p3-2pt5",
+          "sides": [
+            {
+              "identifier": "tsc-nhl-tb-fla-2026-12-26-p3-2pt5",
+              "teamId": null,
+              "price": 0.3
+            },
+            {
+              "identifier": "tsc-nhl-tb-fla-2026-12-26-p3-2pt5",
+              "teamId": null,
+              "price": 0.44
+            }
+          ]
+        },
+        "HOCKEY_TEAM_SECOND_PERIOD_TOTAL": {
+          "class": "TOTAL",
+          "segment": "SECOND_PERIOD",
+          "is_main": true,
+          "question": "Will TBL vs FLA have more than 1.5 goals in the second period?",
+          "line": 1.5,
+          "slug": "tsc-nhl-tb-fla-2026-12-26-p2-1pt5",
+          "sides": [
+            {
+              "identifier": "tsc-nhl-tb-fla-2026-12-26-p2-1pt5",
+              "teamId": null,
+              "price": 0.56
+            },
+            {
+              "identifier": "tsc-nhl-tb-fla-2026-12-26-p2-1pt5",
+              "teamId": null,
+              "price": 0.62
+            }
+          ]
+        },
+        "HOCKEY_TEAM_FULL_GAME_SPREAD": {
+          "class": "SPREAD",
+          "segment": "FULL_GAME",
+          "is_main": true,
+          "question": "Will the TBL Lightning cover 1.5 vs the FLA Panthers in TBL vs FLA?",
+          "line": 1.5,
+          "slug": "asc-nhl-tb-fla-2026-12-26-pos-1pt5",
+          "sides": [
+            {
+              "identifier": "asc-nhl-tb-fla-2026-12-26-pos-1pt5",
+              "teamId": 1489,
+              "price": 0.69
+            },
+            {
+              "identifier": "asc-nhl-tb-fla-2026-12-26-pos-1pt5",
+              "teamId": 1491,
+              "price": 0.71
+            }
+          ]
+        },
+        "HOCKEY_TEAM_FIRST_PERIOD_SPREAD": {
+          "class": "SPREAD",
+          "segment": "FIRST_PERIOD",
+          "is_main": true,
+          "question": "Will TBL Lightning cover +1.5 vs FLA Panthers in the first period of TBL vs FLA?",
+          "line": 1.5,
+          "slug": "asc-nhl-tb-fla-2026-12-26-p1-pos-1pt5",
+          "sides": [
+            {
+              "identifier": "asc-nhl-tb-fla-2026-12-26-p1-pos-1pt5",
+              "teamId": 1489,
+              "price": 0.77
+            },
+            {
+              "identifier": "asc-nhl-tb-fla-2026-12-26-p1-pos-1pt5",
+              "teamId": 1491,
+              "price": 0.93
+            }
+          ]
+        },
+        "HOCKEY_TEAM_SECOND_PERIOD_SPREAD": {
+          "class": "SPREAD",
+          "segment": "SECOND_PERIOD",
+          "is_main": true,
+          "question": "Will TBL Lightning cover -1.5 vs FLA Panthers in the second period of TBL vs FLA?",
+          "line": -1.5,
+          "slug": "asc-nhl-tb-fla-2026-12-26-p2-neg-1pt5",
+          "sides": [
+            {
+              "identifier": "asc-nhl-tb-fla-2026-12-26-p2-neg-1pt5",
+              "teamId": 1489,
+              "price": 0.06
+            },
+            {
+              "identifier": "asc-nhl-tb-fla-2026-12-26-p2-neg-1pt5",
+              "teamId": 1491,
+              "price": 0.24
+            }
+          ]
+        },
+        "HOCKEY_TEAM_FIRST_PERIOD_TOTAL": {
+          "class": "TOTAL",
+          "segment": "FIRST_PERIOD",
+          "is_main": true,
+          "question": "Will TBL vs FLA have more than 1.5 goals in the first period?",
+          "line": 1.5,
+          "slug": "tsc-nhl-tb-fla-2026-12-26-p1-1pt5",
+          "sides": [
+            {
+              "identifier": "tsc-nhl-tb-fla-2026-12-26-p1-1pt5",
+              "teamId": null,
+              "price": 0.48
+            },
+            {
+              "identifier": "tsc-nhl-tb-fla-2026-12-26-p1-1pt5",
+              "teamId": null,
+              "price": 0.55
+            }
+          ]
+        },
+        "HOCKEY_TEAM_THIRD_PERIOD_WINNER": {
+          "class": "WINNER",
+          "segment": "THIRD_PERIOD",
+          "is_main": true,
+          "question": "Will FLA Panthers win the third period of TBL vs FLA?",
+          "line": null,
+          "slug": "atc-nhl-tb-fla-2026-12-26-p3-fla",
+          "sides": [
+            {
+              "identifier": "atc-nhl-tb-fla-2026-12-26-p3-fla",
+              "teamId": 1491,
+              "price": 0.18
+            },
+            {
+              "identifier": "atc-nhl-tb-fla-2026-12-26-p3-fla",
+              "teamId": 1491,
+              "price": 0.52
+            }
+          ]
+        },
+        "HOCKEY_TEAM_SECOND_PERIOD_WINNER": {
+          "class": "WINNER",
+          "segment": "SECOND_PERIOD",
+          "is_main": true,
+          "question": "Will FLA Panthers win the second period of TBL vs FLA?",
+          "line": null,
+          "slug": "atc-nhl-tb-fla-2026-12-26-p2-fla",
+          "sides": [
+            {
+              "identifier": "atc-nhl-tb-fla-2026-12-26-p2-fla",
+              "teamId": 1491,
+              "price": 0.27
+            },
+            {
+              "identifier": "atc-nhl-tb-fla-2026-12-26-p2-fla",
+              "teamId": 1491,
+              "price": 0.49
+            }
+          ]
+        },
         "HOCKEY_TEAM_FULL_GAME_WINNER": {
           "class": "WINNER",
           "segment": "FULL_GAME",
@@ -3657,99 +3979,163 @@
               "price": 0.47
             }
           ]
+        },
+        "HOCKEY_TEAM_FIRST_PERIOD_WINNER": {
+          "class": "WINNER",
+          "segment": "FIRST_PERIOD",
+          "is_main": true,
+          "question": "Will the first period of TBL vs FLA be tied?",
+          "line": null,
+          "slug": "atc-nhl-tb-fla-2026-12-26-p1-draw",
+          "sides": [
+            {
+              "identifier": "atc-nhl-tb-fla-2026-12-26-p1-draw",
+              "teamId": null,
+              "price": 0.23
+            },
+            {
+              "identifier": "atc-nhl-tb-fla-2026-12-26-p1-draw",
+              "teamId": null,
+              "price": 0.46
+            }
+          ]
+        },
+        "HOCKEY_TEAM_REGULATION_WINNER": {
+          "class": "WINNER",
+          "segment": "REGULATION",
+          "is_main": true,
+          "question": "Will FLA Panthers lead after regulation of TBL vs FLA?",
+          "line": null,
+          "slug": "atc-nhl-tb-fla-2026-12-26-reg-fla",
+          "sides": [
+            {
+              "identifier": "atc-nhl-tb-fla-2026-12-26-reg-fla",
+              "teamId": 1491,
+              "price": 0.29
+            },
+            {
+              "identifier": "atc-nhl-tb-fla-2026-12-26-reg-fla",
+              "teamId": 1491,
+              "price": 0.45
+            }
+          ]
+        },
+        "HOCKEY_GAME_OVERTIME": {
+          "class": "OTHER",
+          "segment": "UNKNOWN",
+          "is_main": false,
+          "question": "Will the NHL hockey game between Lightning and Panthers on 2026-12-26 go into Overtime?",
+          "line": 0.5,
+          "slug": "astatc-nhl-tb-fla-2026-12-26-ot",
+          "sides": [
+            {
+              "identifier": "astatc-nhl-tb-fla-2026-12-26-ot",
+              "teamId": 1491,
+              "price": 0.23
+            },
+            {
+              "identifier": "astatc-nhl-tb-fla-2026-12-26-ot",
+              "teamId": 1491,
+              "price": 0.24
+            }
+          ]
         }
       },
       "error": null,
-      "example_event": null
+      "example_event": {
+        "slug": "nhl-tb-fla-2026-12-26",
+        "title": "TBL Lightning vs. FLA Panthers",
+        "start": "2026-12-26T23:00:00Z"
+      }
     },
     {
       "sport": "nfl",
       "slug": "nfl",
       "slug_listed": true,
-      "events": 28,
-      "upcoming_in_horizon": 4,
+      "events": 27,
+      "upcoming_in_horizon": 5,
       "market_types": {
-        "FOOTBALL_GAME_FIRST_SCORE": 12,
-        "FOOTBALL_GAME_FIRST_TOUCHDOWN": 12,
-        "FOOTBALL_GAME_DOUBLE_RESULT": 36,
-        "FOOTBALL_GAME_EXACT_MARGIN": 28,
-        "FOOTBALL_GAME_RACE_TO_POINTS": 60,
-        "FOOTBALL_TEAM_FIRST_HALF_WINNER": 12,
-        "FOOTBALL_TEAM_FIRST_QUARTER_WINNER": 12,
-        "FOOTBALL_TEAM_SECOND_HALF_WINNER": 12,
-        "FOOTBALL_TEAM_SECOND_QUARTER_WINNER": 12,
-        "FOOTBALL_TEAM_THIRD_QUARTER_WINNER": 12,
-        "FOOTBALL_TEAM_FOURTH_QUARTER_WINNER": 12,
-        "FOOTBALL_TEAM_FULL_GAME_WINNER": 28,
-        "FOOTBALL_TEAM_FIRST_HALF_SPREAD": 124,
-        "FOOTBALL_TEAM_FIRST_QUARTER_SPREAD": 20,
-        "FOOTBALL_TEAM_SECOND_HALF_SPREAD": 124,
-        "FOOTBALL_TEAM_SECOND_QUARTER_SPREAD": 20,
-        "FOOTBALL_TEAM_THIRD_QUARTER_SPREAD": 20,
-        "FOOTBALL_TEAM_FOURTH_QUARTER_SPREAD": 20,
-        "FOOTBALL_TEAM_FULL_GAME_SPREAD": 164,
-        "FOOTBALL_GAME_TOTAL_TWO_POINT_CONVERSIONS": 4,
-        "FOOTBALL_GAME_TOTAL_DEFENSIVE_SPECIAL_TEAMS_TOUCHDOWNS": 4,
-        "FOOTBALL_PLAYER_FIRST_TOUCHDOWN": 45,
-        "FOOTBALL_PLAYER_FANTASY_POINTS_PPR": 16,
-        "FOOTBALL_PLAYER_INTERCEPTIONS_THROWN": 6,
-        "FOOTBALL_PLAYER_LONGEST_RECEPTION": 6,
-        "FOOTBALL_GAME_OVERTIME": 4,
-        "FOOTBALL_PLAYER_PASSING_ATTEMPTS": 9,
-        "FOOTBALL_PLAYER_PASSING_COMPLETIONS": 9,
-        "FOOTBALL_PLAYER_PASSING_TOUCHDOWNS": 12,
-        "FOOTBALL_PLAYER_PASSING_YARDS": 27,
-        "FOOTBALL_PLAYER_RUSHING_ATTEMPTS": 6,
-        "FOOTBALL_PLAYER_RECEPTIONS": 78,
-        "FOOTBALL_PLAYER_RECEIVING_YARDS": 119,
-        "FOOTBALL_PLAYER_RUSHING_YARDS": 45,
-        "FOOTBALL_GAME_SAFETY": 4,
-        "FOOTBALL_PLAYER_SCRIMMAGE_YARDS": 6,
-        "FOOTBALL_PLAYER_TOUCHDOWNS": 66,
-        "FOOTBALL_TEAM_TOTAL_FIELD_GOALS_MADE": 24,
-        "FOOTBALL_PLAYER_TEAM_FIRST_TOUCHDOWN": 47,
-        "FOOTBALL_TEAM_TOTAL_OFFENSIVE_YARDS": 24,
-        "FOOTBALL_TEAM_TOTAL_TOUCHDOWNS": 24,
-        "FOOTBALL_GAME_FIRST_HALF_TOTAL": 44,
-        "FOOTBALL_GAME_FIRST_QUARTER_TOTAL": 60,
-        "FOOTBALL_GAME_SECOND_HALF_TOTAL": 44,
-        "FOOTBALL_GAME_SECOND_QUARTER_TOTAL": 60,
-        "FOOTBALL_GAME_THIRD_QUARTER_TOTAL": 60,
-        "FOOTBALL_GAME_FOURTH_QUARTER_TOTAL": 58,
-        "FOOTBALL_TEAM_FULL_GAME_TOTAL": 116,
-        "FOOTBALL_TEAM_POINTS_FULL_GAME_TOTAL": 136,
-        "FOOTBALL_TEAM_FIRST_HALF_TOTAL": 64,
-        "FOOTBALL_TEAM_SECOND_HALF_TOTAL": 64,
-        "FOOTBALL_PLAYER_MOST_PASSING_YARDS": 2
+        "FOOTBALL_GAME_FIRST_SCORE": 15,
+        "FOOTBALL_GAME_FIRST_TOUCHDOWN": 15,
+        "FOOTBALL_GAME_DOUBLE_RESULT": 45,
+        "FOOTBALL_GAME_EXACT_MARGIN": 35,
+        "FOOTBALL_GAME_RACE_TO_POINTS": 75,
+        "FOOTBALL_TEAM_FIRST_HALF_WINNER": 15,
+        "FOOTBALL_TEAM_FIRST_QUARTER_WINNER": 15,
+        "FOOTBALL_TEAM_SECOND_HALF_WINNER": 15,
+        "FOOTBALL_TEAM_SECOND_QUARTER_WINNER": 15,
+        "FOOTBALL_TEAM_THIRD_QUARTER_WINNER": 15,
+        "FOOTBALL_TEAM_FOURTH_QUARTER_WINNER": 15,
+        "FOOTBALL_TEAM_FULL_GAME_WINNER": 27,
+        "FOOTBALL_TEAM_FIRST_HALF_SPREAD": 155,
+        "FOOTBALL_TEAM_FIRST_QUARTER_SPREAD": 25,
+        "FOOTBALL_TEAM_SECOND_HALF_SPREAD": 155,
+        "FOOTBALL_TEAM_SECOND_QUARTER_SPREAD": 25,
+        "FOOTBALL_TEAM_THIRD_QUARTER_SPREAD": 25,
+        "FOOTBALL_TEAM_FOURTH_QUARTER_SPREAD": 25,
+        "FOOTBALL_TEAM_FULL_GAME_SPREAD": 205,
+        "FOOTBALL_GAME_TOTAL_TWO_POINT_CONVERSIONS": 5,
+        "FOOTBALL_GAME_TOTAL_DEFENSIVE_SPECIAL_TEAMS_TOUCHDOWNS": 5,
+        "FOOTBALL_PLAYER_FIRST_TOUCHDOWN": 111,
+        "FOOTBALL_PLAYER_FANTASY_POINTS_PPR": 52,
+        "FOOTBALL_PLAYER_INTERCEPTIONS_THROWN": 20,
+        "FOOTBALL_PLAYER_LONGEST_RECEPTION": 18,
+        "FOOTBALL_PLAYER_MOST_PASSING_YARDS": 10,
+        "FOOTBALL_GAME_OVERTIME": 5,
+        "FOOTBALL_PLAYER_PASSING_ATTEMPTS": 30,
+        "FOOTBALL_PLAYER_PASSING_COMPLETIONS": 30,
+        "FOOTBALL_PLAYER_PASSING_TOUCHDOWNS": 40,
+        "FOOTBALL_PLAYER_PASSING_YARDS": 90,
+        "FOOTBALL_PLAYER_RUSHING_ATTEMPTS": 36,
+        "FOOTBALL_PLAYER_RECEPTIONS": 251,
+        "FOOTBALL_PLAYER_RECEIVING_YARDS": 365,
+        "FOOTBALL_PLAYER_RUSHING_YARDS": 183,
+        "FOOTBALL_GAME_SAFETY": 5,
+        "FOOTBALL_PLAYER_SCRIMMAGE_YARDS": 18,
+        "FOOTBALL_PLAYER_TOUCHDOWNS": 208,
+        "FOOTBALL_TEAM_TOTAL_FIELD_GOALS_MADE": 30,
+        "FOOTBALL_PLAYER_TEAM_FIRST_TOUCHDOWN": 116,
+        "FOOTBALL_TEAM_TOTAL_OFFENSIVE_YARDS": 30,
+        "FOOTBALL_TEAM_TOTAL_TOUCHDOWNS": 30,
+        "FOOTBALL_GAME_FIRST_HALF_TOTAL": 55,
+        "FOOTBALL_GAME_FIRST_QUARTER_TOTAL": 75,
+        "FOOTBALL_GAME_SECOND_HALF_TOTAL": 55,
+        "FOOTBALL_GAME_SECOND_QUARTER_TOTAL": 75,
+        "FOOTBALL_GAME_THIRD_QUARTER_TOTAL": 75,
+        "FOOTBALL_GAME_FOURTH_QUARTER_TOTAL": 73,
+        "FOOTBALL_TEAM_FULL_GAME_TOTAL": 145,
+        "FOOTBALL_TEAM_POINTS_FULL_GAME_TOTAL": 171,
+        "FOOTBALL_TEAM_FIRST_HALF_TOTAL": 80,
+        "FOOTBALL_TEAM_SECOND_HALF_TOTAL": 80
       },
       "market_classes": {
-        "OTHER/UNKNOWN": 735,
-        "WINNER/FIRST_HALF": 12,
-        "WINNER/FIRST_QUARTER": 12,
-        "WINNER/SECOND_HALF": 12,
-        "WINNER/SECOND_QUARTER": 12,
-        "WINNER/THIRD_QUARTER": 12,
-        "WINNER/FOURTH_QUARTER": 12,
-        "WINNER/FULL_GAME": 28,
-        "SPREAD/FIRST_HALF": 124,
-        "SPREAD/FIRST_QUARTER": 20,
-        "SPREAD/SECOND_HALF": 124,
-        "SPREAD/SECOND_QUARTER": 20,
-        "SPREAD/THIRD_QUARTER": 20,
-        "SPREAD/FOURTH_QUARTER": 20,
-        "SPREAD/FULL_GAME": 164,
-        "TOTAL/FIRST_HALF": 44,
-        "TOTAL/FIRST_QUARTER": 60,
-        "TOTAL/SECOND_HALF": 44,
-        "TOTAL/SECOND_QUARTER": 60,
-        "TOTAL/THIRD_QUARTER": 60,
-        "TOTAL/FOURTH_QUARTER": 58,
-        "TOTAL/FULL_GAME": 116,
-        "TEAM_TOTAL/FULL_GAME": 136,
-        "TEAM_TOTAL/FIRST_HALF": 64,
-        "TEAM_TOTAL/SECOND_HALF": 64
+        "OTHER/UNKNOWN": 1873,
+        "WINNER/FIRST_HALF": 15,
+        "WINNER/FIRST_QUARTER": 15,
+        "WINNER/SECOND_HALF": 15,
+        "WINNER/SECOND_QUARTER": 15,
+        "WINNER/THIRD_QUARTER": 15,
+        "WINNER/FOURTH_QUARTER": 15,
+        "WINNER/FULL_GAME": 27,
+        "SPREAD/FIRST_HALF": 155,
+        "SPREAD/FIRST_QUARTER": 25,
+        "SPREAD/SECOND_HALF": 155,
+        "SPREAD/SECOND_QUARTER": 25,
+        "SPREAD/THIRD_QUARTER": 25,
+        "SPREAD/FOURTH_QUARTER": 25,
+        "SPREAD/FULL_GAME": 205,
+        "TOTAL/FIRST_HALF": 55,
+        "TOTAL/FIRST_QUARTER": 75,
+        "TOTAL/SECOND_HALF": 55,
+        "TOTAL/SECOND_QUARTER": 75,
+        "TOTAL/THIRD_QUARTER": 75,
+        "TOTAL/FOURTH_QUARTER": 73,
+        "TOTAL/FULL_GAME": 145,
+        "TEAM_TOTAL/FULL_GAME": 171,
+        "TEAM_TOTAL/FIRST_HALF": 80,
+        "TEAM_TOTAL/SECOND_HALF": 80
       },
-      "main_lines_in_horizon": 28,
+      "main_lines_in_horizon": 35,
       "unclassified": [
         "FOOTBALL_GAME_FIRST_SCORE",
         "FOOTBALL_GAME_FIRST_TOUCHDOWN",
@@ -3762,6 +4148,7 @@
         "FOOTBALL_PLAYER_FANTASY_POINTS_PPR",
         "FOOTBALL_PLAYER_INTERCEPTIONS_THROWN",
         "FOOTBALL_PLAYER_LONGEST_RECEPTION",
+        "FOOTBALL_PLAYER_MOST_PASSING_YARDS",
         "FOOTBALL_GAME_OVERTIME",
         "FOOTBALL_PLAYER_PASSING_ATTEMPTS",
         "FOOTBALL_PLAYER_PASSING_COMPLETIONS",
@@ -3777,27 +4164,26 @@
         "FOOTBALL_TEAM_TOTAL_FIELD_GOALS_MADE",
         "FOOTBALL_PLAYER_TEAM_FIRST_TOUCHDOWN",
         "FOOTBALL_TEAM_TOTAL_OFFENSIVE_YARDS",
-        "FOOTBALL_TEAM_TOTAL_TOUCHDOWNS",
-        "FOOTBALL_PLAYER_MOST_PASSING_YARDS"
+        "FOOTBALL_TEAM_TOTAL_TOUCHDOWNS"
       ],
       "examples": {
         "FOOTBALL_GAME_FIRST_SCORE": {
           "class": "OTHER",
           "segment": "UNKNOWN",
-          "is_main": false,
-          "question": "First Team to Score Points: Houston Texans",
+          "is_main": true,
+          "question": "First Team to Score Points: Seattle Seahawks",
           "line": null,
-          "slug": "astatc-nfl-hou-phi-2026-12-24-fs-hou",
+          "slug": "astatc-nfl-lar-sea-2026-12-25-fs-sea",
           "sides": [
             {
-              "identifier": "astatc-nfl-hou-phi-2026-12-24-fs-hou",
-              "teamId": 60,
-              "price": 0.52
+              "identifier": "astatc-nfl-lar-sea-2026-12-25-fs-sea",
+              "teamId": 75,
+              "price": 0.39
             },
             {
-              "identifier": "astatc-nfl-hou-phi-2026-12-24-fs-hou",
-              "teamId": 60,
-              "price": 0.7
+              "identifier": "astatc-nfl-lar-sea-2026-12-25-fs-sea",
+              "teamId": 75,
+              "price": 0.62
             }
           ]
         },
@@ -3805,19 +4191,19 @@
           "class": "OTHER",
           "segment": "UNKNOWN",
           "is_main": false,
-          "question": "First Team to Score a Touchdown: Houston Texans",
+          "question": "First Team to Score a Touchdown: Green Bay Packers",
           "line": null,
-          "slug": "astatc-nfl-hou-phi-2026-12-24-ftd-hou",
+          "slug": "astatc-nfl-gb-chi-2026-12-25-ftd-gb",
           "sides": [
             {
-              "identifier": "astatc-nfl-hou-phi-2026-12-24-ftd-hou",
-              "teamId": 60,
-              "price": 0.62
+              "identifier": "astatc-nfl-gb-chi-2026-12-25-ftd-gb",
+              "teamId": 59,
+              "price": 0.4
             },
             {
-              "identifier": "astatc-nfl-hou-phi-2026-12-24-ftd-hou",
-              "teamId": 60,
-              "price": 0.63
+              "identifier": "astatc-nfl-gb-chi-2026-12-25-ftd-gb",
+              "teamId": 59,
+              "price": 0.41
             }
           ]
         },
@@ -3825,19 +4211,19 @@
           "class": "OTHER",
           "segment": "UNKNOWN",
           "is_main": false,
-          "question": "Halftime / Full Time: HOU 1H / HOU Game",
+          "question": "Halftime / Full Time: GB 1H / GB Game",
           "line": null,
-          "slug": "astatc-nfl-hou-phi-2026-12-24-htft-away-away",
+          "slug": "astatc-nfl-gb-chi-2026-12-25-htft-away-away",
           "sides": [
             {
-              "identifier": "astatc-nfl-hou-phi-2026-12-24-htft-away-away",
+              "identifier": "astatc-nfl-gb-chi-2026-12-25-htft-away-away",
               "teamId": null,
-              "price": 0.48
+              "price": 0.24
             },
             {
-              "identifier": "astatc-nfl-hou-phi-2026-12-24-htft-away-away",
+              "identifier": "astatc-nfl-gb-chi-2026-12-25-htft-away-away",
               "teamId": null,
-              "price": 0.55
+              "price": 0.25
             }
           ]
         },
@@ -3845,39 +4231,39 @@
           "class": "OTHER",
           "segment": "UNKNOWN",
           "is_main": false,
-          "question": "Exact Margin of Victory: HOU Texans by 15+",
+          "question": "Exact Margin of Victory: GB Packers by 15+",
           "line": null,
-          "slug": "astatc-nfl-hou-phi-2026-12-24-margin-long-15-plus",
+          "slug": "astatc-nfl-gb-chi-2026-12-25-margin-long-15-plus",
           "sides": [
             {
-              "identifier": "astatc-nfl-hou-phi-2026-12-24-margin-long-15-plus",
+              "identifier": "astatc-nfl-gb-chi-2026-12-25-margin-long-15-plus",
               "teamId": null,
-              "price": 0.27
+              "price": 0.07
             },
             {
-              "identifier": "astatc-nfl-hou-phi-2026-12-24-margin-long-15-plus",
+              "identifier": "astatc-nfl-gb-chi-2026-12-25-margin-long-15-plus",
               "teamId": null,
-              "price": 0.28
+              "price": 0.08
             }
           ]
         },
         "FOOTBALL_GAME_RACE_TO_POINTS": {
           "class": "OTHER",
           "segment": "UNKNOWN",
-          "is_main": false,
-          "question": "Race to 14 Points: Houston Texans",
-          "line": 14,
-          "slug": "astatc-nfl-hou-phi-2026-12-24-race14-hou",
+          "is_main": true,
+          "question": "Race to 21 Points: Buffalo Bills",
+          "line": 21,
+          "slug": "astatc-nfl-buf-den-2026-12-25-race21-buf",
           "sides": [
             {
-              "identifier": "astatc-nfl-hou-phi-2026-12-24-race14-hou",
-              "teamId": 60,
-              "price": 0.59
+              "identifier": "astatc-nfl-buf-den-2026-12-25-race21-buf",
+              "teamId": 51,
+              "price": 0.49
             },
             {
-              "identifier": "astatc-nfl-hou-phi-2026-12-24-race14-hou",
-              "teamId": 60,
-              "price": 0.61
+              "identifier": "astatc-nfl-buf-den-2026-12-25-race21-buf",
+              "teamId": 51,
+              "price": 0.5
             }
           ]
         },
@@ -3885,19 +4271,19 @@
           "class": "WINNER",
           "segment": "FIRST_HALF",
           "is_main": true,
-          "question": "Will Houston Texans win the first half?",
+          "question": "Will Green Bay Packers win the first half?",
           "line": null,
-          "slug": "atc-nfl-hou-phi-2026-12-24-winner-1h-hou",
+          "slug": "atc-nfl-gb-chi-2026-12-25-winner-1h-gb",
           "sides": [
             {
-              "identifier": "atc-nfl-hou-phi-2026-12-24-winner-1h-hou",
-              "teamId": 60,
-              "price": 0.6
+              "identifier": "atc-nfl-gb-chi-2026-12-25-winner-1h-gb",
+              "teamId": 59,
+              "price": 0.36
             },
             {
-              "identifier": "atc-nfl-hou-phi-2026-12-24-winner-1h-hou",
-              "teamId": 60,
-              "price": 0.64
+              "identifier": "atc-nfl-gb-chi-2026-12-25-winner-1h-gb",
+              "teamId": 59,
+              "price": 0.37
             }
           ]
         },
@@ -3905,19 +4291,19 @@
           "class": "WINNER",
           "segment": "FIRST_QUARTER",
           "is_main": true,
-          "question": "Will Houston Texans win the first quarter?",
+          "question": "Will Green Bay Packers win the first quarter?",
           "line": null,
-          "slug": "atc-nfl-hou-phi-2026-12-24-winner-1q-hou",
+          "slug": "atc-nfl-gb-chi-2026-12-25-winner-1q-gb",
           "sides": [
             {
-              "identifier": "atc-nfl-hou-phi-2026-12-24-winner-1q-hou",
-              "teamId": 60,
-              "price": 0.47
+              "identifier": "atc-nfl-gb-chi-2026-12-25-winner-1q-gb",
+              "teamId": 59,
+              "price": 0.33
             },
             {
-              "identifier": "atc-nfl-hou-phi-2026-12-24-winner-1q-hou",
-              "teamId": 60,
-              "price": 0.49
+              "identifier": "atc-nfl-gb-chi-2026-12-25-winner-1q-gb",
+              "teamId": 59,
+              "price": 0.34
             }
           ]
         },
@@ -3925,19 +4311,19 @@
           "class": "WINNER",
           "segment": "SECOND_HALF",
           "is_main": true,
-          "question": "Will Houston Texans win the second half?",
+          "question": "Will Green Bay Packers win the second half?",
           "line": null,
-          "slug": "atc-nfl-hou-phi-2026-12-24-winner-2h-hou",
+          "slug": "atc-nfl-gb-chi-2026-12-25-winner-2h-gb",
           "sides": [
             {
-              "identifier": "atc-nfl-hou-phi-2026-12-24-winner-2h-hou",
-              "teamId": 60,
-              "price": 0.57
+              "identifier": "atc-nfl-gb-chi-2026-12-25-winner-2h-gb",
+              "teamId": 59,
+              "price": 0.43
             },
             {
-              "identifier": "atc-nfl-hou-phi-2026-12-24-winner-2h-hou",
-              "teamId": 60,
-              "price": 0.58
+              "identifier": "atc-nfl-gb-chi-2026-12-25-winner-2h-gb",
+              "teamId": 59,
+              "price": 0.44
             }
           ]
         },
@@ -3945,19 +4331,19 @@
           "class": "WINNER",
           "segment": "SECOND_QUARTER",
           "is_main": true,
-          "question": "Will Houston Texans win the second quarter?",
+          "question": "Will Green Bay Packers win the second quarter?",
           "line": null,
-          "slug": "atc-nfl-hou-phi-2026-12-24-winner-2q-hou",
+          "slug": "atc-nfl-gb-chi-2026-12-25-winner-2q-gb",
           "sides": [
             {
-              "identifier": "atc-nfl-hou-phi-2026-12-24-winner-2q-hou",
-              "teamId": 60,
-              "price": 0.51
+              "identifier": "atc-nfl-gb-chi-2026-12-25-winner-2q-gb",
+              "teamId": 59,
+              "price": 0.39
             },
             {
-              "identifier": "atc-nfl-hou-phi-2026-12-24-winner-2q-hou",
-              "teamId": 60,
-              "price": 0.56
+              "identifier": "atc-nfl-gb-chi-2026-12-25-winner-2q-gb",
+              "teamId": 59,
+              "price": 0.4
             }
           ]
         },
@@ -3965,19 +4351,19 @@
           "class": "WINNER",
           "segment": "THIRD_QUARTER",
           "is_main": true,
-          "question": "Will Houston Texans win the third quarter?",
+          "question": "Will Green Bay Packers win the third quarter?",
           "line": null,
-          "slug": "atc-nfl-hou-phi-2026-12-24-winner-3q-hou",
+          "slug": "atc-nfl-gb-chi-2026-12-25-winner-3q-gb",
           "sides": [
             {
-              "identifier": "atc-nfl-hou-phi-2026-12-24-winner-3q-hou",
-              "teamId": 60,
-              "price": 0.47
+              "identifier": "atc-nfl-gb-chi-2026-12-25-winner-3q-gb",
+              "teamId": 59,
+              "price": 0.39
             },
             {
-              "identifier": "atc-nfl-hou-phi-2026-12-24-winner-3q-hou",
-              "teamId": 60,
-              "price": 0.51
+              "identifier": "atc-nfl-gb-chi-2026-12-25-winner-3q-gb",
+              "teamId": 59,
+              "price": 0.4
             }
           ]
         },
@@ -3985,19 +4371,19 @@
           "class": "WINNER",
           "segment": "FOURTH_QUARTER",
           "is_main": true,
-          "question": "Will Houston Texans win the fourth quarter?",
+          "question": "Will Green Bay Packers win the fourth quarter?",
           "line": null,
-          "slug": "atc-nfl-hou-phi-2026-12-24-winner-4q-hou",
+          "slug": "atc-nfl-gb-chi-2026-12-25-winner-4q-gb",
           "sides": [
             {
-              "identifier": "atc-nfl-hou-phi-2026-12-24-winner-4q-hou",
-              "teamId": 60,
-              "price": 0.5
+              "identifier": "atc-nfl-gb-chi-2026-12-25-winner-4q-gb",
+              "teamId": 59,
+              "price": 0.39
             },
             {
-              "identifier": "atc-nfl-hou-phi-2026-12-24-winner-4q-hou",
-              "teamId": 60,
-              "price": 0.55
+              "identifier": "atc-nfl-gb-chi-2026-12-25-winner-4q-gb",
+              "teamId": 59,
+              "price": 0.4
             }
           ]
         },
@@ -4005,19 +4391,19 @@
           "class": "WINNER",
           "segment": "FULL_GAME",
           "is_main": true,
-          "question": "Who will win in the upcoming football event Houston Texans vs Philadelphia Eagles scheduled for December 25, 2026 at 1:15 AM UTC?",
+          "question": "Who will win in the upcoming football event Green Bay Packers vs Chicago Bears scheduled for December 25, 2026 at 6:00 PM UTC?",
           "line": null,
-          "slug": "aec-nfl-hou-phi-2026-12-24",
+          "slug": "aec-nfl-gb-chi-2026-12-25-v2",
           "sides": [
             {
-              "identifier": "aec-nfl-hou-phi-2026-12-24",
-              "teamId": 60,
-              "price": 0.735
+              "identifier": "aec-nfl-gb-chi-2026-12-25-v2",
+              "teamId": 59,
+              "price": 0.376
             },
             {
-              "identifier": "aec-nfl-hou-phi-2026-12-24",
-              "teamId": 73,
-              "price": 0.7375
+              "identifier": "aec-nfl-gb-chi-2026-12-25-v2",
+              "teamId": 53,
+              "price": 0.377
             }
           ]
         },
@@ -4025,19 +4411,19 @@
           "class": "SPREAD",
           "segment": "FIRST_HALF",
           "is_main": true,
-          "question": "Will the Houston Texans cover -3.5 vs the Philadelphia Eagles in HOU Texans vs. PHI Eagles?",
-          "line": -3.5,
-          "slug": "asc-nfl-hou-phi-2026-12-24-1h-neg-3pt5",
+          "question": "Will the Green Bay Packers cover 1.5 vs the Chicago Bears in GB Packers vs. CHI Bears?",
+          "line": 1.5,
+          "slug": "asc-nfl-gb-chi-2026-12-25-1h-pos-1pt5",
           "sides": [
             {
-              "identifier": "asc-nfl-hou-phi-2026-12-24-1h-neg-3pt5",
-              "teamId": 60,
-              "price": 0.5
+              "identifier": "asc-nfl-gb-chi-2026-12-25-1h-pos-1pt5",
+              "teamId": 59,
+              "price": 0.49
             },
             {
-              "identifier": "asc-nfl-hou-phi-2026-12-24-1h-neg-3pt5",
-              "teamId": 73,
-              "price": 0.52
+              "identifier": "asc-nfl-gb-chi-2026-12-25-1h-pos-1pt5",
+              "teamId": 53,
+              "price": 0.5
             }
           ]
         },
@@ -4045,19 +4431,19 @@
           "class": "SPREAD",
           "segment": "FIRST_QUARTER",
           "is_main": true,
-          "question": "Will the Houston Texans cover -1.5 vs the Philadelphia Eagles in HOU Texans vs. PHI Eagles?",
-          "line": -1.5,
-          "slug": "asc-nfl-hou-phi-2026-12-24-1q-neg-1pt5",
+          "question": "Will the Green Bay Packers cover 1.5 vs the Chicago Bears in GB Packers vs. CHI Bears?",
+          "line": 1.5,
+          "slug": "asc-nfl-gb-chi-2026-12-25-1q-pos-1pt5",
           "sides": [
             {
-              "identifier": "asc-nfl-hou-phi-2026-12-24-1q-neg-1pt5",
-              "teamId": 60,
-              "price": 0.46
+              "identifier": "asc-nfl-gb-chi-2026-12-25-1q-pos-1pt5",
+              "teamId": 59,
+              "price": 0.55
             },
             {
-              "identifier": "asc-nfl-hou-phi-2026-12-24-1q-neg-1pt5",
-              "teamId": 73,
-              "price": 0.49
+              "identifier": "asc-nfl-gb-chi-2026-12-25-1q-pos-1pt5",
+              "teamId": 53,
+              "price": 0.56
             }
           ]
         },
@@ -4065,19 +4451,19 @@
           "class": "SPREAD",
           "segment": "SECOND_HALF",
           "is_main": true,
-          "question": "Will the Houston Texans cover -3.5 vs the Philadelphia Eagles in HOU Texans vs. PHI Eagles?",
-          "line": -3.5,
-          "slug": "asc-nfl-hou-phi-2026-12-24-2h-neg-3pt5",
+          "question": "Will the Green Bay Packers cover 1.5 vs the Chicago Bears in GB Packers vs. CHI Bears?",
+          "line": 1.5,
+          "slug": "asc-nfl-gb-chi-2026-12-25-2h-pos-1pt5",
           "sides": [
             {
-              "identifier": "asc-nfl-hou-phi-2026-12-24-2h-neg-3pt5",
-              "teamId": 60,
-              "price": 0.51
+              "identifier": "asc-nfl-gb-chi-2026-12-25-2h-pos-1pt5",
+              "teamId": 59,
+              "price": 0.49
             },
             {
-              "identifier": "asc-nfl-hou-phi-2026-12-24-2h-neg-3pt5",
-              "teamId": 73,
-              "price": 0.52
+              "identifier": "asc-nfl-gb-chi-2026-12-25-2h-pos-1pt5",
+              "teamId": 53,
+              "price": 0.5
             }
           ]
         },
@@ -4085,18 +4471,18 @@
           "class": "SPREAD",
           "segment": "SECOND_QUARTER",
           "is_main": true,
-          "question": "Will the Houston Texans cover -2.5 vs the Philadelphia Eagles in HOU Texans vs. PHI Eagles?",
-          "line": -2.5,
-          "slug": "asc-nfl-hou-phi-2026-12-24-2q-neg-2pt5",
+          "question": "Will the Green Bay Packers cover 1.5 vs the Chicago Bears in GB Packers vs. CHI Bears?",
+          "line": 1.5,
+          "slug": "asc-nfl-gb-chi-2026-12-25-2q-pos-1pt5",
           "sides": [
             {
-              "identifier": "asc-nfl-hou-phi-2026-12-24-2q-neg-2pt5",
-              "teamId": 60,
-              "price": 0.53
+              "identifier": "asc-nfl-gb-chi-2026-12-25-2q-pos-1pt5",
+              "teamId": 59,
+              "price": 0.52
             },
             {
-              "identifier": "asc-nfl-hou-phi-2026-12-24-2q-neg-2pt5",
-              "teamId": 73,
+              "identifier": "asc-nfl-gb-chi-2026-12-25-2q-pos-1pt5",
+              "teamId": 53,
               "price": 0.54
             }
           ]
@@ -4105,19 +4491,19 @@
           "class": "SPREAD",
           "segment": "THIRD_QUARTER",
           "is_main": true,
-          "question": "Will the Houston Texans cover -2.5 vs the Philadelphia Eagles in HOU Texans vs. PHI Eagles?",
-          "line": -2.5,
-          "slug": "asc-nfl-hou-phi-2026-12-24-3q-neg-2pt5",
+          "question": "Will the Green Bay Packers cover 1.5 vs the Chicago Bears in GB Packers vs. CHI Bears?",
+          "line": 1.5,
+          "slug": "asc-nfl-gb-chi-2026-12-25-3q-pos-1pt5",
           "sides": [
             {
-              "identifier": "asc-nfl-hou-phi-2026-12-24-3q-neg-2pt5",
-              "teamId": 60,
-              "price": 0.5
+              "identifier": "asc-nfl-gb-chi-2026-12-25-3q-pos-1pt5",
+              "teamId": 59,
+              "price": 0.59
             },
             {
-              "identifier": "asc-nfl-hou-phi-2026-12-24-3q-neg-2pt5",
-              "teamId": 73,
-              "price": 0.51
+              "identifier": "asc-nfl-gb-chi-2026-12-25-3q-pos-1pt5",
+              "teamId": 53,
+              "price": 0.6
             }
           ]
         },
@@ -4125,19 +4511,19 @@
           "class": "SPREAD",
           "segment": "FOURTH_QUARTER",
           "is_main": true,
-          "question": "Will the Houston Texans cover -2.5 vs the Philadelphia Eagles in HOU Texans vs. PHI Eagles?",
-          "line": -2.5,
-          "slug": "asc-nfl-hou-phi-2026-12-24-4q-neg-2pt5",
+          "question": "Will the Green Bay Packers cover 1.5 vs the Chicago Bears in GB Packers vs. CHI Bears?",
+          "line": 1.5,
+          "slug": "asc-nfl-gb-chi-2026-12-25-4q-pos-1pt5",
           "sides": [
             {
-              "identifier": "asc-nfl-hou-phi-2026-12-24-4q-neg-2pt5",
-              "teamId": 60,
-              "price": 0.5
+              "identifier": "asc-nfl-gb-chi-2026-12-25-4q-pos-1pt5",
+              "teamId": 59,
+              "price": 0.56
             },
             {
-              "identifier": "asc-nfl-hou-phi-2026-12-24-4q-neg-2pt5",
-              "teamId": 73,
-              "price": 0.51
+              "identifier": "asc-nfl-gb-chi-2026-12-25-4q-pos-1pt5",
+              "teamId": 53,
+              "price": 0.58
             }
           ]
         },
@@ -4145,19 +4531,19 @@
           "class": "SPREAD",
           "segment": "FULL_GAME",
           "is_main": true,
-          "question": "Will the Houston Texans cover -6.5 vs the Philadelphia Eagles in HOU Texans vs. PHI Eagles?",
-          "line": -6.5,
-          "slug": "asc-nfl-hou-phi-2026-12-24-neg-6pt5",
+          "question": "Will the Green Bay Packers cover 3.5 vs the Chicago Bears in GB Packers vs. CHI Bears?",
+          "line": 3.5,
+          "slug": "asc-nfl-gb-chi-2026-12-25-pos-3pt5",
           "sides": [
             {
-              "identifier": "asc-nfl-hou-phi-2026-12-24-neg-6pt5",
-              "teamId": 60,
-              "price": 0.515
+              "identifier": "asc-nfl-gb-chi-2026-12-25-pos-3pt5",
+              "teamId": 59,
+              "price": 0.525
             },
             {
-              "identifier": "asc-nfl-hou-phi-2026-12-24-neg-6pt5",
-              "teamId": 73,
-              "price": 0.52
+              "identifier": "asc-nfl-gb-chi-2026-12-25-pos-3pt5",
+              "teamId": 53,
+              "price": 0.53
             }
           ]
         },
@@ -4167,17 +4553,17 @@
           "is_main": false,
           "question": "Total Successful Two-Point Conversions: Over 0.5",
           "line": 0.5,
-          "slug": "astatc-nfl-hou-phi-2026-12-24-2pc-0pt5",
+          "slug": "astatc-nfl-gb-chi-2026-12-25-2pc-0pt5",
           "sides": [
             {
-              "identifier": "astatc-nfl-hou-phi-2026-12-24-2pc-0pt5",
+              "identifier": "astatc-nfl-gb-chi-2026-12-25-2pc-0pt5",
               "teamId": null,
-              "price": 0.26
+              "price": 0.33
             },
             {
-              "identifier": "astatc-nfl-hou-phi-2026-12-24-2pc-0pt5",
+              "identifier": "astatc-nfl-gb-chi-2026-12-25-2pc-0pt5",
               "teamId": null,
-              "price": 0.27
+              "price": 0.34
             }
           ]
         },
@@ -4187,17 +4573,17 @@
           "is_main": false,
           "question": "Total Defensive/Special Teams Touchdowns: Over 0.5",
           "line": 0.5,
-          "slug": "astatc-nfl-hou-phi-2026-12-24-dstd-0pt5",
+          "slug": "astatc-nfl-gb-chi-2026-12-25-dstd-0pt5",
           "sides": [
             {
-              "identifier": "astatc-nfl-hou-phi-2026-12-24-dstd-0pt5",
-              "teamId": null,
-              "price": 0.23
-            },
-            {
-              "identifier": "astatc-nfl-hou-phi-2026-12-24-dstd-0pt5",
+              "identifier": "astatc-nfl-gb-chi-2026-12-25-dstd-0pt5",
               "teamId": null,
               "price": 0.25
+            },
+            {
+              "identifier": "astatc-nfl-gb-chi-2026-12-25-dstd-0pt5",
+              "teamId": null,
+              "price": 0.26
             }
           ]
         },
@@ -4205,18 +4591,18 @@
           "class": "OTHER",
           "segment": "UNKNOWN",
           "is_main": false,
-          "question": "Will Brevin Jordan score the first touchdown?",
+          "question": "Will Bo Melton score the first touchdown?",
           "line": null,
-          "slug": "astatc-nfl-hou-phi-2026-12-24-firsttd-brejor",
+          "slug": "astatc-nfl-gb-chi-2026-12-25-firsttd-bomel",
           "sides": [
             {
-              "identifier": "astatc-nfl-hou-phi-2026-12-24-firsttd-brejor",
-              "teamId": 60,
-              "price": 0.01
+              "identifier": "astatc-nfl-gb-chi-2026-12-25-firsttd-bomel",
+              "teamId": 59,
+              "price": 0.02
             },
             {
-              "identifier": "astatc-nfl-hou-phi-2026-12-24-firsttd-brejor",
-              "teamId": 60,
+              "identifier": "astatc-nfl-gb-chi-2026-12-25-firsttd-bomel",
+              "teamId": 59,
               "price": null
             }
           ]
@@ -4224,20 +4610,20 @@
         "FOOTBALL_PLAYER_FANTASY_POINTS_PPR": {
           "class": "OTHER",
           "segment": "UNKNOWN",
-          "is_main": false,
-          "question": "Will C.J. Stroud record 16+ fantasy points (PPR scoring)?",
-          "line": 16,
-          "slug": "astatc-nfl-hou-phi-2026-12-24-fpts-cstr-gte16",
+          "is_main": true,
+          "question": "Will Chase Brown record 14+ fantasy points (PPR scoring)?",
+          "line": 14,
+          "slug": "astatc-nfl-cin-ind-2026-12-26-fpts-chabro-gte14",
           "sides": [
             {
-              "identifier": "astatc-nfl-hou-phi-2026-12-24-fpts-cstr-gte16",
-              "teamId": 60,
-              "price": 0.53
+              "identifier": "astatc-nfl-cin-ind-2026-12-26-fpts-chabro-gte14",
+              "teamId": 54,
+              "price": 0.49
             },
             {
-              "identifier": "astatc-nfl-hou-phi-2026-12-24-fpts-cstr-gte16",
-              "teamId": 60,
-              "price": 0.59
+              "identifier": "astatc-nfl-cin-ind-2026-12-26-fpts-chabro-gte14",
+              "teamId": 54,
+              "price": 0.5
             }
           ]
         },
@@ -4245,19 +4631,19 @@
           "class": "OTHER",
           "segment": "UNKNOWN",
           "is_main": false,
-          "question": "Will C.J. Stroud throw 1+ interceptions?",
+          "question": "Will Caleb Williams throw 1+ interceptions?",
           "line": 1,
-          "slug": "astatc-nfl-hou-phi-2026-12-24-int-cstr-gte1",
+          "slug": "astatc-nfl-gb-chi-2026-12-25-int-calewil-gte1",
           "sides": [
             {
-              "identifier": "astatc-nfl-hou-phi-2026-12-24-int-cstr-gte1",
-              "teamId": 60,
-              "price": 0.46
+              "identifier": "astatc-nfl-gb-chi-2026-12-25-int-calewil-gte1",
+              "teamId": 53,
+              "price": 0.48
             },
             {
-              "identifier": "astatc-nfl-hou-phi-2026-12-24-int-cstr-gte1",
-              "teamId": 60,
-              "price": 0.47
+              "identifier": "astatc-nfl-gb-chi-2026-12-25-int-calewil-gte1",
+              "teamId": 53,
+              "price": 0.49
             }
           ]
         },
@@ -4265,539 +4651,19 @@
           "class": "OTHER",
           "segment": "UNKNOWN",
           "is_main": false,
-          "question": "Will DeVonta Smith record 20+ longest reception?",
-          "line": 20,
-          "slug": "astatc-nfl-hou-phi-2026-12-24-lrec-devsmi-gte20",
+          "question": "Will Christian Watson record 25+ longest reception?",
+          "line": 25,
+          "slug": "astatc-nfl-gb-chi-2026-12-25-lrec-chrwat-gte25",
           "sides": [
             {
-              "identifier": "astatc-nfl-hou-phi-2026-12-24-lrec-devsmi-gte20",
-              "teamId": 73,
-              "price": 0.54
-            },
-            {
-              "identifier": "astatc-nfl-hou-phi-2026-12-24-lrec-devsmi-gte20",
-              "teamId": 73,
-              "price": 0.61
-            }
-          ]
-        },
-        "FOOTBALL_GAME_OVERTIME": {
-          "class": "OTHER",
-          "segment": "UNKNOWN",
-          "is_main": false,
-          "question": "Overtime?: Over 0.5",
-          "line": 0.5,
-          "slug": "astatc-nfl-hou-phi-2026-12-24-ot-0pt5",
-          "sides": [
-            {
-              "identifier": "astatc-nfl-hou-phi-2026-12-24-ot-0pt5",
-              "teamId": null,
-              "price": 0.05
-            },
-            {
-              "identifier": "astatc-nfl-hou-phi-2026-12-24-ot-0pt5",
-              "teamId": null,
-              "price": 0.06
-            }
-          ]
-        },
-        "FOOTBALL_PLAYER_PASSING_ATTEMPTS": {
-          "class": "OTHER",
-          "segment": "UNKNOWN",
-          "is_main": false,
-          "question": "Will C.J. Stroud record 32+ passing attempts?",
-          "line": 32,
-          "slug": "astatc-nfl-hou-phi-2026-12-24-patt-cstr-gte32",
-          "sides": [
-            {
-              "identifier": "astatc-nfl-hou-phi-2026-12-24-patt-cstr-gte32",
-              "teamId": 60,
-              "price": 0.5
-            },
-            {
-              "identifier": "astatc-nfl-hou-phi-2026-12-24-patt-cstr-gte32",
-              "teamId": 60,
-              "price": 0.52
-            }
-          ]
-        },
-        "FOOTBALL_PLAYER_PASSING_COMPLETIONS": {
-          "class": "OTHER",
-          "segment": "UNKNOWN",
-          "is_main": false,
-          "question": "Will C.J. Stroud record 20+ passing completions?",
-          "line": 20,
-          "slug": "astatc-nfl-hou-phi-2026-12-24-pcmp-cstr-gte20",
-          "sides": [
-            {
-              "identifier": "astatc-nfl-hou-phi-2026-12-24-pcmp-cstr-gte20",
-              "teamId": 60,
-              "price": 0.65
-            },
-            {
-              "identifier": "astatc-nfl-hou-phi-2026-12-24-pcmp-cstr-gte20",
-              "teamId": 60,
-              "price": 0.66
-            }
-          ]
-        },
-        "FOOTBALL_PLAYER_PASSING_TOUCHDOWNS": {
-          "class": "OTHER",
-          "segment": "UNKNOWN",
-          "is_main": false,
-          "question": "Will C.J. Stroud record 1+ passing touchdowns?",
-          "line": 1,
-          "slug": "astatc-nfl-hou-phi-2026-12-24-ptd-cstr-gte1",
-          "sides": [
-            {
-              "identifier": "astatc-nfl-hou-phi-2026-12-24-ptd-cstr-gte1",
-              "teamId": 60,
-              "price": 0.78
-            },
-            {
-              "identifier": "astatc-nfl-hou-phi-2026-12-24-ptd-cstr-gte1",
-              "teamId": 60,
-              "price": 0.79
-            }
-          ]
-        },
-        "FOOTBALL_PLAYER_PASSING_YARDS": {
-          "class": "OTHER",
-          "segment": "UNKNOWN",
-          "is_main": false,
-          "question": "Will C.J. Stroud record 125+ passing yards?",
-          "line": 125,
-          "slug": "astatc-nfl-hou-phi-2026-12-24-pyd-cstr-gte125",
-          "sides": [
-            {
-              "identifier": "astatc-nfl-hou-phi-2026-12-24-pyd-cstr-gte125",
-              "teamId": 60,
-              "price": null
-            },
-            {
-              "identifier": "astatc-nfl-hou-phi-2026-12-24-pyd-cstr-gte125",
-              "teamId": 60,
+              "identifier": "astatc-nfl-gb-chi-2026-12-25-lrec-chrwat-gte25",
+              "teamId": 59,
               "price": 0.69
-            }
-          ]
-        },
-        "FOOTBALL_PLAYER_RUSHING_ATTEMPTS": {
-          "class": "OTHER",
-          "segment": "UNKNOWN",
-          "is_main": true,
-          "question": "Will Woody Marks record 12+ rushing attempts?",
-          "line": 12,
-          "slug": "astatc-nfl-hou-phi-2026-12-24-ratt-woomar-gte12",
-          "sides": [
-            {
-              "identifier": "astatc-nfl-hou-phi-2026-12-24-ratt-woomar-gte12",
-              "teamId": 60,
-              "price": 0.49
             },
             {
-              "identifier": "astatc-nfl-hou-phi-2026-12-24-ratt-woomar-gte12",
-              "teamId": 60,
-              "price": 0.51
-            }
-          ]
-        },
-        "FOOTBALL_PLAYER_RECEPTIONS": {
-          "class": "OTHER",
-          "segment": "UNKNOWN",
-          "is_main": false,
-          "question": "Will Dalton Schultz record 1+ receptions?",
-          "line": 1,
-          "slug": "astatc-nfl-hou-phi-2026-12-24-rec-dalsch-gte1",
-          "sides": [
-            {
-              "identifier": "astatc-nfl-hou-phi-2026-12-24-rec-dalsch-gte1",
-              "teamId": 60,
-              "price": 0.96
-            },
-            {
-              "identifier": "astatc-nfl-hou-phi-2026-12-24-rec-dalsch-gte1",
-              "teamId": 60,
-              "price": 0.97
-            }
-          ]
-        },
-        "FOOTBALL_PLAYER_RECEIVING_YARDS": {
-          "class": "OTHER",
-          "segment": "UNKNOWN",
-          "is_main": false,
-          "question": "Will Dalton Schultz record 10+ receiving yards?",
-          "line": 10,
-          "slug": "astatc-nfl-hou-phi-2026-12-24-recyd-dalsch-gte10",
-          "sides": [
-            {
-              "identifier": "astatc-nfl-hou-phi-2026-12-24-recyd-dalsch-gte10",
-              "teamId": 60,
-              "price": 0.76
-            },
-            {
-              "identifier": "astatc-nfl-hou-phi-2026-12-24-recyd-dalsch-gte10",
-              "teamId": 60,
-              "price": 0.77
-            }
-          ]
-        },
-        "FOOTBALL_PLAYER_RUSHING_YARDS": {
-          "class": "OTHER",
-          "segment": "UNKNOWN",
-          "is_main": false,
-          "question": "Will Jawhar Jordan record 10+ rushing yards?",
-          "line": 10,
-          "slug": "astatc-nfl-hou-phi-2026-12-24-ryd-jawjor-gte10",
-          "sides": [
-            {
-              "identifier": "astatc-nfl-hou-phi-2026-12-24-ryd-jawjor-gte10",
-              "teamId": 60,
-              "price": 0.8
-            },
-            {
-              "identifier": "astatc-nfl-hou-phi-2026-12-24-ryd-jawjor-gte10",
-              "teamId": 60,
-              "price": 0.2
-            }
-          ]
-        },
-        "FOOTBALL_GAME_SAFETY": {
-          "class": "OTHER",
-          "segment": "UNKNOWN",
-          "is_main": false,
-          "question": "Will there be a Safety?: Over 0.5",
-          "line": 0.5,
-          "slug": "astatc-nfl-hou-phi-2026-12-24-safety-0pt5",
-          "sides": [
-            {
-              "identifier": "astatc-nfl-hou-phi-2026-12-24-safety-0pt5",
-              "teamId": null,
-              "price": 0.07
-            },
-            {
-              "identifier": "astatc-nfl-hou-phi-2026-12-24-safety-0pt5",
-              "teamId": null,
-              "price": 0.08
-            }
-          ]
-        },
-        "FOOTBALL_PLAYER_SCRIMMAGE_YARDS": {
-          "class": "OTHER",
-          "segment": "UNKNOWN",
-          "is_main": false,
-          "question": "Will Woody Marks record 40+ scrimmage yards?",
-          "line": 40,
-          "slug": "astatc-nfl-hou-phi-2026-12-24-scrim-woomar-gte40",
-          "sides": [
-            {
-              "identifier": "astatc-nfl-hou-phi-2026-12-24-scrim-woomar-gte40",
-              "teamId": 60,
-              "price": 0.75
-            },
-            {
-              "identifier": "astatc-nfl-hou-phi-2026-12-24-scrim-woomar-gte40",
-              "teamId": 60,
-              "price": 0.76
-            }
-          ]
-        },
-        "FOOTBALL_PLAYER_TOUCHDOWNS": {
-          "class": "OTHER",
-          "segment": "UNKNOWN",
-          "is_main": false,
-          "question": "Will Brevin Jordan record 1+ touchdowns?",
-          "line": 1,
-          "slug": "astatc-nfl-hou-phi-2026-12-24-td-brejor-gte1",
-          "sides": [
-            {
-              "identifier": "astatc-nfl-hou-phi-2026-12-24-td-brejor-gte1",
-              "teamId": 60,
-              "price": 0.03
-            },
-            {
-              "identifier": "astatc-nfl-hou-phi-2026-12-24-td-brejor-gte1",
-              "teamId": 60,
-              "price": 0.04
-            }
-          ]
-        },
-        "FOOTBALL_TEAM_TOTAL_FIELD_GOALS_MADE": {
-          "class": "OTHER",
-          "segment": "UNKNOWN",
-          "is_main": true,
-          "question": "Team Total Field Goals Made: Over 1.5",
-          "line": 1.5,
-          "slug": "astatc-nfl-gb-chi-2026-12-25-tfg-gb-1pt5",
-          "sides": [
-            {
-              "identifier": "astatc-nfl-gb-chi-2026-12-25-tfg-gb-1pt5",
+              "identifier": "astatc-nfl-gb-chi-2026-12-25-lrec-chrwat-gte25",
               "teamId": 59,
-              "price": 0.46
-            },
-            {
-              "identifier": "astatc-nfl-gb-chi-2026-12-25-tfg-gb-1pt5",
-              "teamId": 59,
-              "price": 0.54
-            }
-          ]
-        },
-        "FOOTBALL_PLAYER_TEAM_FIRST_TOUCHDOWN": {
-          "class": "OTHER",
-          "segment": "UNKNOWN",
-          "is_main": false,
-          "question": "Will Brevin Jordan score the first Houston Texans touchdown?",
-          "line": null,
-          "slug": "astatc-nfl-hou-phi-2026-12-24-tftd-hou-brejor",
-          "sides": [
-            {
-              "identifier": "astatc-nfl-hou-phi-2026-12-24-tftd-hou-brejor",
-              "teamId": 60,
-              "price": 0.01
-            },
-            {
-              "identifier": "astatc-nfl-hou-phi-2026-12-24-tftd-hou-brejor",
-              "teamId": 60,
-              "price": 0.03
-            }
-          ]
-        },
-        "FOOTBALL_TEAM_TOTAL_OFFENSIVE_YARDS": {
-          "class": "OTHER",
-          "segment": "UNKNOWN",
-          "is_main": false,
-          "question": "Team Total Offensive Yards: Over 250.5",
-          "line": 250.5,
-          "slug": "astatc-nfl-hou-phi-2026-12-24-toyd-hou-250pt5",
-          "sides": [
-            {
-              "identifier": "astatc-nfl-hou-phi-2026-12-24-toyd-hou-250pt5",
-              "teamId": 60,
-              "price": 0.83
-            },
-            {
-              "identifier": "astatc-nfl-hou-phi-2026-12-24-toyd-hou-250pt5",
-              "teamId": 60,
-              "price": 0.84
-            }
-          ]
-        },
-        "FOOTBALL_TEAM_TOTAL_TOUCHDOWNS": {
-          "class": "OTHER",
-          "segment": "UNKNOWN",
-          "is_main": false,
-          "question": "Team Total Touchdowns: Over 2.5",
-          "line": 2.5,
-          "slug": "astatc-nfl-hou-phi-2026-12-24-ttds-hou-2pt5",
-          "sides": [
-            {
-              "identifier": "astatc-nfl-hou-phi-2026-12-24-ttds-hou-2pt5",
-              "teamId": 60,
-              "price": 0.41
-            },
-            {
-              "identifier": "astatc-nfl-hou-phi-2026-12-24-ttds-hou-2pt5",
-              "teamId": 60,
-              "price": 0.44
-            }
-          ]
-        },
-        "FOOTBALL_GAME_FIRST_HALF_TOTAL": {
-          "class": "TOTAL",
-          "segment": "FIRST_HALF",
-          "is_main": true,
-          "question": "Will the total in HOU Texans vs. PHI Eagles be more than 17.5?",
-          "line": 17.5,
-          "slug": "tsc-nfl-hou-phi-2026-12-24-1h-17pt5",
-          "sides": [
-            {
-              "identifier": "tsc-nfl-hou-phi-2026-12-24-1h-17pt5",
-              "teamId": null,
-              "price": 0.47
-            },
-            {
-              "identifier": "tsc-nfl-hou-phi-2026-12-24-1h-17pt5",
-              "teamId": null,
-              "price": 0.48
-            }
-          ]
-        },
-        "FOOTBALL_GAME_FIRST_QUARTER_TOTAL": {
-          "class": "TOTAL",
-          "segment": "FIRST_QUARTER",
-          "is_main": true,
-          "question": "Will the total in HOU Texans vs. PHI Eagles be more than 6.5?",
-          "line": 6.5,
-          "slug": "tsc-nfl-hou-phi-2026-12-24-1q-6pt5",
-          "sides": [
-            {
-              "identifier": "tsc-nfl-hou-phi-2026-12-24-1q-6pt5",
-              "teamId": null,
-              "price": 0.57
-            },
-            {
-              "identifier": "tsc-nfl-hou-phi-2026-12-24-1q-6pt5",
-              "teamId": null,
-              "price": 0.58
-            }
-          ]
-        },
-        "FOOTBALL_GAME_SECOND_HALF_TOTAL": {
-          "class": "TOTAL",
-          "segment": "SECOND_HALF",
-          "is_main": true,
-          "question": "Will the total in HOU Texans vs. PHI Eagles be more than 17.5?",
-          "line": 17.5,
-          "slug": "tsc-nfl-hou-phi-2026-12-24-2h-17pt5",
-          "sides": [
-            {
-              "identifier": "tsc-nfl-hou-phi-2026-12-24-2h-17pt5",
-              "teamId": null,
-              "price": 0.44
-            },
-            {
-              "identifier": "tsc-nfl-hou-phi-2026-12-24-2h-17pt5",
-              "teamId": null,
-              "price": 0.47
-            }
-          ]
-        },
-        "FOOTBALL_GAME_SECOND_QUARTER_TOTAL": {
-          "class": "TOTAL",
-          "segment": "SECOND_QUARTER",
-          "is_main": true,
-          "question": "Will the total in HOU Texans vs. PHI Eagles be more than 10.5?",
-          "line": 10.5,
-          "slug": "tsc-nfl-hou-phi-2026-12-24-2q-10pt5",
-          "sides": [
-            {
-              "identifier": "tsc-nfl-hou-phi-2026-12-24-2q-10pt5",
-              "teamId": null,
-              "price": 0.48
-            },
-            {
-              "identifier": "tsc-nfl-hou-phi-2026-12-24-2q-10pt5",
-              "teamId": null,
-              "price": 0.49
-            }
-          ]
-        },
-        "FOOTBALL_GAME_THIRD_QUARTER_TOTAL": {
-          "class": "TOTAL",
-          "segment": "THIRD_QUARTER",
-          "is_main": true,
-          "question": "Will the total in HOU Texans vs. PHI Eagles be more than 6.5?",
-          "line": 6.5,
-          "slug": "tsc-nfl-hou-phi-2026-12-24-3q-6pt5",
-          "sides": [
-            {
-              "identifier": "tsc-nfl-hou-phi-2026-12-24-3q-6pt5",
-              "teamId": null,
-              "price": 0.57
-            },
-            {
-              "identifier": "tsc-nfl-hou-phi-2026-12-24-3q-6pt5",
-              "teamId": null,
-              "price": 0.58
-            }
-          ]
-        },
-        "FOOTBALL_GAME_FOURTH_QUARTER_TOTAL": {
-          "class": "TOTAL",
-          "segment": "FOURTH_QUARTER",
-          "is_main": true,
-          "question": "Will the total in HOU Texans vs. PHI Eagles be more than 9.5?",
-          "line": 9.5,
-          "slug": "tsc-nfl-hou-phi-2026-12-24-4q-9pt5",
-          "sides": [
-            {
-              "identifier": "tsc-nfl-hou-phi-2026-12-24-4q-9pt5",
-              "teamId": null,
-              "price": 0.51
-            },
-            {
-              "identifier": "tsc-nfl-hou-phi-2026-12-24-4q-9pt5",
-              "teamId": null,
-              "price": 0.53
-            }
-          ]
-        },
-        "FOOTBALL_TEAM_FULL_GAME_TOTAL": {
-          "class": "TOTAL",
-          "segment": "FULL_GAME",
-          "is_main": true,
-          "question": "Will the total in HOU Texans vs. PHI Eagles be more than 34.5?",
-          "line": 34.5,
-          "slug": "tsc-nfl-hou-phi-2026-12-24-total-34pt5",
-          "sides": [
-            {
-              "identifier": "tsc-nfl-hou-phi-2026-12-24-total-34pt5",
-              "teamId": null,
-              "price": 0.53
-            },
-            {
-              "identifier": "tsc-nfl-hou-phi-2026-12-24-total-34pt5",
-              "teamId": null,
-              "price": 0.535
-            }
-          ]
-        },
-        "FOOTBALL_TEAM_POINTS_FULL_GAME_TOTAL": {
-          "class": "TEAM_TOTAL",
-          "segment": "FULL_GAME",
-          "is_main": true,
-          "question": "Will the total in HOU Texans vs. PHI Eagles be more than 21.5?",
-          "line": 21.5,
-          "slug": "tsc-nfl-hou-phi-2026-12-24-tt-hou-21pt5",
-          "sides": [
-            {
-              "identifier": "tsc-nfl-hou-phi-2026-12-24-tt-hou-21pt5",
-              "teamId": 60,
-              "price": 0.51
-            },
-            {
-              "identifier": "tsc-nfl-hou-phi-2026-12-24-tt-hou-21pt5",
-              "teamId": 60,
-              "price": 0.52
-            }
-          ]
-        },
-        "FOOTBALL_TEAM_FIRST_HALF_TOTAL": {
-          "class": "TEAM_TOTAL",
-          "segment": "FIRST_HALF",
-          "is_main": true,
-          "question": "Will the total in HOU Texans vs. PHI Eagles be more than 10.5?",
-          "line": 10.5,
-          "slug": "tsc-nfl-hou-phi-2026-12-24-tt1h-hou-10pt5",
-          "sides": [
-            {
-              "identifier": "tsc-nfl-hou-phi-2026-12-24-tt1h-hou-10pt5",
-              "teamId": 60,
-              "price": 0.43
-            },
-            {
-              "identifier": "tsc-nfl-hou-phi-2026-12-24-tt1h-hou-10pt5",
-              "teamId": 60,
-              "price": 0.44
-            }
-          ]
-        },
-        "FOOTBALL_TEAM_SECOND_HALF_TOTAL": {
-          "class": "TEAM_TOTAL",
-          "segment": "SECOND_HALF",
-          "is_main": true,
-          "question": "Will the total in HOU Texans vs. PHI Eagles be more than 10.5?",
-          "line": 10.5,
-          "slug": "tsc-nfl-hou-phi-2026-12-24-tt2h-hou-10pt5",
-          "sides": [
-            {
-              "identifier": "tsc-nfl-hou-phi-2026-12-24-tt2h-hou-10pt5",
-              "teamId": 60,
-              "price": 0.42
-            },
-            {
-              "identifier": "tsc-nfl-hou-phi-2026-12-24-tt2h-hou-10pt5",
-              "teamId": 60,
-              "price": 0.44
+              "price": 0.7
             }
           ]
         },
@@ -4812,53 +4678,629 @@
             {
               "identifier": "astatc-nfl-gb-chi-2026-12-25-mpyd-calewil",
               "teamId": 53,
-              "price": 0.03
+              "price": 0.44
             },
             {
               "identifier": "astatc-nfl-gb-chi-2026-12-25-mpyd-calewil",
               "teamId": 53,
+              "price": 0.45
+            }
+          ]
+        },
+        "FOOTBALL_GAME_OVERTIME": {
+          "class": "OTHER",
+          "segment": "UNKNOWN",
+          "is_main": false,
+          "question": "Overtime?: Over 0.5",
+          "line": 0.5,
+          "slug": "astatc-nfl-gb-chi-2026-12-25-ot-0pt5",
+          "sides": [
+            {
+              "identifier": "astatc-nfl-gb-chi-2026-12-25-ot-0pt5",
+              "teamId": null,
+              "price": 0.06
+            },
+            {
+              "identifier": "astatc-nfl-gb-chi-2026-12-25-ot-0pt5",
+              "teamId": null,
+              "price": 0.07
+            }
+          ]
+        },
+        "FOOTBALL_PLAYER_PASSING_ATTEMPTS": {
+          "class": "OTHER",
+          "segment": "UNKNOWN",
+          "is_main": false,
+          "question": "Will Caleb Williams record 32+ passing attempts?",
+          "line": 32,
+          "slug": "astatc-nfl-gb-chi-2026-12-25-patt-calewil-gte32",
+          "sides": [
+            {
+              "identifier": "astatc-nfl-gb-chi-2026-12-25-patt-calewil-gte32",
+              "teamId": 53,
+              "price": 0.57
+            },
+            {
+              "identifier": "astatc-nfl-gb-chi-2026-12-25-patt-calewil-gte32",
+              "teamId": 53,
+              "price": 0.63
+            }
+          ]
+        },
+        "FOOTBALL_PLAYER_PASSING_COMPLETIONS": {
+          "class": "OTHER",
+          "segment": "UNKNOWN",
+          "is_main": false,
+          "question": "Will Caleb Williams record 18+ passing completions?",
+          "line": 18,
+          "slug": "astatc-nfl-gb-chi-2026-12-25-pcmp-calewil-gte18",
+          "sides": [
+            {
+              "identifier": "astatc-nfl-gb-chi-2026-12-25-pcmp-calewil-gte18",
+              "teamId": 53,
+              "price": 0.75
+            },
+            {
+              "identifier": "astatc-nfl-gb-chi-2026-12-25-pcmp-calewil-gte18",
+              "teamId": 53,
+              "price": 0.76
+            }
+          ]
+        },
+        "FOOTBALL_PLAYER_PASSING_TOUCHDOWNS": {
+          "class": "OTHER",
+          "segment": "UNKNOWN",
+          "is_main": false,
+          "question": "Will Caleb Williams record 1+ passing touchdowns?",
+          "line": 1,
+          "slug": "astatc-nfl-gb-chi-2026-12-25-ptd-calewil-gte1",
+          "sides": [
+            {
+              "identifier": "astatc-nfl-gb-chi-2026-12-25-ptd-calewil-gte1",
+              "teamId": 53,
+              "price": 0.84
+            },
+            {
+              "identifier": "astatc-nfl-gb-chi-2026-12-25-ptd-calewil-gte1",
+              "teamId": 53,
+              "price": 0.85
+            }
+          ]
+        },
+        "FOOTBALL_PLAYER_PASSING_YARDS": {
+          "class": "OTHER",
+          "segment": "UNKNOWN",
+          "is_main": false,
+          "question": "Will Caleb Williams record 125+ passing yards?",
+          "line": 125,
+          "slug": "astatc-nfl-gb-chi-2026-12-25-pyd-calewil-gte125",
+          "sides": [
+            {
+              "identifier": "astatc-nfl-gb-chi-2026-12-25-pyd-calewil-gte125",
+              "teamId": 53,
+              "price": null
+            },
+            {
+              "identifier": "astatc-nfl-gb-chi-2026-12-25-pyd-calewil-gte125",
+              "teamId": 53,
+              "price": 0.99
+            }
+          ]
+        },
+        "FOOTBALL_PLAYER_RUSHING_ATTEMPTS": {
+          "class": "OTHER",
+          "segment": "UNKNOWN",
+          "is_main": false,
+          "question": "Will D'Andre Swift record 12+ rushing attempts?",
+          "line": 12,
+          "slug": "astatc-nfl-gb-chi-2026-12-25-ratt-dswi-gte12",
+          "sides": [
+            {
+              "identifier": "astatc-nfl-gb-chi-2026-12-25-ratt-dswi-gte12",
+              "teamId": 53,
+              "price": 0.57
+            },
+            {
+              "identifier": "astatc-nfl-gb-chi-2026-12-25-ratt-dswi-gte12",
+              "teamId": 53,
+              "price": 0.58
+            }
+          ]
+        },
+        "FOOTBALL_PLAYER_RECEPTIONS": {
+          "class": "OTHER",
+          "segment": "UNKNOWN",
+          "is_main": false,
+          "question": "Will Christian Watson record 2+ receptions?",
+          "line": 2,
+          "slug": "astatc-nfl-gb-chi-2026-12-25-rec-chrwat-gte2",
+          "sides": [
+            {
+              "identifier": "astatc-nfl-gb-chi-2026-12-25-rec-chrwat-gte2",
+              "teamId": 59,
+              "price": 0.98
+            },
+            {
+              "identifier": "astatc-nfl-gb-chi-2026-12-25-rec-chrwat-gte2",
+              "teamId": 59,
+              "price": 0.99
+            }
+          ]
+        },
+        "FOOTBALL_PLAYER_RECEIVING_YARDS": {
+          "class": "OTHER",
+          "segment": "UNKNOWN",
+          "is_main": false,
+          "question": "Will Christian Watson record 100+ receiving yards?",
+          "line": 100,
+          "slug": "astatc-nfl-gb-chi-2026-12-25-recyd-chrwat-gte100",
+          "sides": [
+            {
+              "identifier": "astatc-nfl-gb-chi-2026-12-25-recyd-chrwat-gte100",
+              "teamId": 59,
+              "price": 0.29
+            },
+            {
+              "identifier": "astatc-nfl-gb-chi-2026-12-25-recyd-chrwat-gte100",
+              "teamId": 59,
+              "price": 0.3
+            }
+          ]
+        },
+        "FOOTBALL_PLAYER_RUSHING_YARDS": {
+          "class": "OTHER",
+          "segment": "UNKNOWN",
+          "is_main": true,
+          "question": "Will D'Andre Swift record 50+ rushing yards?",
+          "line": 50,
+          "slug": "astatc-nfl-gb-chi-2026-12-25-ryd-dswi-gte50",
+          "sides": [
+            {
+              "identifier": "astatc-nfl-gb-chi-2026-12-25-ryd-dswi-gte50",
+              "teamId": 53,
+              "price": 0.49
+            },
+            {
+              "identifier": "astatc-nfl-gb-chi-2026-12-25-ryd-dswi-gte50",
+              "teamId": 53,
+              "price": 0.51
+            }
+          ]
+        },
+        "FOOTBALL_GAME_SAFETY": {
+          "class": "OTHER",
+          "segment": "UNKNOWN",
+          "is_main": false,
+          "question": "Will there be a Safety?: Over 0.5",
+          "line": 0.5,
+          "slug": "astatc-nfl-gb-chi-2026-12-25-safety-0pt5",
+          "sides": [
+            {
+              "identifier": "astatc-nfl-gb-chi-2026-12-25-safety-0pt5",
+              "teamId": null,
+              "price": 0.07
+            },
+            {
+              "identifier": "astatc-nfl-gb-chi-2026-12-25-safety-0pt5",
+              "teamId": null,
+              "price": 0.08
+            }
+          ]
+        },
+        "FOOTBALL_PLAYER_SCRIMMAGE_YARDS": {
+          "class": "OTHER",
+          "segment": "UNKNOWN",
+          "is_main": false,
+          "question": "Will D'Andre Swift record 40+ scrimmage yards?",
+          "line": 40,
+          "slug": "astatc-nfl-gb-chi-2026-12-25-scrim-dswi-gte40",
+          "sides": [
+            {
+              "identifier": "astatc-nfl-gb-chi-2026-12-25-scrim-dswi-gte40",
+              "teamId": 53,
+              "price": 0.87
+            },
+            {
+              "identifier": "astatc-nfl-gb-chi-2026-12-25-scrim-dswi-gte40",
+              "teamId": 53,
+              "price": 0.88
+            }
+          ]
+        },
+        "FOOTBALL_PLAYER_TOUCHDOWNS": {
+          "class": "OTHER",
+          "segment": "UNKNOWN",
+          "is_main": false,
+          "question": "Will Bo Melton record 1+ touchdowns?",
+          "line": 1,
+          "slug": "astatc-nfl-gb-chi-2026-12-25-td-bomel-gte1",
+          "sides": [
+            {
+              "identifier": "astatc-nfl-gb-chi-2026-12-25-td-bomel-gte1",
+              "teamId": 59,
+              "price": 0.05
+            },
+            {
+              "identifier": "astatc-nfl-gb-chi-2026-12-25-td-bomel-gte1",
+              "teamId": 59,
+              "price": 0.06
+            }
+          ]
+        },
+        "FOOTBALL_TEAM_TOTAL_FIELD_GOALS_MADE": {
+          "class": "OTHER",
+          "segment": "UNKNOWN",
+          "is_main": false,
+          "question": "Team Total Field Goals Made: Over 0.5",
+          "line": 0.5,
+          "slug": "astatc-nfl-gb-chi-2026-12-25-tfg-chi-0pt5",
+          "sides": [
+            {
+              "identifier": "astatc-nfl-gb-chi-2026-12-25-tfg-chi-0pt5",
+              "teamId": 53,
+              "price": 0.8
+            },
+            {
+              "identifier": "astatc-nfl-gb-chi-2026-12-25-tfg-chi-0pt5",
+              "teamId": 53,
+              "price": 0.81
+            }
+          ]
+        },
+        "FOOTBALL_PLAYER_TEAM_FIRST_TOUCHDOWN": {
+          "class": "OTHER",
+          "segment": "UNKNOWN",
+          "is_main": false,
+          "question": "Will Caleb Williams score the first Chicago Bears touchdown?",
+          "line": null,
+          "slug": "astatc-nfl-gb-chi-2026-12-25-tftd-chi-calewil",
+          "sides": [
+            {
+              "identifier": "astatc-nfl-gb-chi-2026-12-25-tftd-chi-calewil",
+              "teamId": 53,
+              "price": 0.07
+            },
+            {
+              "identifier": "astatc-nfl-gb-chi-2026-12-25-tftd-chi-calewil",
+              "teamId": 53,
+              "price": 0.08
+            }
+          ]
+        },
+        "FOOTBALL_TEAM_TOTAL_OFFENSIVE_YARDS": {
+          "class": "OTHER",
+          "segment": "UNKNOWN",
+          "is_main": false,
+          "question": "Team Total Offensive Yards: Over 250.5",
+          "line": 250.5,
+          "slug": "astatc-nfl-gb-chi-2026-12-25-toyd-chi-250pt5",
+          "sides": [
+            {
+              "identifier": "astatc-nfl-gb-chi-2026-12-25-toyd-chi-250pt5",
+              "teamId": 53,
+              "price": 0.97
+            },
+            {
+              "identifier": "astatc-nfl-gb-chi-2026-12-25-toyd-chi-250pt5",
+              "teamId": 53,
+              "price": 0.98
+            }
+          ]
+        },
+        "FOOTBALL_TEAM_TOTAL_TOUCHDOWNS": {
+          "class": "OTHER",
+          "segment": "UNKNOWN",
+          "is_main": false,
+          "question": "Team Total Touchdowns: Over 2.5",
+          "line": 2.5,
+          "slug": "astatc-nfl-gb-chi-2026-12-25-ttds-chi-2pt5",
+          "sides": [
+            {
+              "identifier": "astatc-nfl-gb-chi-2026-12-25-ttds-chi-2pt5",
+              "teamId": 53,
+              "price": 0.61
+            },
+            {
+              "identifier": "astatc-nfl-gb-chi-2026-12-25-ttds-chi-2pt5",
+              "teamId": 53,
+              "price": 0.72
+            }
+          ]
+        },
+        "FOOTBALL_GAME_FIRST_HALF_TOTAL": {
+          "class": "TOTAL",
+          "segment": "FIRST_HALF",
+          "is_main": true,
+          "question": "Will the total in GB Packers vs. CHI Bears be more than 23.5?",
+          "line": 23.5,
+          "slug": "tsc-nfl-gb-chi-2026-12-25-1h-23pt5",
+          "sides": [
+            {
+              "identifier": "tsc-nfl-gb-chi-2026-12-25-1h-23pt5",
+              "teamId": null,
+              "price": 0.52
+            },
+            {
+              "identifier": "tsc-nfl-gb-chi-2026-12-25-1h-23pt5",
+              "teamId": null,
               "price": 0.53
+            }
+          ]
+        },
+        "FOOTBALL_GAME_FIRST_QUARTER_TOTAL": {
+          "class": "TOTAL",
+          "segment": "FIRST_QUARTER",
+          "is_main": true,
+          "question": "Will the total in GB Packers vs. CHI Bears be more than 9.5?",
+          "line": 9.5,
+          "slug": "tsc-nfl-gb-chi-2026-12-25-1q-9pt5",
+          "sides": [
+            {
+              "identifier": "tsc-nfl-gb-chi-2026-12-25-1q-9pt5",
+              "teamId": null,
+              "price": 0.52
+            },
+            {
+              "identifier": "tsc-nfl-gb-chi-2026-12-25-1q-9pt5",
+              "teamId": null,
+              "price": 0.53
+            }
+          ]
+        },
+        "FOOTBALL_GAME_SECOND_HALF_TOTAL": {
+          "class": "TOTAL",
+          "segment": "SECOND_HALF",
+          "is_main": true,
+          "question": "Will the total in GB Packers vs. CHI Bears be more than 23.5?",
+          "line": 23.5,
+          "slug": "tsc-nfl-gb-chi-2026-12-25-2h-23pt5",
+          "sides": [
+            {
+              "identifier": "tsc-nfl-gb-chi-2026-12-25-2h-23pt5",
+              "teamId": null,
+              "price": 0.5
+            },
+            {
+              "identifier": "tsc-nfl-gb-chi-2026-12-25-2h-23pt5",
+              "teamId": null,
+              "price": 0.51
+            }
+          ]
+        },
+        "FOOTBALL_GAME_SECOND_QUARTER_TOTAL": {
+          "class": "TOTAL",
+          "segment": "SECOND_QUARTER",
+          "is_main": true,
+          "question": "Will the total in GB Packers vs. CHI Bears be more than 14.5?",
+          "line": 14.5,
+          "slug": "tsc-nfl-gb-chi-2026-12-25-2q-14pt5",
+          "sides": [
+            {
+              "identifier": "tsc-nfl-gb-chi-2026-12-25-2q-14pt5",
+              "teamId": null,
+              "price": 0.48
+            },
+            {
+              "identifier": "tsc-nfl-gb-chi-2026-12-25-2q-14pt5",
+              "teamId": null,
+              "price": 0.49
+            }
+          ]
+        },
+        "FOOTBALL_GAME_THIRD_QUARTER_TOTAL": {
+          "class": "TOTAL",
+          "segment": "THIRD_QUARTER",
+          "is_main": true,
+          "question": "Will the total in GB Packers vs. CHI Bears be more than 9.5?",
+          "line": 9.5,
+          "slug": "tsc-nfl-gb-chi-2026-12-25-3q-9pt5",
+          "sides": [
+            {
+              "identifier": "tsc-nfl-gb-chi-2026-12-25-3q-9pt5",
+              "teamId": null,
+              "price": 0.55
+            },
+            {
+              "identifier": "tsc-nfl-gb-chi-2026-12-25-3q-9pt5",
+              "teamId": null,
+              "price": 0.56
+            }
+          ]
+        },
+        "FOOTBALL_GAME_FOURTH_QUARTER_TOTAL": {
+          "class": "TOTAL",
+          "segment": "FOURTH_QUARTER",
+          "is_main": true,
+          "question": "Will the total in GB Packers vs. CHI Bears be more than 13.5?",
+          "line": 13.5,
+          "slug": "tsc-nfl-gb-chi-2026-12-25-4q-13pt5",
+          "sides": [
+            {
+              "identifier": "tsc-nfl-gb-chi-2026-12-25-4q-13pt5",
+              "teamId": null,
+              "price": 0.49
+            },
+            {
+              "identifier": "tsc-nfl-gb-chi-2026-12-25-4q-13pt5",
+              "teamId": null,
+              "price": 0.5
+            }
+          ]
+        },
+        "FOOTBALL_TEAM_FULL_GAME_TOTAL": {
+          "class": "TOTAL",
+          "segment": "FULL_GAME",
+          "is_main": true,
+          "question": "Will the total in GB Packers vs. CHI Bears be more than 47.5?",
+          "line": 47.5,
+          "slug": "tsc-nfl-gb-chi-2026-12-25-total-47pt5",
+          "sides": [
+            {
+              "identifier": "tsc-nfl-gb-chi-2026-12-25-total-47pt5",
+              "teamId": null,
+              "price": 0.51
+            },
+            {
+              "identifier": "tsc-nfl-gb-chi-2026-12-25-total-47pt5",
+              "teamId": null,
+              "price": 0.515
+            }
+          ]
+        },
+        "FOOTBALL_TEAM_POINTS_FULL_GAME_TOTAL": {
+          "class": "TEAM_TOTAL",
+          "segment": "FULL_GAME",
+          "is_main": true,
+          "question": "Will the total in GB Packers vs. CHI Bears be more than 27.5?",
+          "line": 27.5,
+          "slug": "tsc-nfl-gb-chi-2026-12-25-tt-chi-27pt5",
+          "sides": [
+            {
+              "identifier": "tsc-nfl-gb-chi-2026-12-25-tt-chi-27pt5",
+              "teamId": 53,
+              "price": 0.43
+            },
+            {
+              "identifier": "tsc-nfl-gb-chi-2026-12-25-tt-chi-27pt5",
+              "teamId": 53,
+              "price": 0.44
+            }
+          ]
+        },
+        "FOOTBALL_TEAM_FIRST_HALF_TOTAL": {
+          "class": "TEAM_TOTAL",
+          "segment": "FIRST_HALF",
+          "is_main": true,
+          "question": "Will the total in GB Packers vs. CHI Bears be more than 13.5?",
+          "line": 13.5,
+          "slug": "tsc-nfl-gb-chi-2026-12-25-tt1h-chi-13pt5",
+          "sides": [
+            {
+              "identifier": "tsc-nfl-gb-chi-2026-12-25-tt1h-chi-13pt5",
+              "teamId": 53,
+              "price": 0.5
+            },
+            {
+              "identifier": "tsc-nfl-gb-chi-2026-12-25-tt1h-chi-13pt5",
+              "teamId": 53,
+              "price": 0.51
+            }
+          ]
+        },
+        "FOOTBALL_TEAM_SECOND_HALF_TOTAL": {
+          "class": "TEAM_TOTAL",
+          "segment": "SECOND_HALF",
+          "is_main": true,
+          "question": "Will the total in GB Packers vs. CHI Bears be more than 13.5?",
+          "line": 13.5,
+          "slug": "tsc-nfl-gb-chi-2026-12-25-tt2h-chi-13pt5",
+          "sides": [
+            {
+              "identifier": "tsc-nfl-gb-chi-2026-12-25-tt2h-chi-13pt5",
+              "teamId": 53,
+              "price": 0.47
+            },
+            {
+              "identifier": "tsc-nfl-gb-chi-2026-12-25-tt2h-chi-13pt5",
+              "teamId": 53,
+              "price": 0.48
             }
           ]
         }
       },
       "error": null,
       "example_event": {
-        "slug": "nfl-hou-phi-2026-12-24",
-        "title": "HOU Texans vs. PHI Eagles",
-        "start": "2026-12-25T01:15:00Z"
+        "slug": "nfl-gb-chi-2026-12-25",
+        "title": "GB Packers vs. CHI Bears",
+        "start": "2026-12-25T18:00:00Z"
       }
     },
     {
       "sport": "cs2",
       "slug": "cs2",
       "slug_listed": true,
-      "events": 0,
-      "upcoming_in_horizon": 0,
-      "market_types": {},
-      "market_classes": {},
-      "main_lines_in_horizon": 0,
+      "events": 1,
+      "upcoming_in_horizon": 1,
+      "market_types": {
+        "ESPORTS_MATCH_WINNER": 1,
+        "ESPORTS_MAP_WINNER_1": 1,
+        "ESPORTS_MAP_WINNER_2": 1
+      },
+      "market_classes": {
+        "WINNER/MATCH": 1,
+        "WINNER/MAP_1": 1,
+        "WINNER/MAP_2": 1
+      },
+      "main_lines_in_horizon": 3,
       "unclassified": [],
-      "examples": {},
+      "examples": {
+        "ESPORTS_MATCH_WINNER": {
+          "class": "WINNER",
+          "segment": "MATCH",
+          "is_main": true,
+          "question": "Who will win in the upcoming esports event KOMANDA vs Esport Academy Copenhagen scheduled for December 26, 2026 at 9:00 AM UTC?",
+          "line": null,
+          "slug": "aec-cs2-kom-eac-2026-12-26",
+          "sides": [
+            {
+              "identifier": "aec-cs2-kom-eac-2026-12-26",
+              "teamId": 50702,
+              "price": 0.51
+            },
+            {
+              "identifier": "aec-cs2-kom-eac-2026-12-26",
+              "teamId": 11789,
+              "price": 0.54
+            }
+          ]
+        },
+        "ESPORTS_MAP_WINNER_1": {
+          "class": "WINNER",
+          "segment": "MAP_1",
+          "is_main": true,
+          "question": "Will KOMANDA win Map 1 vs Esport Academy Copenhagen?",
+          "line": null,
+          "slug": "astatc-cs2-kom-eac-2026-12-26-map1",
+          "sides": [
+            {
+              "identifier": "astatc-cs2-kom-eac-2026-12-26-map1",
+              "teamId": 50702,
+              "price": 0.12
+            },
+            {
+              "identifier": "astatc-cs2-kom-eac-2026-12-26-map1",
+              "teamId": 50702,
+              "price": 0.88
+            }
+          ]
+        },
+        "ESPORTS_MAP_WINNER_2": {
+          "class": "WINNER",
+          "segment": "MAP_2",
+          "is_main": true,
+          "question": "Will KOMANDA win Map 2 vs Esport Academy Copenhagen?",
+          "line": null,
+          "slug": "astatc-cs2-kom-eac-2026-12-26-map2",
+          "sides": [
+            {
+              "identifier": "astatc-cs2-kom-eac-2026-12-26-map2",
+              "teamId": 50702,
+              "price": 0.12
+            },
+            {
+              "identifier": "astatc-cs2-kom-eac-2026-12-26-map2",
+              "teamId": 50702,
+              "price": 0.72
+            }
+          ]
+        }
+      },
       "error": null,
-      "example_event": null,
-      "candidates": [
-        "etpl",
-        "cs2",
-        "t20blast",
-        "dota2",
-        "t20blastw",
-        "t20i",
-        "t20iw",
-        "t20worldcupw",
-        "t20worldcupwcr",
-        "t20iwcr",
-        "swe2",
-        "arg2",
-        "t20gsl",
-        "par2",
-        "lig2"
-      ]
+      "example_event": {
+        "slug": "cs2-kom-eac-2026-12-26",
+        "title": "KOMANDA vs. Esport Academy Copenhagen",
+        "start": "2026-12-26T09:00:00Z"
+      }
     },
     {
       "sport": "lol",
@@ -4895,16 +5337,58 @@
       "sport": "epl",
       "slug": "epl",
       "slug_listed": true,
-      "events": 20,
-      "upcoming_in_horizon": 0,
+      "events": 27,
+      "upcoming_in_horizon": 7,
       "market_types": {
-        "SOCCER_TEAM_FULL_TIME_WINNER": 60
+        "SOCCER_TEAM_FULL_TIME_WINNER": 81,
+        "SOCCER_PLAYER_GOALS": 96,
+        "SOCCER_TEAM_FIRST_HALF_WINNER": 21,
+        "SOCCER_TEAM_TOTAL_GOALS": 42,
+        "SOCCER_GAME_EXACT_SCORE": 112,
+        "SOCCER_TEAM_FULL_GAME_SPREAD": 28,
+        "SOCCER_GAME_FIRST_HALF_BTTS": 7,
+        "SOCCER_GAME_FIRST_HALF_EXACT_SCORE": 63,
+        "SOCCER_GAME_FIRST_HALF_FIRST_TEAM_TO_SCORE": 21,
+        "SOCCER_TEAM_FIRST_HALF_SPREAD": 28,
+        "SOCCER_TEAM_SECOND_HALF_SPREAD": 28,
+        "SOCCER_GAME_FIRST_TEAM_TO_SCORE": 21,
+        "SOCCER_GAME_SECOND_HALF_BTTS": 7,
+        "SOCCER_GAME_SECOND_HALF_FIRST_TEAM_TO_SCORE": 21,
+        "SOCCER_GAME_BTTS": 7,
+        "SOCCER_GAME_TOTAL_CORNERS": 49,
+        "SOCCER_TEAM_SECOND_HALF_WINNER": 21,
+        "SOCCER_TEAM_FULL_GAME_TOTAL": 42,
+        "SOCCER_TEAM_SECOND_HALF_TOTAL": 35,
+        "SOCCER_TEAM_TOTAL_GOALS_FIRST_HALF": 28,
+        "SOCCER_TEAM_FIRST_HALF_TOTAL": 35
       },
       "market_classes": {
-        "WINNER/FULL_TIME": 60
+        "WINNER/FULL_TIME": 81,
+        "OTHER/UNKNOWN": 474,
+        "WINNER/FIRST_HALF": 21,
+        "SPREAD/FULL_GAME": 28,
+        "SPREAD/FIRST_HALF": 28,
+        "SPREAD/SECOND_HALF": 28,
+        "WINNER/SECOND_HALF": 21,
+        "TOTAL/FULL_GAME": 42,
+        "TOTAL/SECOND_HALF": 35,
+        "TOTAL/FIRST_HALF": 35
       },
-      "main_lines_in_horizon": 0,
-      "unclassified": [],
+      "main_lines_in_horizon": 84,
+      "unclassified": [
+        "SOCCER_PLAYER_GOALS",
+        "SOCCER_TEAM_TOTAL_GOALS",
+        "SOCCER_GAME_EXACT_SCORE",
+        "SOCCER_GAME_FIRST_HALF_BTTS",
+        "SOCCER_GAME_FIRST_HALF_EXACT_SCORE",
+        "SOCCER_GAME_FIRST_HALF_FIRST_TEAM_TO_SCORE",
+        "SOCCER_GAME_FIRST_TEAM_TO_SCORE",
+        "SOCCER_GAME_SECOND_HALF_BTTS",
+        "SOCCER_GAME_SECOND_HALF_FIRST_TEAM_TO_SCORE",
+        "SOCCER_GAME_BTTS",
+        "SOCCER_GAME_TOTAL_CORNERS",
+        "SOCCER_TEAM_TOTAL_GOALS_FIRST_HALF"
+      ],
       "examples": {
         "SOCCER_TEAM_FULL_TIME_WINNER": {
           "class": "WINNER",
@@ -4925,41 +5409,453 @@
               "price": 0.45
             }
           ]
+        },
+        "SOCCER_PLAYER_GOALS": {
+          "class": "OTHER",
+          "segment": "UNKNOWN",
+          "is_main": false,
+          "question": "Will Dominic Calvert-Lewin record at least 1 goals in AST vs LEE?",
+          "line": 1,
+          "slug": "astatc-epl-ast-lee-2026-12-26-g-epldomlew-gte1",
+          "sides": [
+            {
+              "identifier": "astatc-epl-ast-lee-2026-12-26-g-epldomlew-gte1",
+              "teamId": 2716,
+              "price": 0.18
+            },
+            {
+              "identifier": "astatc-epl-ast-lee-2026-12-26-g-epldomlew-gte1",
+              "teamId": 2716,
+              "price": 0.38
+            }
+          ]
+        },
+        "SOCCER_TEAM_FIRST_HALF_WINNER": {
+          "class": "WINNER",
+          "segment": "FIRST_HALF",
+          "is_main": true,
+          "question": "Will AST vs LEE be tied at halftime?",
+          "line": null,
+          "slug": "atc-epl-ast-lee-2026-12-26-fh-draw",
+          "sides": [
+            {
+              "identifier": "atc-epl-ast-lee-2026-12-26-fh-draw",
+              "teamId": null,
+              "price": 0.41
+            },
+            {
+              "identifier": "atc-epl-ast-lee-2026-12-26-fh-draw",
+              "teamId": null,
+              "price": 0.42
+            }
+          ]
+        },
+        "SOCCER_TEAM_TOTAL_GOALS": {
+          "class": "OTHER",
+          "segment": "UNKNOWN",
+          "is_main": true,
+          "question": "Will Brighton & Hove Albion FC score more than 1.5 goals in 90 minutes plus stoppage time of FUL vs BHA?",
+          "line": 1.5,
+          "slug": "tsc-epl-ful-bha-2026-12-26-ttg-bha-1pt5",
+          "sides": [
+            {
+              "identifier": "tsc-epl-ful-bha-2026-12-26-ttg-bha-1pt5",
+              "teamId": 2708,
+              "price": 0.5
+            },
+            {
+              "identifier": "tsc-epl-ful-bha-2026-12-26-ttg-bha-1pt5",
+              "teamId": 2708,
+              "price": 0.51
+            }
+          ]
+        },
+        "SOCCER_GAME_EXACT_SCORE": {
+          "class": "OTHER",
+          "segment": "UNKNOWN",
+          "is_main": false,
+          "question": "Will AST vs LEE finish AST wins 3-2?",
+          "line": null,
+          "slug": "astatc-epl-ast-lee-2026-12-26-es-3-2",
+          "sides": [
+            {
+              "identifier": "astatc-epl-ast-lee-2026-12-26-es-3-2",
+              "teamId": null,
+              "price": 0.02
+            },
+            {
+              "identifier": "astatc-epl-ast-lee-2026-12-26-es-3-2",
+              "teamId": null,
+              "price": 0.04
+            }
+          ]
+        },
+        "SOCCER_TEAM_FULL_GAME_SPREAD": {
+          "class": "SPREAD",
+          "segment": "FULL_GAME",
+          "is_main": true,
+          "question": "Will the Aston Villa FC cover -1.5 vs the Leeds United FC in AST vs LEE?",
+          "line": -1.5,
+          "slug": "asc-epl-ast-lee-2026-12-26-neg-1pt5",
+          "sides": [
+            {
+              "identifier": "asc-epl-ast-lee-2026-12-26-neg-1pt5",
+              "teamId": 2687,
+              "price": 0.21
+            },
+            {
+              "identifier": "asc-epl-ast-lee-2026-12-26-neg-1pt5",
+              "teamId": 2716,
+              "price": 0.22
+            }
+          ]
+        },
+        "SOCCER_GAME_FIRST_HALF_BTTS": {
+          "class": "OTHER",
+          "segment": "UNKNOWN",
+          "is_main": false,
+          "question": "Will both teams score in the first half between Aston Villa FC and Leeds United FC on 2026-12-26 7:30AM ET?",
+          "line": 1,
+          "slug": "astatc-epl-ast-lee-2026-12-26-fh-btts",
+          "sides": [
+            {
+              "identifier": "astatc-epl-ast-lee-2026-12-26-fh-btts",
+              "teamId": null,
+              "price": 0.2
+            },
+            {
+              "identifier": "astatc-epl-ast-lee-2026-12-26-fh-btts",
+              "teamId": null,
+              "price": 0.21
+            }
+          ]
+        },
+        "SOCCER_GAME_FIRST_HALF_EXACT_SCORE": {
+          "class": "OTHER",
+          "segment": "UNKNOWN",
+          "is_main": false,
+          "question": "Will AST vs LEE be Draw 0-0 at halftime?",
+          "line": null,
+          "slug": "astatc-epl-ast-lee-2026-12-26-fh-es-0-0",
+          "sides": [
+            {
+              "identifier": "astatc-epl-ast-lee-2026-12-26-fh-es-0-0",
+              "teamId": null,
+              "price": 0.27
+            },
+            {
+              "identifier": "astatc-epl-ast-lee-2026-12-26-fh-es-0-0",
+              "teamId": null,
+              "price": 0.3
+            }
+          ]
+        },
+        "SOCCER_GAME_FIRST_HALF_FIRST_TEAM_TO_SCORE": {
+          "class": "OTHER",
+          "segment": "UNKNOWN",
+          "is_main": false,
+          "question": "Will Aston Villa FC be the first to score a goal in the first half on 2026-12-26 7:30AM ET?",
+          "line": null,
+          "slug": "astatc-epl-ast-lee-2026-12-26-fh-ftts-ast",
+          "sides": [
+            {
+              "identifier": "astatc-epl-ast-lee-2026-12-26-fh-ftts-ast",
+              "teamId": 2687,
+              "price": 0.2
+            },
+            {
+              "identifier": "astatc-epl-ast-lee-2026-12-26-fh-ftts-ast",
+              "teamId": 2687,
+              "price": 0.54
+            }
+          ]
+        },
+        "SOCCER_TEAM_FIRST_HALF_SPREAD": {
+          "class": "SPREAD",
+          "segment": "FIRST_HALF",
+          "is_main": true,
+          "question": "Will the Aston Villa FC cover -1.5 vs the Leeds United FC in AST vs LEE?",
+          "line": -1.5,
+          "slug": "asc-epl-ast-lee-2026-12-26-fh-neg-1pt5",
+          "sides": [
+            {
+              "identifier": "asc-epl-ast-lee-2026-12-26-fh-neg-1pt5",
+              "teamId": 2687,
+              "price": 0.09
+            },
+            {
+              "identifier": "asc-epl-ast-lee-2026-12-26-fh-neg-1pt5",
+              "teamId": 2716,
+              "price": 0.1
+            }
+          ]
+        },
+        "SOCCER_TEAM_SECOND_HALF_SPREAD": {
+          "class": "SPREAD",
+          "segment": "SECOND_HALF",
+          "is_main": true,
+          "question": "Will the Aston Villa FC cover -1.5 vs the Leeds United FC in AST vs LEE?",
+          "line": -1.5,
+          "slug": "asc-epl-ast-lee-2026-12-26-sh-neg-1pt5",
+          "sides": [
+            {
+              "identifier": "asc-epl-ast-lee-2026-12-26-sh-neg-1pt5",
+              "teamId": 2687,
+              "price": 0.11
+            },
+            {
+              "identifier": "asc-epl-ast-lee-2026-12-26-sh-neg-1pt5",
+              "teamId": 2716,
+              "price": 0.14
+            }
+          ]
+        },
+        "SOCCER_GAME_FIRST_TEAM_TO_SCORE": {
+          "class": "OTHER",
+          "segment": "UNKNOWN",
+          "is_main": false,
+          "question": "Will Leeds United FC be the first to score a goal on 2026-12-26 7:30AM ET?",
+          "line": null,
+          "slug": "astatc-epl-ast-lee-2026-12-26-ftts-lee",
+          "sides": [
+            {
+              "identifier": "astatc-epl-ast-lee-2026-12-26-ftts-lee",
+              "teamId": 2716,
+              "price": 0.38
+            },
+            {
+              "identifier": "astatc-epl-ast-lee-2026-12-26-ftts-lee",
+              "teamId": 2716,
+              "price": 0.41
+            }
+          ]
+        },
+        "SOCCER_GAME_SECOND_HALF_BTTS": {
+          "class": "OTHER",
+          "segment": "UNKNOWN",
+          "is_main": false,
+          "question": "Will both teams score in the second half between Aston Villa FC and Leeds United FC on 2026-12-26 7:30AM ET?",
+          "line": 1,
+          "slug": "astatc-epl-ast-lee-2026-12-26-sh-btts",
+          "sides": [
+            {
+              "identifier": "astatc-epl-ast-lee-2026-12-26-sh-btts",
+              "teamId": null,
+              "price": 0.27
+            },
+            {
+              "identifier": "astatc-epl-ast-lee-2026-12-26-sh-btts",
+              "teamId": null,
+              "price": 0.3
+            }
+          ]
+        },
+        "SOCCER_GAME_SECOND_HALF_FIRST_TEAM_TO_SCORE": {
+          "class": "OTHER",
+          "segment": "UNKNOWN",
+          "is_main": false,
+          "question": "Will Aston Villa FC be the first to score a goal in the second half on 2026-12-26 7:30AM ET?",
+          "line": null,
+          "slug": "astatc-epl-ast-lee-2026-12-26-sh-ftts-ast",
+          "sides": [
+            {
+              "identifier": "astatc-epl-ast-lee-2026-12-26-sh-ftts-ast",
+              "teamId": 2687,
+              "price": 0.21
+            },
+            {
+              "identifier": "astatc-epl-ast-lee-2026-12-26-sh-ftts-ast",
+              "teamId": 2687,
+              "price": 0.55
+            }
+          ]
+        },
+        "SOCCER_GAME_BTTS": {
+          "class": "OTHER",
+          "segment": "UNKNOWN",
+          "is_main": false,
+          "question": "Will both teams score in the match between Aston Villa FC and Leeds United FC on 2026-12-26 7:30AM ET?",
+          "line": 1,
+          "slug": "astatc-epl-ast-lee-2026-12-26-btts",
+          "sides": [
+            {
+              "identifier": "astatc-epl-ast-lee-2026-12-26-btts",
+              "teamId": null,
+              "price": 0.57
+            },
+            {
+              "identifier": "astatc-epl-ast-lee-2026-12-26-btts",
+              "teamId": null,
+              "price": 0.58
+            }
+          ]
+        },
+        "SOCCER_GAME_TOTAL_CORNERS": {
+          "class": "OTHER",
+          "segment": "UNKNOWN",
+          "is_main": true,
+          "question": "Will IPS vs BRE's corners be above 9.5 on Dec 26, 2026?",
+          "line": 9.5,
+          "slug": "astatc-epl-ips-bre-2026-12-26-cor-all-gt9pt5",
+          "sides": [
+            {
+              "identifier": "astatc-epl-ips-bre-2026-12-26-cor-all-gt9pt5",
+              "teamId": null,
+              "price": 0.51
+            },
+            {
+              "identifier": "astatc-epl-ips-bre-2026-12-26-cor-all-gt9pt5",
+              "teamId": null,
+              "price": 0.55
+            }
+          ]
+        },
+        "SOCCER_TEAM_SECOND_HALF_WINNER": {
+          "class": "WINNER",
+          "segment": "SECOND_HALF",
+          "is_main": true,
+          "question": "Will Leeds United FC win the second half against Aston Villa FC?",
+          "line": null,
+          "slug": "atc-epl-ast-lee-2026-12-26-sh-lee",
+          "sides": [
+            {
+              "identifier": "atc-epl-ast-lee-2026-12-26-sh-lee",
+              "teamId": 2716,
+              "price": 0.25
+            },
+            {
+              "identifier": "atc-epl-ast-lee-2026-12-26-sh-lee",
+              "teamId": 2716,
+              "price": 0.28
+            }
+          ]
+        },
+        "SOCCER_TEAM_FULL_GAME_TOTAL": {
+          "class": "TOTAL",
+          "segment": "FULL_GAME",
+          "is_main": true,
+          "question": "Will the total in AST vs LEE be more than 2.5?",
+          "line": 2.5,
+          "slug": "tsc-epl-ast-lee-2026-12-26-2pt5",
+          "sides": [
+            {
+              "identifier": "tsc-epl-ast-lee-2026-12-26-2pt5",
+              "teamId": null,
+              "price": 0.51
+            },
+            {
+              "identifier": "tsc-epl-ast-lee-2026-12-26-2pt5",
+              "teamId": null,
+              "price": 0.52
+            }
+          ]
+        },
+        "SOCCER_TEAM_SECOND_HALF_TOTAL": {
+          "class": "TOTAL",
+          "segment": "SECOND_HALF",
+          "is_main": true,
+          "question": "Will the total in AST vs LEE be more than 1.5?",
+          "line": 1.5,
+          "slug": "tsc-epl-ast-lee-2026-12-26-sh-1pt5",
+          "sides": [
+            {
+              "identifier": "tsc-epl-ast-lee-2026-12-26-sh-1pt5",
+              "teamId": null,
+              "price": 0.43
+            },
+            {
+              "identifier": "tsc-epl-ast-lee-2026-12-26-sh-1pt5",
+              "teamId": null,
+              "price": 0.47
+            }
+          ]
+        },
+        "SOCCER_TEAM_TOTAL_GOALS_FIRST_HALF": {
+          "class": "OTHER",
+          "segment": "UNKNOWN",
+          "is_main": true,
+          "question": "Will Aston Villa FC score more than 0.5 goals in the first half of AST vs LEE?",
+          "line": 0.5,
+          "slug": "tsc-epl-ast-lee-2026-12-26-ttg-fh-ast-0pt5",
+          "sides": [
+            {
+              "identifier": "tsc-epl-ast-lee-2026-12-26-ttg-fh-ast-0pt5",
+              "teamId": 2687,
+              "price": 0.48
+            },
+            {
+              "identifier": "tsc-epl-ast-lee-2026-12-26-ttg-fh-ast-0pt5",
+              "teamId": 2687,
+              "price": 0.51
+            }
+          ]
+        },
+        "SOCCER_TEAM_FIRST_HALF_TOTAL": {
+          "class": "TOTAL",
+          "segment": "FIRST_HALF",
+          "is_main": true,
+          "question": "Will the total in AST vs LEE be more than 1.5?",
+          "line": 1.5,
+          "slug": "tsc-epl-ast-lee-2026-12-26-fh-1pt5",
+          "sides": [
+            {
+              "identifier": "tsc-epl-ast-lee-2026-12-26-fh-1pt5",
+              "teamId": null,
+              "price": 0.35
+            },
+            {
+              "identifier": "tsc-epl-ast-lee-2026-12-26-fh-1pt5",
+              "teamId": null,
+              "price": 0.36
+            }
+          ]
         }
       },
       "error": null,
-      "example_event": null
+      "example_event": {
+        "slug": "epl-ast-lee-2026-12-26",
+        "title": "Aston Villa FC vs. Leeds United FC",
+        "start": "2026-12-26T12:30:00Z"
+      }
     },
     {
       "sport": "laliga",
       "slug": "lal",
       "slug_listed": true,
-      "events": 0,
+      "events": 1,
       "upcoming_in_horizon": 0,
-      "market_types": {},
-      "market_classes": {},
+      "market_types": {
+        "SOCCER_TEAM_FULL_TIME_WINNER": 3
+      },
+      "market_classes": {
+        "WINNER/FULL_TIME": 3
+      },
       "main_lines_in_horizon": 0,
       "unclassified": [],
-      "examples": {},
+      "examples": {
+        "SOCCER_TEAM_FULL_TIME_WINNER": {
+          "class": "WINNER",
+          "segment": "FULL_TIME",
+          "is_main": true,
+          "question": "Will Rayo Vallecano de Madrid win against Club Atletico de Madrid in the La Liga match scheduled for Jan 2, 2027?",
+          "line": null,
+          "slug": "atc-lal-ray-atm-2027-01-02-ray",
+          "sides": [
+            {
+              "identifier": "atc-lal-ray-atm-2027-01-02-ray",
+              "teamId": 3448,
+              "price": 0.2
+            },
+            {
+              "identifier": "atc-lal-ray-atm-2027-01-02-ray",
+              "teamId": 3448,
+              "price": 0.21
+            }
+          ]
+        }
+      },
       "error": null,
-      "example_event": null,
-      "candidates": [
-        "f1",
-        "lal",
-        "bun",
-        "cadi",
-        "onefmyrtbeac",
-        "flc",
-        "t20blast",
-        "t20blastw",
-        "rockclas",
-        "lmx",
-        "ligpor",
-        "czechligapro",
-        "russialigapro",
-        "johndeer",
-        "ekst"
-      ]
+      "example_event": null
     },
     {
       "sport": "bundesliga",
@@ -4986,32 +5882,40 @@
       "sport": "seriea",
       "slug": "sea",
       "slug_listed": true,
-      "events": 0,
+      "events": 3,
       "upcoming_in_horizon": 0,
-      "market_types": {},
-      "market_classes": {},
+      "market_types": {
+        "SOCCER_TEAM_FULL_TIME_WINNER": 9
+      },
+      "market_classes": {
+        "WINNER/FULL_TIME": 9
+      },
       "main_lines_in_horizon": 0,
       "unclassified": [],
-      "examples": {},
+      "examples": {
+        "SOCCER_TEAM_FULL_TIME_WINNER": {
+          "class": "WINNER",
+          "segment": "FULL_TIME",
+          "is_main": true,
+          "question": "Will Cagliari Calcio win against Genoa CFC in the Serie A match scheduled for Jan 2, 2027?",
+          "line": null,
+          "slug": "atc-sea-cag-gen-2027-01-02-cag",
+          "sides": [
+            {
+              "identifier": "atc-sea-cag-gen-2027-01-02-cag",
+              "teamId": 3434,
+              "price": 0.34
+            },
+            {
+              "identifier": "atc-sea-cag-gen-2027-01-02-cag",
+              "teamId": 3434,
+              "price": 0.35
+            }
+          ]
+        }
+      },
       "error": null,
-      "example_event": null,
-      "candidates": [
-        "etpl",
-        "f1",
-        "poly-open",
-        "masters",
-        "nbasl",
-        "wnba",
-        "uefa",
-        "cham",
-        "lal",
-        "bun",
-        "cadi",
-        "lol",
-        "onefmyrtbeac",
-        "trui",
-        "atpcq"
-      ]
+      "example_event": null
     },
     {
       "sport": "ligue1",
