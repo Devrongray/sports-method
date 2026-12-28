@@ -1,163 +1,163 @@
-# Polymarket US discovery 2026-12-27T15:16:16+00:00
+# Polymarket US discovery 2026-12-28T18:54:59+00:00
 
-470 leagues listed.
+471 leagues listed.
 
 | Sport | Slug | Listed | Events | Next 36h | Main lines to record (next 36h) | Unclassified types | Note |
 |---|---|---|---|---|---|---|---|
 | mlb | mlb | yes | 0 | 0 | 0 | - | candidates: mlb |
-| nba | nba | yes | 70 | 15 | 453 | BASKETBALL_PLAYER_ASSISTS, BASKETBALL_PLAYER_REBOUNDS, BASKETBALL_TEAM_TOTAL_POINTS, BASKETBALL_PLAYER_POINTS_REBOUNDS_ASSISTS, BASKETBALL_PLAYER_POINTS, BASKETBALL_PLAYER_THREES, BASKETBALL_TEAM_TOTAL_POINTS_FIRST_HALF, BASKETBALL_PLAYER_BLOCKS, BASKETBALL_GAME_RACE_TO_POINTS, BASKETBALL_PLAYER_STEALS, BASKETBALL_PLAYER_DOUBLE_DOUBLE, BASKETBALL_TEAM_TOTAL_POINTS_SECOND_HALF, BASKETBALL_GAME_WINNING_MARGIN, BASKETBALL_PLAYER_TRIPLE_DOUBLE, BASKETBALL_GAME_OVERTIME |  |
-| ncaab | cbb | yes | 667 | 11 | 33 | BASKETBALL_GAME_RACE_TO_POINTS |  |
-| nhl | nhl | yes | 38 | 14 | 294 | HOCKEY_TEAM_TOTAL_GOALS, HOCKEY_PLAYER_POINTS, HOCKEY_PLAYER_ASSISTS, HOCKEY_PLAYER_GOALS, HOCKEY_GAME_OVERTIME, HOCKEY_TEAM_SAVES |  |
-| nfl | nfl | yes | 22 | 10 | 70 | FOOTBALL_GAME_FIRST_SCORE, FOOTBALL_GAME_FIRST_TOUCHDOWN, FOOTBALL_GAME_DOUBLE_RESULT, FOOTBALL_GAME_EXACT_MARGIN, FOOTBALL_GAME_RACE_TO_POINTS, FOOTBALL_GAME_TOTAL_TWO_POINT_CONVERSIONS, FOOTBALL_GAME_TOTAL_DEFENSIVE_SPECIAL_TEAMS_TOUCHDOWNS, FOOTBALL_PLAYER_FIRST_TOUCHDOWN, FOOTBALL_PLAYER_FANTASY_POINTS_PPR, FOOTBALL_PLAYER_INTERCEPTIONS_THROWN, FOOTBALL_PLAYER_LONGEST_RECEPTION, FOOTBALL_PLAYER_MOST_PASSING_YARDS, FOOTBALL_GAME_OVERTIME, FOOTBALL_PLAYER_PASSING_ATTEMPTS, FOOTBALL_PLAYER_PASSING_COMPLETIONS, FOOTBALL_PLAYER_PASSING_TOUCHDOWNS, FOOTBALL_PLAYER_PASSING_YARDS, FOOTBALL_PLAYER_RUSHING_ATTEMPTS, FOOTBALL_PLAYER_RECEPTIONS, FOOTBALL_PLAYER_RECEIVING_YARDS, FOOTBALL_PLAYER_RUSHING_YARDS, FOOTBALL_GAME_SAFETY, FOOTBALL_PLAYER_SCRIMMAGE_YARDS, FOOTBALL_PLAYER_TOUCHDOWNS, FOOTBALL_TEAM_TOTAL_FIELD_GOALS_MADE, FOOTBALL_PLAYER_TEAM_FIRST_TOUCHDOWN, FOOTBALL_TEAM_TOTAL_OFFENSIVE_YARDS, FOOTBALL_TEAM_TOTAL_TOUCHDOWNS |  |
-| cs2 | cs2 | yes | 1 | 1 | 3 | - |  |
+| nba | nba | yes | 58 | 13 | 303 | BASKETBALL_PLAYER_ASSISTS, BASKETBALL_PLAYER_POINTS_REBOUNDS_ASSISTS, BASKETBALL_PLAYER_POINTS, BASKETBALL_PLAYER_REBOUNDS, BASKETBALL_TEAM_TOTAL_POINTS, BASKETBALL_PLAYER_THREES, BASKETBALL_TEAM_TOTAL_POINTS_FIRST_HALF, BASKETBALL_PLAYER_STEALS, BASKETBALL_PLAYER_BLOCKS, BASKETBALL_GAME_RACE_TO_POINTS, BASKETBALL_TEAM_TOTAL_POINTS_SECOND_HALF, BASKETBALL_PLAYER_DOUBLE_DOUBLE, BASKETBALL_GAME_WINNING_MARGIN, BASKETBALL_GAME_OVERTIME, BASKETBALL_PLAYER_TRIPLE_DOUBLE |  |
+| ncaab | cbb | yes | 686 | 67 | 125 | BASKETBALL_TEAM_TOTAL_POINTS, BASKETBALL_GAME_RACE_TO_POINTS |  |
+| nhl | nhl | yes | 36 | 18 | 378 | HOCKEY_TEAM_TOTAL_GOALS, HOCKEY_TEAM_SAVES, HOCKEY_PLAYER_POINTS, HOCKEY_PLAYER_ASSISTS, HOCKEY_PLAYER_GOALS, HOCKEY_GAME_OVERTIME |  |
+| nfl | nfl | yes | 13 | 1 | 7 | FOOTBALL_GAME_FIRST_SCORE, FOOTBALL_GAME_FIRST_TOUCHDOWN, FOOTBALL_GAME_DOUBLE_RESULT, FOOTBALL_GAME_EXACT_MARGIN, FOOTBALL_GAME_RACE_TO_POINTS, FOOTBALL_GAME_TOTAL_TWO_POINT_CONVERSIONS, FOOTBALL_GAME_TOTAL_DEFENSIVE_SPECIAL_TEAMS_TOUCHDOWNS, FOOTBALL_PLAYER_FIRST_TOUCHDOWN, FOOTBALL_PLAYER_FANTASY_POINTS_PPR, FOOTBALL_PLAYER_INTERCEPTIONS_THROWN, FOOTBALL_PLAYER_LONGEST_RECEPTION, FOOTBALL_PLAYER_MOST_PASSING_YARDS, FOOTBALL_GAME_OVERTIME, FOOTBALL_PLAYER_PASSING_ATTEMPTS, FOOTBALL_PLAYER_PASSING_COMPLETIONS, FOOTBALL_PLAYER_PASSING_TOUCHDOWNS, FOOTBALL_PLAYER_PASSING_YARDS, FOOTBALL_PLAYER_RUSHING_ATTEMPTS, FOOTBALL_PLAYER_RECEPTIONS, FOOTBALL_PLAYER_RECEIVING_YARDS, FOOTBALL_PLAYER_RUSHING_YARDS, FOOTBALL_GAME_SAFETY, FOOTBALL_PLAYER_SCRIMMAGE_YARDS, FOOTBALL_PLAYER_TOUCHDOWNS, FOOTBALL_TEAM_TOTAL_FIELD_GOALS_MADE, FOOTBALL_PLAYER_TEAM_FIRST_TOUCHDOWN, FOOTBALL_TEAM_TOTAL_OFFENSIVE_YARDS, FOOTBALL_TEAM_TOTAL_TOUCHDOWNS |  |
+| cs2 | cs2 | yes | 0 | 0 | 0 | - | candidates: etpl, cs2, t20blast, dota2, t20blastw, t20i, t20iw, t20worldcupw, t20worldcupwcr, t20iwcr, swe2, arg2, t20gsl, par2, lig2 |
 | lol | lol | yes | 0 | 0 | 0 | - | candidates: etpl, nbasl, lol, blw, mlc, mlp, cpl, spl, egpl, sclc, kl1, cpbl, swsl, swcl, t20gsl |
-| epl | epl | yes | 23 | 2 | 24 | SOCCER_GAME_EXACT_SCORE, SOCCER_GAME_FIRST_HALF_EXACT_SCORE, SOCCER_TEAM_TOTAL_GOALS, SOCCER_GAME_FIRST_HALF_FIRST_TEAM_TO_SCORE, SOCCER_GAME_TOTAL_CORNERS, SOCCER_TEAM_TOTAL_GOALS_FIRST_HALF, SOCCER_GAME_FIRST_TEAM_TO_SCORE, SOCCER_GAME_SECOND_HALF_BTTS, SOCCER_GAME_SECOND_HALF_FIRST_TEAM_TO_SCORE, SOCCER_PLAYER_GOALS, SOCCER_GAME_BTTS, SOCCER_GAME_FIRST_HALF_BTTS |  |
-| laliga | lal | yes | 9 | 0 | 0 | - |  |
+| epl | epl | yes | 20 | 3 | 36 | SOCCER_PLAYER_GOALS, SOCCER_GAME_EXACT_SCORE, SOCCER_TEAM_TOTAL_GOALS_FIRST_HALF, SOCCER_GAME_FIRST_HALF_FIRST_TEAM_TO_SCORE, SOCCER_GAME_FIRST_HALF_EXACT_SCORE, SOCCER_GAME_SECOND_HALF_FIRST_TEAM_TO_SCORE, SOCCER_TEAM_TOTAL_GOALS, SOCCER_GAME_TOTAL_CORNERS, SOCCER_GAME_SECOND_HALF_BTTS, SOCCER_GAME_BTTS, SOCCER_GAME_FIRST_HALF_BTTS, SOCCER_GAME_FIRST_TEAM_TO_SCORE |  |
+| laliga | lal | yes | 10 | 0 | 0 | - |  |
 | bundesliga | bun | yes | 0 | 0 | 0 | - | candidates: bun, atbl, bbl, bun2, fbl |
-| seriea | sea | yes | 10 | 0 | 0 | - |  |
+| seriea | sea | yes | 12 | 0 | 0 | - |  |
 | ligue1 | lg1 | yes | 9 | 0 | 0 | - |  |
 
 ## Market types seen, with one example each
 
 | Sport | Raw type | Class/segment | Count | Example question | Line | Sides |
 |---|---|---|---|---|---|---|
-| nba | BASKETBALL_GAME_OVERTIME | OTHER/UNKNOWN | 15 | Will GS Warriors vs. PHO Suns go to overtime? | 0.5 | astatc-nba-gs-pho-2026-12-28-ot @0.01; astatc-nba-gs-pho-2026-12-28-ot @0.14 |
-| nba | BASKETBALL_GAME_RACE_TO_POINTS | OTHER/UNKNOWN | 435 | Will the MIN Timberwolves reach 10 points before the GS Warr | 10 | astatc-nba-min-gs-2026-12-27-race10-min (team 15) @0.48; astatc-nba-min-gs-2026-12-27-race |
-| nba | BASKETBALL_GAME_WINNING_MARGIN | OTHER/UNKNOWN | 150 | Will the HOU Rockets beat the OKC Thunder by 21+ points? |  | astatc-nba-okc-hou-2026-12-27-wm-hou-21p @0.39; astatc-nba-okc-hou-2026-12-27-wm-hou-21p @ |
-| nba | BASKETBALL_PLAYER_ASSISTS | OTHER/UNKNOWN | 452 | Will Brandon Miller record at least 4 assists in CHA Hornets | 4 | astatc-nba-cha-mia-2026-12-27-ast-bramil-gte4 (team 16) @0.48; astatc-nba-cha-mia-2026-12- |
-| nba | BASKETBALL_PLAYER_BLOCKS | OTHER/UNKNOWN | 102 | Will Ace Bailey record at least 1 blocks in UTA Jazz vs. SAC | 1 | astatc-nba-uta-sac-2026-12-27-blk-acebai-gte1 (team 35) @0.50; astatc-nba-uta-sac-2026-12- |
-| nba | BASKETBALL_PLAYER_DOUBLE_DOUBLE | OTHER/UNKNOWN | 88 | Will Alperen Sengun record a double-double in OKC Thunder vs |  | astatc-nba-okc-hou-2026-12-27-dd-alpsen (team 18) @0.47; astatc-nba-okc-hou-2026-12-27-dd- |
-| nba | BASKETBALL_PLAYER_POINTS | OTHER/UNKNOWN | 635 | Will Jalen Brunson record at least 25 points in BKN Nets vs. | 25 | astatc-nba-bkn-ny-2026-12-27-pts-jalbru-gte25 (team 43) @0.49; astatc-nba-bkn-ny-2026-12-2 |
-| nba | BASKETBALL_PLAYER_POINTS_REBOUNDS_ASSISTS | OTHER/UNKNOWN | 588 | Will Luke Kornet record at least 15 combined points, rebound | 15 | astatc-nba-atl-sa-2026-12-27-pra-lukkor-gte15 (team 33) @0.49; astatc-nba-atl-sa-2026-12-2 |
-| nba | BASKETBALL_PLAYER_REBOUNDS | OTHER/UNKNOWN | 670 | Will Jrue Holiday record at least 4 total rebounds in POR Tr | 4 | astatc-nba-por-det-2026-12-27-reb-jruhol-gte4 (team 31) @0.50; astatc-nba-por-det-2026-12- |
-| nba | BASKETBALL_PLAYER_STEALS | OTHER/UNKNOWN | 288 | Will Fred VanVleet record at least 1 steals in OKC Thunder v | 1 | astatc-nba-okc-hou-2026-12-27-stl-frevan-gte1 (team 18) @0.68; astatc-nba-okc-hou-2026-12- |
-| nba | BASKETBALL_PLAYER_THREES | OTHER/UNKNOWN | 556 | Will LeBron James record at least 2 three-point field goals  | 2 | astatc-nba-phi-lac-2026-12-27-3pm-lebjam-gte2 (team 29) @0.49; astatc-nba-phi-lac-2026-12- |
-| nba | BASKETBALL_PLAYER_TRIPLE_DOUBLE | OTHER/UNKNOWN | 20 | Will Alperen Sengun record a triple-double in OKC Thunder vs |  | astatc-nba-okc-hou-2026-12-27-td-alpsen (team 18) @0.09; astatc-nba-okc-hou-2026-12-27-td- |
-| nba | BASKETBALL_TEAM_FIRST_HALF_SPREAD | SPREAD/FIRST_HALF | 228 | Will the OKC Thunder cover +10.5 vs the HOU Rockets in the f | 10.5 | asc-nba-okc-hou-2026-12-27-fh-pos-10pt5 (team 27) @0.51; asc-nba-okc-hou-2026-12-27-fh-pos |
-| nba | BASKETBALL_TEAM_FIRST_HALF_TOTAL | TOTAL/FIRST_HALF | 204 | Will the first half total in OKC Thunder vs. HOU Rockets be  | 112.5 | tsc-nba-okc-hou-2026-12-27-fh-112pt5 @0.52; tsc-nba-okc-hou-2026-12-27-fh-112pt5 @0.53 |
-| nba | BASKETBALL_TEAM_FIRST_HALF_WINNER | WINNER/FIRST_HALF | 45 | Will the HOU Rockets win the first half vs the OKC Thunder? |  | atc-nba-okc-hou-2026-12-27-fh-hou (team 18) @0.81; atc-nba-okc-hou-2026-12-27-fh-hou (team |
-| nba | BASKETBALL_TEAM_FIRST_QUARTER_SPREAD | SPREAD/FIRST_QUARTER | 120 | Will the OKC Thunder cover +5.5 vs the HOU Rockets in the fi | 5.5 | asc-nba-okc-hou-2026-12-27-q1-pos-5pt5 (team 27) @0.49; asc-nba-okc-hou-2026-12-27-q1-pos- |
-| nba | BASKETBALL_TEAM_FIRST_QUARTER_TOTAL | TOTAL/FIRST_QUARTER | 156 | Will the first quarter total in OKC Thunder vs. HOU Rockets  | 56.5 | tsc-nba-okc-hou-2026-12-27-q1-56pt5 @0.50; tsc-nba-okc-hou-2026-12-27-q1-56pt5 @0.51 |
-| nba | BASKETBALL_TEAM_FIRST_QUARTER_WINNER | WINNER/FIRST_QUARTER | 45 | Will the HOU Rockets win the first quarter vs the OKC Thunde |  | atc-nba-okc-hou-2026-12-27-q1-hou (team 18) @0.73; atc-nba-okc-hou-2026-12-27-q1-hou (team |
-| nba | BASKETBALL_TEAM_FOURTH_QUARTER_SPREAD | SPREAD/FOURTH_QUARTER | 144 | Will the OKC Thunder cover +2.5 vs the HOU Rockets in the fo | 2.5 | asc-nba-okc-hou-2026-12-27-q4-pos-2pt5 (team 27) @0.46; asc-nba-okc-hou-2026-12-27-q4-pos- |
-| nba | BASKETBALL_TEAM_FOURTH_QUARTER_TOTAL | TOTAL/FOURTH_QUARTER | 156 | Will the fourth quarter total in OKC Thunder vs. HOU Rockets | 51.5 | tsc-nba-okc-hou-2026-12-27-q4-51pt5 @0.53; tsc-nba-okc-hou-2026-12-27-q4-51pt5 @0.54 |
-| nba | BASKETBALL_TEAM_FOURTH_QUARTER_WINNER | WINNER/FOURTH_QUARTER | 45 | Will the HOU Rockets win the fourth quarter vs the OKC Thund |  | atc-nba-okc-hou-2026-12-27-q4-hou (team 18) @0.58; atc-nba-okc-hou-2026-12-27-q4-hou (team |
-| nba | BASKETBALL_TEAM_FULL_GAME_SPREAD | SPREAD/FULL_GAME | 404 | Will the OKC Thunder cover 16.5 vs the HOU Rockets in OKC Th | 16.5 | asc-nba-okc-hou-2026-12-27-pos-16pt5 (team 27) @0.48; asc-nba-okc-hou-2026-12-27-pos-16pt5 |
-| nba | BASKETBALL_TEAM_FULL_GAME_TOTAL | TOTAL/FULL_GAME | 370 | Will the total in OKC Thunder vs. HOU Rockets be more than 2 | 219.5 | tsc-nba-okc-hou-2026-12-27-219pt5 @0.51; tsc-nba-okc-hou-2026-12-27-219pt5 @0.52 |
-| nba | BASKETBALL_TEAM_FULL_GAME_WINNER | WINNER/FULL_GAME | 70 | Who will win in the upcoming basketball event OKC Thunder vs |  | aec-nba-okc-hou-2026-12-27-v2 (team 27) @0.09; aec-nba-okc-hou-2026-12-27-v2 (team 18) @0. |
-| nba | BASKETBALL_TEAM_SECOND_HALF_SPREAD | SPREAD/SECOND_HALF | 228 | Will the OKC Thunder cover +6.5 vs the HOU Rockets in the se | 6.5 | asc-nba-okc-hou-2026-12-27-sh-pos-6pt5 (team 27) @0.46; asc-nba-okc-hou-2026-12-27-sh-pos- |
-| nba | BASKETBALL_TEAM_SECOND_HALF_TOTAL | TOTAL/SECOND_HALF | 228 | Will the second half total in OKC Thunder vs. HOU Rockets be | 105.5 | tsc-nba-okc-hou-2026-12-27-sh-105pt5 @0.49; tsc-nba-okc-hou-2026-12-27-sh-105pt5 @0.55 |
-| nba | BASKETBALL_TEAM_SECOND_HALF_WINNER | WINNER/SECOND_HALF | 45 | Will the HOU Rockets win the second half vs the OKC Thunder? |  | atc-nba-okc-hou-2026-12-27-sh-hou (team 18) @0.70; atc-nba-okc-hou-2026-12-27-sh-hou (team |
-| nba | BASKETBALL_TEAM_SECOND_QUARTER_SPREAD | SPREAD/SECOND_QUARTER | 144 | Will the OKC Thunder cover +4.5 vs the HOU Rockets in the se | 4.5 | asc-nba-okc-hou-2026-12-27-q2-pos-4pt5 (team 27) @0.47; asc-nba-okc-hou-2026-12-27-q2-pos- |
-| nba | BASKETBALL_TEAM_SECOND_QUARTER_TOTAL | TOTAL/SECOND_QUARTER | 156 | Will the second quarter total in OKC Thunder vs. HOU Rockets | 56.5 | tsc-nba-okc-hou-2026-12-27-q2-56pt5 @0.47; tsc-nba-okc-hou-2026-12-27-q2-56pt5 @0.48 |
-| nba | BASKETBALL_TEAM_SECOND_QUARTER_WINNER | WINNER/SECOND_QUARTER | 45 | Will the HOU Rockets win the second quarter vs the OKC Thund |  | atc-nba-okc-hou-2026-12-27-q2-hou (team 18) @0.67; atc-nba-okc-hou-2026-12-27-q2-hou (team |
-| nba | BASKETBALL_TEAM_THIRD_QUARTER_SPREAD | SPREAD/THIRD_QUARTER | 144 | Will the OKC Thunder cover +4.5 vs the HOU Rockets in the th | 4.5 | asc-nba-okc-hou-2026-12-27-q3-pos-4pt5 (team 27) @0.46; asc-nba-okc-hou-2026-12-27-q3-pos- |
-| nba | BASKETBALL_TEAM_THIRD_QUARTER_TOTAL | TOTAL/THIRD_QUARTER | 156 | Will the third quarter total in OKC Thunder vs. HOU Rockets  | 54.5 | tsc-nba-okc-hou-2026-12-27-q3-54pt5 @0.47; tsc-nba-okc-hou-2026-12-27-q3-54pt5 @0.48 |
-| nba | BASKETBALL_TEAM_THIRD_QUARTER_WINNER | WINNER/THIRD_QUARTER | 45 | Will the HOU Rockets win the third quarter vs the OKC Thunde |  | atc-nba-okc-hou-2026-12-27-q3-hou (team 18) @0.66; atc-nba-okc-hou-2026-12-27-q3-hou (team |
-| nba | BASKETBALL_TEAM_TOTAL_POINTS | OTHER/UNKNOWN | 456 | Will OKC Thunder score more than 82.5 points in OKC Thunder  | 82.5 | tsc-nba-okc-hou-2026-12-27-tt-okc-fg-82pt5 (team 27) @0.90; tsc-nba-okc-hou-2026-12-27-tt- |
-| nba | BASKETBALL_TEAM_TOTAL_POINTS_FIRST_HALF | OTHER/UNKNOWN | 264 | Will HOU Rockets score more than 61.5 points in the first ha | 61.5 | tsc-nba-okc-hou-2026-12-27-tt-hou-fh-61pt5 (team 18) @0.49; tsc-nba-okc-hou-2026-12-27-tt- |
-| nba | BASKETBALL_TEAM_TOTAL_POINTS_SECOND_HALF | OTHER/UNKNOWN | 120 | Will HOU Rockets score more than 63.5 points in the second h | 63.5 | tsc-nba-okc-hou-2026-12-27-tt-hou-sh-63pt5 (team 18) @0.01; tsc-nba-okc-hou-2026-12-27-tt- |
-| ncaab | BASKETBALL_GAME_RACE_TO_POINTS | OTHER/UNKNOWN | 80 | Will Kentucky reach 20 points before Gardner-Webb? | 20 | astatc-cbb-gardwb-uk-2026-12-28-race20-uk (team 1925) @0.67; astatc-cbb-gardwb-uk-2026-12- |
-| ncaab | BASKETBALL_TEAM_FULL_GAME_SPREAD | SPREAD/FULL_GAME | 288 | Will Charleston Southern cover +13.5 vs Old Dominion in Char | 13.5 | asc-cbb-chsou-old-2026-12-28-pos-13pt5 (team 1747) @0.50; asc-cbb-chsou-old-2026-12-28-pos |
-| ncaab | BASKETBALL_TEAM_FULL_GAME_TOTAL | TOTAL/FULL_GAME | 291 | Will the total in Charleston Southern vs. Old Dominion be mo | 144.5 | tsc-cbb-chsou-old-2026-12-28-144pt5 @0.46; tsc-cbb-chsou-old-2026-12-28-144pt5 @0.55 |
-| ncaab | BASKETBALL_TEAM_FULL_GAME_WINNER | WINNER/FULL_GAME | 667 | Who will win in the upcoming basketball event Charleston Sou |  | aec-cbb-chsou-old-2026-12-28 (team 1747) @0.10; aec-cbb-chsou-old-2026-12-28 (team 1797) @ |
-| nhl | HOCKEY_GAME_OVERTIME | OTHER/UNKNOWN | 14 | Will the NHL hockey game between Flyers and Blackhawks on 20 | 0.5 | astatc-nhl-phi-chi-2026-12-27-ot (team 1500) @0.20; astatc-nhl-phi-chi-2026-12-27-ot (team |
-| nhl | HOCKEY_PLAYER_ASSISTS | OTHER/UNKNOWN | 184 | Will Patrick Kane record at least 1 assists in PHI vs CHI? | 1 | astatc-nhl-phi-chi-2026-12-27-ast-patkan-gte1 (team 1500) @0.44; astatc-nhl-phi-chi-2026-1 |
-| nhl | HOCKEY_PLAYER_GOALS | OTHER/UNKNOWN | 273 | Will Matvei Michkov record at least 1 goals in PHI vs CHI? | 1 | astatc-nhl-phi-chi-2026-12-27-goals-matmic-gte1 (team 1496) @0.32; astatc-nhl-phi-chi-2026 |
-| nhl | HOCKEY_PLAYER_POINTS | OTHER/UNKNOWN | 257 | Will Frank Nazar record at least 1 points in PHI vs CHI? | 1 | astatc-nhl-phi-chi-2026-12-27-pts-franaz-gte1 (team 1500) @0.50; astatc-nhl-phi-chi-2026-1 |
-| nhl | HOCKEY_TEAM_FIRST_PERIOD_SPREAD | SPREAD/FIRST_PERIOD | 28 | Will PHI Flyers cover -1.5 vs CHI Blackhawks in the first pe | -1.5 | asc-nhl-phi-chi-2026-12-27-p1-neg-1pt5 (team 1496) @0.10; asc-nhl-phi-chi-2026-12-27-p1-ne |
-| nhl | HOCKEY_TEAM_FIRST_PERIOD_TOTAL | TOTAL/FIRST_PERIOD | 56 | Will PHI vs CHI have more than 1.5 goals in the first period | 1.5 | tsc-nhl-phi-chi-2026-12-27-p1-1pt5 @0.54; tsc-nhl-phi-chi-2026-12-27-p1-1pt5 @0.55 |
-| nhl | HOCKEY_TEAM_FIRST_PERIOD_WINNER | WINNER/FIRST_PERIOD | 42 | Will PHI Flyers win the first period of PHI vs CHI? |  | atc-nhl-phi-chi-2026-12-27-p1-phi (team 1496) @0.37; atc-nhl-phi-chi-2026-12-27-p1-phi (te |
-| nhl | HOCKEY_TEAM_FULL_GAME_SPREAD | SPREAD/FULL_GAME | 84 | Will the PHI Flyers cover -1.5 vs the CHI Blackhawks in PHI  | -1.5 | asc-nhl-phi-chi-2026-12-27-neg-1pt5 (team 1496) @0.34; asc-nhl-phi-chi-2026-12-27-neg-1pt5 |
-| nhl | HOCKEY_TEAM_FULL_GAME_TOTAL | TOTAL/FULL_GAME | 112 | Will the total in PHI vs CHI be more than 5.5? | 5.5 | tsc-nhl-phi-chi-2026-12-27-5pt5 @0.54; tsc-nhl-phi-chi-2026-12-27-5pt5 @0.55 |
-| nhl | HOCKEY_TEAM_FULL_GAME_WINNER | WINNER/FULL_GAME | 38 | Who will win in the upcoming hockey event PHI Flyers vs CHI  |  | aec-nhl-phi-chi-2026-12-27 (team 1496) @0.58; aec-nhl-phi-chi-2026-12-27 (team 1500) @0.59 |
-| nhl | HOCKEY_TEAM_REGULATION_WINNER | WINNER/REGULATION | 42 | Will PHI Flyers lead after regulation of PHI vs CHI? |  | atc-nhl-phi-chi-2026-12-27-reg-phi (team 1496) @0.44; atc-nhl-phi-chi-2026-12-27-reg-phi ( |
-| nhl | HOCKEY_TEAM_SAVES | OTHER/UNKNOWN | 25 | Will MTL Canadiens record 22 or more saves in DAL vs MTL? | 22 | astatc-nhl-dal-mon-2026-12-27-saves-mon-gte22 (team 1487) @0.41; astatc-nhl-dal-mon-2026-1 |
-| nhl | HOCKEY_TEAM_SECOND_PERIOD_SPREAD | SPREAD/SECOND_PERIOD | 28 | Will PHI Flyers cover -1.5 vs CHI Blackhawks in the second p | -1.5 | asc-nhl-phi-chi-2026-12-27-p2-neg-1pt5 (team 1496) @0.11; asc-nhl-phi-chi-2026-12-27-p2-ne |
-| nhl | HOCKEY_TEAM_SECOND_PERIOD_TOTAL | TOTAL/SECOND_PERIOD | 56 | Will PHI vs CHI have more than 1.5 goals in the second perio | 1.5 | tsc-nhl-phi-chi-2026-12-27-p2-1pt5 @0.60; tsc-nhl-phi-chi-2026-12-27-p2-1pt5 @0.61 |
-| nhl | HOCKEY_TEAM_SECOND_PERIOD_WINNER | WINNER/SECOND_PERIOD | 42 | Will PHI Flyers win the second period of PHI vs CHI? |  | atc-nhl-phi-chi-2026-12-27-p2-phi (team 1496) @0.36; atc-nhl-phi-chi-2026-12-27-p2-phi (te |
-| nhl | HOCKEY_TEAM_THIRD_PERIOD_SPREAD | SPREAD/THIRD_PERIOD | 28 | Will PHI Flyers cover -1.5 vs CHI Blackhawks in the third pe | -1.5 | asc-nhl-phi-chi-2026-12-27-p3-neg-1pt5 (team 1496) @0.13; asc-nhl-phi-chi-2026-12-27-p3-ne |
-| nhl | HOCKEY_TEAM_THIRD_PERIOD_TOTAL | TOTAL/THIRD_PERIOD | 56 | Will PHI vs CHI have more than 2.5 goals in the third period | 2.5 | tsc-nhl-phi-chi-2026-12-27-p3-2pt5 @0.34; tsc-nhl-phi-chi-2026-12-27-p3-2pt5 @0.35 |
-| nhl | HOCKEY_TEAM_THIRD_PERIOD_WINNER | WINNER/THIRD_PERIOD | 42 | Will PHI Flyers win the third period of PHI vs CHI? |  | atc-nhl-phi-chi-2026-12-27-p3-phi (team 1496) @0.43; atc-nhl-phi-chi-2026-12-27-p3-phi (te |
-| nhl | HOCKEY_TEAM_TOTAL_GOALS | OTHER/UNKNOWN | 168 | Will MIN Wild score more than 3.5 goals in VGK vs MIN? | 3.5 | tsc-nhl-veg-min-2026-12-28-tt-min-3pt5 (team 1506) @0.37; tsc-nhl-veg-min-2026-12-28-tt-mi |
-| nfl | FOOTBALL_GAME_DOUBLE_RESULT | OTHER/UNKNOWN | 90 | Halftime / Full Time: LAC 1H / LAC Game |  | astatc-nfl-lac-mia-2026-12-27-htft-away-away @0.47; astatc-nfl-lac-mia-2026-12-27-htft-awa |
-| nfl | FOOTBALL_GAME_EXACT_MARGIN | OTHER/UNKNOWN | 70 | Exact Margin of Victory: LA Chargers by 15+ |  | astatc-nfl-lac-mia-2026-12-27-margin-long-15-plus @0.20; astatc-nfl-lac-mia-2026-12-27-mar |
-| nfl | FOOTBALL_GAME_FIRST_HALF_TOTAL | TOTAL/FIRST_HALF | 110 | Will the total in LA Chargers vs. MIA Dolphins be more than  | 20.5 | tsc-nfl-lac-mia-2026-12-27-1h-20pt5 @0.50; tsc-nfl-lac-mia-2026-12-27-1h-20pt5 @0.51 |
-| nfl | FOOTBALL_GAME_FIRST_QUARTER_TOTAL | TOTAL/FIRST_QUARTER | 150 | Will the total in LA Chargers vs. MIA Dolphins be more than  | 8.5 | tsc-nfl-lac-mia-2026-12-27-1q-8pt5 @0.47; tsc-nfl-lac-mia-2026-12-27-1q-8pt5 @0.48 |
-| nfl | FOOTBALL_GAME_FIRST_SCORE | OTHER/UNKNOWN | 30 | First Team to Score Points: New York Jets |  | astatc-nfl-ne-nyj-2026-12-27-fs-nyj (team 72) @0.49; astatc-nfl-ne-nyj-2026-12-27-fs-nyj ( |
-| nfl | FOOTBALL_GAME_FIRST_TOUCHDOWN | OTHER/UNKNOWN | 30 | First Team to Score a Touchdown: Tampa Bay Buccaneers |  | astatc-nfl-tb-atl-2026-12-27-ftd-tb (team 77) @0.50; astatc-nfl-tb-atl-2026-12-27-ftd-tb ( |
-| nfl | FOOTBALL_GAME_FOURTH_QUARTER_TOTAL | TOTAL/FOURTH_QUARTER | 150 | Will the total in LA Chargers vs. MIA Dolphins be more than  | 11.5 | tsc-nfl-lac-mia-2026-12-27-4q-11pt5 @0.49; tsc-nfl-lac-mia-2026-12-27-4q-11pt5 @0.50 |
-| nfl | FOOTBALL_GAME_OVERTIME | OTHER/UNKNOWN | 10 | Overtime?: Over 0.5 | 0.5 | astatc-nfl-lac-mia-2026-12-27-ot-0pt5 @0.06; astatc-nfl-lac-mia-2026-12-27-ot-0pt5 @0.07 |
-| nfl | FOOTBALL_GAME_RACE_TO_POINTS | OTHER/UNKNOWN | 150 | Race to 21 Points: Las Vegas Raiders | 21 | astatc-nfl-ten-lv-2026-12-27-race21-lv (team 66) @0.50; astatc-nfl-ten-lv-2026-12-27-race2 |
-| nfl | FOOTBALL_GAME_SAFETY | OTHER/UNKNOWN | 10 | Will there be a Safety?: Over 0.5 | 0.5 | astatc-nfl-lac-mia-2026-12-27-safety-0pt5 @0.07; astatc-nfl-lac-mia-2026-12-27-safety-0pt5 |
-| nfl | FOOTBALL_GAME_SECOND_HALF_TOTAL | TOTAL/SECOND_HALF | 110 | Will the total in LA Chargers vs. MIA Dolphins be more than  | 20.5 | tsc-nfl-lac-mia-2026-12-27-2h-20pt5 @0.48; tsc-nfl-lac-mia-2026-12-27-2h-20pt5 @0.49 |
-| nfl | FOOTBALL_GAME_SECOND_QUARTER_TOTAL | TOTAL/SECOND_QUARTER | 150 | Will the total in LA Chargers vs. MIA Dolphins be more than  | 12.5 | tsc-nfl-lac-mia-2026-12-27-2q-12pt5 @0.54; tsc-nfl-lac-mia-2026-12-27-2q-12pt5 @0.55 |
-| nfl | FOOTBALL_GAME_THIRD_QUARTER_TOTAL | TOTAL/THIRD_QUARTER | 150 | Will the total in LA Chargers vs. MIA Dolphins be more than  | 7.5 | tsc-nfl-lac-mia-2026-12-27-3q-7pt5 @0.50; tsc-nfl-lac-mia-2026-12-27-3q-7pt5 @0.51 |
-| nfl | FOOTBALL_GAME_TOTAL_DEFENSIVE_SPECIAL_TEAMS_TOUCHDOWNS | OTHER/UNKNOWN | 10 | Total Defensive/Special Teams Touchdowns: Over 0.5 | 0.5 | astatc-nfl-lac-mia-2026-12-27-dstd-0pt5 @0.23; astatc-nfl-lac-mia-2026-12-27-dstd-0pt5 @0. |
-| nfl | FOOTBALL_GAME_TOTAL_TWO_POINT_CONVERSIONS | OTHER/UNKNOWN | 10 | Total Successful Two-Point Conversions: Over 0.5 | 0.5 | astatc-nfl-lac-mia-2026-12-27-2pc-0pt5 @0.27; astatc-nfl-lac-mia-2026-12-27-2pc-0pt5 @0.28 |
-| nfl | FOOTBALL_PLAYER_FANTASY_POINTS_PPR | OTHER/UNKNOWN | 98 | Will Justin Herbert record 18+ fantasy points (PPR scoring)? | 18 | astatc-nfl-lac-mia-2026-12-27-fpts-jusher-gte18 (team 65) @0.49; astatc-nfl-lac-mia-2026-1 |
-| nfl | FOOTBALL_PLAYER_FIRST_TOUCHDOWN | OTHER/UNKNOWN | 217 | Will Caleb Douglas score the first touchdown? |  | astatc-nfl-lac-mia-2026-12-27-firsttd-caldou (team 67) @0.05; astatc-nfl-lac-mia-2026-12-2 |
-| nfl | FOOTBALL_PLAYER_INTERCEPTIONS_THROWN | OTHER/UNKNOWN | 38 | Will Justin Herbert throw 1+ interceptions? | 1 | astatc-nfl-lac-mia-2026-12-27-int-jusher-gte1 (team 65) @0.50; astatc-nfl-lac-mia-2026-12- |
-| nfl | FOOTBALL_PLAYER_LONGEST_RECEPTION | OTHER/UNKNOWN | 32 | Will Caleb Douglas record 20+ longest reception? | 20 | astatc-nfl-lac-mia-2026-12-27-lrec-caldou-gte20 (team 67) @0.57; astatc-nfl-lac-mia-2026-1 |
-| nfl | FOOTBALL_PLAYER_MOST_PASSING_YARDS | OTHER/UNKNOWN | 18 | Will Justin Herbert record the most passing yards? |  | astatc-nfl-lac-mia-2026-12-27-mpyd-jusher (team 65) @0.73; astatc-nfl-lac-mia-2026-12-27-m |
-| nfl | FOOTBALL_PLAYER_PASSING_ATTEMPTS | OTHER/UNKNOWN | 57 | Will Justin Herbert record 28+ passing attempts? | 28 | astatc-nfl-lac-mia-2026-12-27-patt-jusher-gte28 (team 65) @0.72; astatc-nfl-lac-mia-2026-1 |
-| nfl | FOOTBALL_PLAYER_PASSING_COMPLETIONS | OTHER/UNKNOWN | 57 | Will Justin Herbert record 18+ passing completions? | 18 | astatc-nfl-lac-mia-2026-12-27-pcmp-jusher-gte18 (team 65) @0.74; astatc-nfl-lac-mia-2026-1 |
-| nfl | FOOTBALL_PLAYER_PASSING_TOUCHDOWNS | OTHER/UNKNOWN | 76 | Will Justin Herbert record 1+ passing touchdowns? | 1 | astatc-nfl-lac-mia-2026-12-27-ptd-jusher-gte1 (team 65) @0.81; astatc-nfl-lac-mia-2026-12- |
-| nfl | FOOTBALL_PLAYER_PASSING_YARDS | OTHER/UNKNOWN | 171 | Will J.J. McCarthy record 225+ passing yards? | 225 | astatc-nfl-nyg-det-2026-12-28-pyd-jmcc-gte225 (team 71) @0.49; astatc-nfl-nyg-det-2026-12- |
-| nfl | FOOTBALL_PLAYER_RECEIVING_YARDS | OTHER/UNKNOWN | 559 | Will Caleb Douglas record 100+ receiving yards? | 100 | astatc-nfl-lac-mia-2026-12-27-recyd-caldou-gte100 (team 67) @0.10; astatc-nfl-lac-mia-2026 |
-| nfl | FOOTBALL_PLAYER_RECEPTIONS | OTHER/UNKNOWN | 372 | Will Caleb Douglas record 3+ receptions? | 3 | astatc-nfl-lac-mia-2026-12-27-rec-caldou-gte3 (team 67) @0.63; astatc-nfl-lac-mia-2026-12- |
-| nfl | FOOTBALL_PLAYER_RUSHING_ATTEMPTS | OTHER/UNKNOWN | 60 | Will Ollie Gordon II record 12+ rushing attempts? | 12 | astatc-nfl-lac-mia-2026-12-27-ratt-ollgor-gte12 (team 67) @0.75; astatc-nfl-lac-mia-2026-1 |
-| nfl | FOOTBALL_PLAYER_RUSHING_YARDS | OTHER/UNKNOWN | 241 | Will Jaylen Wright record 10+ rushing yards? | 10 | astatc-nfl-lac-mia-2026-12-27-ryd-jaywri-gte10 (team 67); astatc-nfl-lac-mia-2026-12-27-ry |
-| nfl | FOOTBALL_PLAYER_SCRIMMAGE_YARDS | OTHER/UNKNOWN | 36 | Will Omarion Hampton record 100+ scrimmage yards? | 100 | astatc-nfl-lac-mia-2026-12-27-scrim-omaham-gte100 (team 65) @0.36; astatc-nfl-lac-mia-2026 |
-| nfl | FOOTBALL_PLAYER_TEAM_FIRST_TOUCHDOWN | OTHER/UNKNOWN | 227 | Will Charlie Kolar score the first Los Angeles Chargers touc |  | astatc-nfl-lac-mia-2026-12-27-tftd-lac-chakol (team 65) @0.02; astatc-nfl-lac-mia-2026-12- |
-| nfl | FOOTBALL_PLAYER_TOUCHDOWNS | OTHER/UNKNOWN | 409 | Will Caleb Douglas record 1+ touchdowns? | 1 | astatc-nfl-lac-mia-2026-12-27-td-caldou-gte1 (team 67) @0.26; astatc-nfl-lac-mia-2026-12-2 |
-| nfl | FOOTBALL_TEAM_FIRST_HALF_SPREAD | SPREAD/FIRST_HALF | 310 | Will the Los Angeles Chargers cover -3.5 vs the Miami Dolphi | -3.5 | asc-nfl-lac-mia-2026-12-27-1h-neg-3pt5 (team 65) @0.47; asc-nfl-lac-mia-2026-12-27-1h-neg- |
-| nfl | FOOTBALL_TEAM_FIRST_HALF_TOTAL | TEAM_TOTAL/FIRST_HALF | 160 | Will the total in LA Chargers vs. MIA Dolphins be more than  | 10.5 | tsc-nfl-lac-mia-2026-12-27-tt1h-lac-10pt5 (team 65) @0.50; tsc-nfl-lac-mia-2026-12-27-tt1h |
-| nfl | FOOTBALL_TEAM_FIRST_HALF_WINNER | WINNER/FIRST_HALF | 30 | Will Los Angeles Chargers win the first half? |  | atc-nfl-lac-mia-2026-12-27-winner-1h-lac (team 65) @0.57; atc-nfl-lac-mia-2026-12-27-winne |
-| nfl | FOOTBALL_TEAM_FIRST_QUARTER_SPREAD | SPREAD/FIRST_QUARTER | 50 | Will the Los Angeles Chargers cover -1.5 vs the Miami Dolphi | -1.5 | asc-nfl-lac-mia-2026-12-27-1q-neg-1pt5 (team 65) @0.45; asc-nfl-lac-mia-2026-12-27-1q-neg- |
-| nfl | FOOTBALL_TEAM_FIRST_QUARTER_WINNER | WINNER/FIRST_QUARTER | 30 | Will Los Angeles Chargers win the first quarter? |  | atc-nfl-lac-mia-2026-12-27-winner-1q-lac (team 65) @0.45; atc-nfl-lac-mia-2026-12-27-winne |
-| nfl | FOOTBALL_TEAM_FOURTH_QUARTER_SPREAD | SPREAD/FOURTH_QUARTER | 50 | Will the Los Angeles Chargers cover -0.5 vs the Miami Dolphi | -0.5 | asc-nfl-lac-mia-2026-12-27-4q-neg-0pt5 (team 65) @0.48; asc-nfl-lac-mia-2026-12-27-4q-neg- |
-| nfl | FOOTBALL_TEAM_FOURTH_QUARTER_WINNER | WINNER/FOURTH_QUARTER | 30 | Will Los Angeles Chargers win the fourth quarter? |  | atc-nfl-lac-mia-2026-12-27-winner-4q-lac (team 65) @0.48; atc-nfl-lac-mia-2026-12-27-winne |
-| nfl | FOOTBALL_TEAM_FULL_GAME_SPREAD | SPREAD/FULL_GAME | 410 | Will the Los Angeles Chargers cover -4.5 vs the Miami Dolphi | -4.5 | asc-nfl-lac-mia-2026-12-27-neg-4pt5 (team 65) @0.49; asc-nfl-lac-mia-2026-12-27-neg-4pt5 ( |
-| nfl | FOOTBALL_TEAM_FULL_GAME_TOTAL | TOTAL/FULL_GAME | 290 | Will the total in LA Chargers vs. MIA Dolphins be more than  | 42.5 | tsc-nfl-lac-mia-2026-12-27-total-42pt5 @0.50; tsc-nfl-lac-mia-2026-12-27-total-42pt5 @0.51 |
-| nfl | FOOTBALL_TEAM_FULL_GAME_WINNER | WINNER/FULL_GAME | 22 | Who will win in the upcoming football event Los Angeles Char |  | aec-nfl-lac-mia-2026-12-27-v2 (team 65) @0.67; aec-nfl-lac-mia-2026-12-27-v2 (team 67) @0. |
-| nfl | FOOTBALL_TEAM_POINTS_FULL_GAME_TOTAL | TEAM_TOTAL/FULL_GAME | 340 | Will the total in LA Chargers vs. MIA Dolphins be more than  | 23.5 | tsc-nfl-lac-mia-2026-12-27-tt-lac-23pt5 (team 65) @0.51; tsc-nfl-lac-mia-2026-12-27-tt-lac |
-| nfl | FOOTBALL_TEAM_SECOND_HALF_SPREAD | SPREAD/SECOND_HALF | 310 | Will the Los Angeles Chargers cover -2.5 vs the Miami Dolphi | -2.5 | asc-nfl-lac-mia-2026-12-27-2h-neg-2pt5 (team 65) @0.51; asc-nfl-lac-mia-2026-12-27-2h-neg- |
-| nfl | FOOTBALL_TEAM_SECOND_HALF_TOTAL | TEAM_TOTAL/SECOND_HALF | 160 | Will the total in LA Chargers vs. MIA Dolphins be more than  | 11.5 | tsc-nfl-lac-mia-2026-12-27-tt2h-lac-11pt5 (team 65) @0.51; tsc-nfl-lac-mia-2026-12-27-tt2h |
-| nfl | FOOTBALL_TEAM_SECOND_HALF_WINNER | WINNER/SECOND_HALF | 30 | Will Los Angeles Chargers win the second half? |  | atc-nfl-lac-mia-2026-12-27-winner-2h-lac (team 65) @0.57; atc-nfl-lac-mia-2026-12-27-winne |
-| nfl | FOOTBALL_TEAM_SECOND_QUARTER_SPREAD | SPREAD/SECOND_QUARTER | 50 | Will the Los Angeles Chargers cover -2.5 vs the Miami Dolphi | -2.5 | asc-nfl-lac-mia-2026-12-27-2q-neg-2pt5 (team 65) @0.48; asc-nfl-lac-mia-2026-12-27-2q-neg- |
-| nfl | FOOTBALL_TEAM_SECOND_QUARTER_WINNER | WINNER/SECOND_QUARTER | 30 | Will Los Angeles Chargers win the second quarter? |  | atc-nfl-lac-mia-2026-12-27-winner-2q-lac (team 65) @0.51; atc-nfl-lac-mia-2026-12-27-winne |
-| nfl | FOOTBALL_TEAM_THIRD_QUARTER_SPREAD | SPREAD/THIRD_QUARTER | 50 | Will the Los Angeles Chargers cover -0.5 vs the Miami Dolphi | -0.5 | asc-nfl-lac-mia-2026-12-27-3q-neg-0pt5 (team 65) @0.46; asc-nfl-lac-mia-2026-12-27-3q-neg- |
-| nfl | FOOTBALL_TEAM_THIRD_QUARTER_WINNER | WINNER/THIRD_QUARTER | 30 | Will Los Angeles Chargers win the third quarter? |  | atc-nfl-lac-mia-2026-12-27-winner-3q-lac (team 65) @0.45; atc-nfl-lac-mia-2026-12-27-winne |
-| nfl | FOOTBALL_TEAM_TOTAL_FIELD_GOALS_MADE | OTHER/UNKNOWN | 60 | Team Total Field Goals Made: Over 0.5 | 0.5 | astatc-nfl-lac-mia-2026-12-27-tfg-lac-0pt5 (team 65) @0.86; astatc-nfl-lac-mia-2026-12-27- |
-| nfl | FOOTBALL_TEAM_TOTAL_OFFENSIVE_YARDS | OTHER/UNKNOWN | 60 | Team Total Offensive Yards: Over 250.5 | 250.5 | astatc-nfl-lac-mia-2026-12-27-toyd-lac-250pt5 (team 65) @0.85; astatc-nfl-lac-mia-2026-12- |
-| nfl | FOOTBALL_TEAM_TOTAL_TOUCHDOWNS | OTHER/UNKNOWN | 60 | Team Total Touchdowns: Over 1.5 | 1.5 | astatc-nfl-lac-mia-2026-12-27-ttds-lac-1pt5 (team 65) @0.79; astatc-nfl-lac-mia-2026-12-27 |
-| cs2 | ESPORTS_MAP_WINNER_1 | WINNER/MAP_1 | 1 | Will KOMANDA win Map 1 vs Esport Academy Copenhagen? |  | astatc-cs2-kom-eac-2026-12-28-map1 (team 50702) @0.03; astatc-cs2-kom-eac-2026-12-28-map1  |
-| cs2 | ESPORTS_MAP_WINNER_2 | WINNER/MAP_2 | 1 | Will KOMANDA win Map 2 vs Esport Academy Copenhagen? |  | astatc-cs2-kom-eac-2026-12-28-map2 (team 50702) @0.03; astatc-cs2-kom-eac-2026-12-28-map2  |
-| cs2 | ESPORTS_MATCH_WINNER | WINNER/MATCH | 1 | Who will win in the upcoming esports event KOMANDA vs Esport |  | aec-cs2-kom-eac-2026-12-28 (team 50702) @0.30; aec-cs2-kom-eac-2026-12-28 (team 11789) @0. |
-| epl | SOCCER_GAME_BTTS | OTHER/UNKNOWN | 2 | Will both teams score in the match between Manchester United | 1 | astatc-epl-mnu-not-2026-12-27-btts @0.62; astatc-epl-mnu-not-2026-12-27-btts @0.63 |
-| epl | SOCCER_GAME_EXACT_SCORE | OTHER/UNKNOWN | 32 | Will MNU vs NOT finish MNU wins 2-1? |  | astatc-epl-mnu-not-2026-12-27-es-2-1 @0.09; astatc-epl-mnu-not-2026-12-27-es-2-1 @0.10 |
-| epl | SOCCER_GAME_FIRST_HALF_BTTS | OTHER/UNKNOWN | 2 | Will both teams score in the first half between Manchester U | 1 | astatc-epl-mnu-not-2026-12-27-fh-btts @0.24; astatc-epl-mnu-not-2026-12-27-fh-btts @0.25 |
-| epl | SOCCER_GAME_FIRST_HALF_EXACT_SCORE | OTHER/UNKNOWN | 18 | Will MNU vs NOT be NOT wins 2-1 at halftime? |  | astatc-epl-mnu-not-2026-12-27-fh-es-1-2 @0.02; astatc-epl-mnu-not-2026-12-27-fh-es-1-2 @0. |
-| epl | SOCCER_GAME_FIRST_HALF_FIRST_TEAM_TO_SCORE | OTHER/UNKNOWN | 6 | Will Manchester United FC be the first to score a goal in th |  | astatc-epl-mnu-not-2026-12-27-fh-ftts-mnu (team 2694) @0.23; astatc-epl-mnu-not-2026-12-27 |
-| epl | SOCCER_GAME_FIRST_TEAM_TO_SCORE | OTHER/UNKNOWN | 6 | Will Manchester United FC be the first to score a goal on 20 |  | astatc-epl-mnu-not-2026-12-27-ftts-mnu (team 2694) @0.54; astatc-epl-mnu-not-2026-12-27-ft |
-| epl | SOCCER_GAME_SECOND_HALF_BTTS | OTHER/UNKNOWN | 2 | Will both teams score in the second half between Manchester  | 1 | astatc-epl-mnu-not-2026-12-27-sh-btts @0.30; astatc-epl-mnu-not-2026-12-27-sh-btts @0.34 |
-| epl | SOCCER_GAME_SECOND_HALF_FIRST_TEAM_TO_SCORE | OTHER/UNKNOWN | 6 | Will Manchester United FC be the first to score a goal in th |  | astatc-epl-mnu-not-2026-12-27-sh-ftts-mnu (team 2694) @0.22; astatc-epl-mnu-not-2026-12-27 |
-| epl | SOCCER_GAME_TOTAL_CORNERS | OTHER/UNKNOWN | 14 | Will MNU vs NOT's corners be above 9.5 on Dec 27, 2026? | 9.5 | astatc-epl-mnu-not-2026-12-27-cor-all-gt9pt5 @0.51; astatc-epl-mnu-not-2026-12-27-cor-all- |
-| epl | SOCCER_PLAYER_GOALS | OTHER/UNKNOWN | 24 | Will Bruno Fernandes record at least 1 goals in MNU vs NOT? | 1 | astatc-epl-mnu-not-2026-12-27-g-eplbrufer-gte1 (team 2694) @0.32; astatc-epl-mnu-not-2026- |
-| epl | SOCCER_TEAM_FIRST_HALF_SPREAD | SPREAD/FIRST_HALF | 8 | Will the Manchester United FC cover -1.5 vs the Nottingham F | -1.5 | asc-epl-mnu-not-2026-12-27-fh-neg-1pt5 (team 2694) @0.11; asc-epl-mnu-not-2026-12-27-fh-ne |
-| epl | SOCCER_TEAM_FIRST_HALF_TOTAL | TOTAL/FIRST_HALF | 10 | Will the total in MNU vs NOT be more than 1.5? | 1.5 | tsc-epl-mnu-not-2026-12-27-fh-1pt5 @0.39; tsc-epl-mnu-not-2026-12-27-fh-1pt5 @0.40 |
-| epl | SOCCER_TEAM_FIRST_HALF_WINNER | WINNER/FIRST_HALF | 6 | Will Nottingham Forest FC lead Manchester United FC at halft |  | atc-epl-mnu-not-2026-12-27-fh-not (team 2718) @0.23; atc-epl-mnu-not-2026-12-27-fh-not (te |
-| epl | SOCCER_TEAM_FULL_GAME_SPREAD | SPREAD/FULL_GAME | 8 | Will the Manchester United FC cover -1.5 vs the Nottingham F | -1.5 | asc-epl-mnu-not-2026-12-27-neg-1pt5 (team 2694) @0.24; asc-epl-mnu-not-2026-12-27-neg-1pt5 |
-| epl | SOCCER_TEAM_FULL_GAME_TOTAL | TOTAL/FULL_GAME | 12 | Will the total in MNU vs NOT be more than 2.5? | 2.5 | tsc-epl-mnu-not-2026-12-27-2pt5 @0.58; tsc-epl-mnu-not-2026-12-27-2pt5 @0.59 |
-| epl | SOCCER_TEAM_FULL_TIME_WINNER | WINNER/FULL_TIME | 69 | Will Coventry City FC win against Chelsea FC in the Premier  |  | atc-epl-cov-cfc-2026-12-27-cov (team 9012) @0.01; atc-epl-cov-cfc-2026-12-27-cov (team 901 |
-| epl | SOCCER_TEAM_SECOND_HALF_SPREAD | SPREAD/SECOND_HALF | 8 | Will the Manchester United FC cover -1.5 vs the Nottingham F | -1.5 | asc-epl-mnu-not-2026-12-27-sh-neg-1pt5 (team 2694) @0.14; asc-epl-mnu-not-2026-12-27-sh-ne |
-| epl | SOCCER_TEAM_SECOND_HALF_TOTAL | TOTAL/SECOND_HALF | 10 | Will the total in MNU vs NOT be more than 1.5? | 1.5 | tsc-epl-mnu-not-2026-12-27-sh-1pt5 @0.51; tsc-epl-mnu-not-2026-12-27-sh-1pt5 @0.52 |
-| epl | SOCCER_TEAM_SECOND_HALF_WINNER | WINNER/SECOND_HALF | 6 | Will the second half of MNU vs NOT be a draw? |  | atc-epl-mnu-not-2026-12-27-sh-draw @0.32; atc-epl-mnu-not-2026-12-27-sh-draw @0.36 |
-| epl | SOCCER_TEAM_TOTAL_GOALS | OTHER/UNKNOWN | 12 | Will Manchester United FC score more than 0.5 goals in 90 mi | 0.5 | tsc-epl-mnu-not-2026-12-27-ttg-mnu-0pt5 (team 2694) @0.83; tsc-epl-mnu-not-2026-12-27-ttg- |
-| epl | SOCCER_TEAM_TOTAL_GOALS_FIRST_HALF | OTHER/UNKNOWN | 8 | Will Nottingham Forest FC score more than 1.5 goals in the f | 1.5 | tsc-epl-mnu-not-2026-12-27-ttg-fh-not-1pt5 (team 2718) @0.11; tsc-epl-mnu-not-2026-12-27-t |
-| laliga | SOCCER_TEAM_FULL_TIME_WINNER | WINNER/FULL_TIME | 27 | Will Rayo Vallecano de Madrid win against Club Atletico de M |  | atc-lal-ray-atm-2027-01-02-ray (team 3448) @0.20; atc-lal-ray-atm-2027-01-02-ray (team 344 |
-| seriea | SOCCER_TEAM_FULL_TIME_WINNER | WINNER/FULL_TIME | 30 | Will Cagliari Calcio win against Genoa CFC in the Serie A ma |  | atc-sea-cag-gen-2027-01-02-cag (team 3434) @0.34; atc-sea-cag-gen-2027-01-02-cag (team 343 |
+| nba | BASKETBALL_GAME_OVERTIME | OTHER/UNKNOWN | 13 | Will NO Pelicans vs. TOR Raptors go to overtime? | 0.5 | astatc-nba-no-tor-2026-12-28-ot @0.05; astatc-nba-no-tor-2026-12-28-ot @0.06 |
+| nba | BASKETBALL_GAME_RACE_TO_POINTS | OTHER/UNKNOWN | 377 | Will the CHI Bulls reach 30 points before the ATL Hawks? | 30 | astatc-nba-chi-atl-2026-12-29-race30-chi (team 37) @0.41; astatc-nba-chi-atl-2026-12-29-ra |
+| nba | BASKETBALL_GAME_WINNING_MARGIN | OTHER/UNKNOWN | 130 | Will the TOR Raptors beat the NO Pelicans by 6-10 points? |  | astatc-nba-no-tor-2026-12-28-wm-tor-6-10 @0.16; astatc-nba-no-tor-2026-12-28-wm-tor-6-10 @ |
+| nba | BASKETBALL_PLAYER_ASSISTS | OTHER/UNKNOWN | 187 | Will Charles Bassey record at least 2 assists in GS Warriors | 2 | astatc-nba-gs-pho-2026-12-28-ast-chabas-gte2 (team 47) @0.39; astatc-nba-gs-pho-2026-12-28 |
+| nba | BASKETBALL_PLAYER_BLOCKS | OTHER/UNKNOWN | 81 | Will Collin Murray-Boyles record at least 1 blocks in NO Pel | 1 | astatc-nba-no-tor-2026-12-28-blk-colboy-gte1 (team 34) @0.79; astatc-nba-no-tor-2026-12-28 |
+| nba | BASKETBALL_PLAYER_DOUBLE_DOUBLE | OTHER/UNKNOWN | 38 | Will Collin Murray-Boyles record a double-double in NO Pelic |  | astatc-nba-no-tor-2026-12-28-dd-colboy (team 34) @0.17; astatc-nba-no-tor-2026-12-28-dd-co |
+| nba | BASKETBALL_PLAYER_POINTS | OTHER/UNKNOWN | 259 | Will Nikola Jokic record at least 25 points in MIN Timberwol | 25 | astatc-nba-min-den-2026-12-28-pts-nikjok-gte25 (team 40) @0.50; astatc-nba-min-den-2026-12 |
+| nba | BASKETBALL_PLAYER_POINTS_REBOUNDS_ASSISTS | OTHER/UNKNOWN | 244 | Will Jalen Green record at least 10 combined points, rebound | 10 | astatc-nba-no-tor-2026-12-28-pra-jalgre-gte10 (team 42) @0.94; astatc-nba-no-tor-2026-12-2 |
+| nba | BASKETBALL_PLAYER_REBOUNDS | OTHER/UNKNOWN | 270 | Will Jamal Shead record at least 2 total rebounds in NO Peli | 2 | astatc-nba-no-tor-2026-12-28-reb-jamshe-gte2 (team 34) @0.49; astatc-nba-no-tor-2026-12-28 |
+| nba | BASKETBALL_PLAYER_STEALS | OTHER/UNKNOWN | 129 | Will Collin Murray-Boyles record at least 1 steals in NO Pel | 1 | astatc-nba-no-tor-2026-12-28-stl-colboy-gte1 (team 34) @0.82; astatc-nba-no-tor-2026-12-28 |
+| nba | BASKETBALL_PLAYER_THREES | OTHER/UNKNOWN | 234 | Will Donovan Mitchell record at least 3 three-point field go | 3 | astatc-nba-cle-bos-2026-12-28-3pm-donmit-gte3 (team 38) @0.50; astatc-nba-cle-bos-2026-12- |
+| nba | BASKETBALL_PLAYER_TRIPLE_DOUBLE | OTHER/UNKNOWN | 5 | Will Jayson Tatum record a triple-double in CLE Cavaliers vs |  | astatc-nba-cle-bos-2026-12-28-td-jaytat (team 17) @0.06; astatc-nba-cle-bos-2026-12-28-td- |
+| nba | BASKETBALL_TEAM_FIRST_HALF_SPREAD | SPREAD/FIRST_HALF | 76 | Will the NO Pelicans cover +2.5 vs the TOR Raptors in the fi | 2.5 | asc-nba-no-tor-2026-12-28-fh-pos-2pt5 (team 42) @0.50; asc-nba-no-tor-2026-12-28-fh-pos-2p |
+| nba | BASKETBALL_TEAM_FIRST_HALF_TOTAL | TOTAL/FIRST_HALF | 68 | Will the first half total in NO Pelicans vs. TOR Raptors be  | 113.5 | tsc-nba-no-tor-2026-12-28-fh-113pt5 @0.52; tsc-nba-no-tor-2026-12-28-fh-113pt5 @0.53 |
+| nba | BASKETBALL_TEAM_FIRST_HALF_WINNER | WINNER/FIRST_HALF | 39 | Will the TOR Raptors win the first half vs the NO Pelicans? |  | atc-nba-no-tor-2026-12-28-fh-tor (team 34) @0.56; atc-nba-no-tor-2026-12-28-fh-tor (team 3 |
+| nba | BASKETBALL_TEAM_FIRST_QUARTER_SPREAD | SPREAD/FIRST_QUARTER | 40 | Will the NO Pelicans cover +1.5 vs the TOR Raptors in the fi | 1.5 | asc-nba-no-tor-2026-12-28-q1-pos-1pt5 (team 42) @0.50; asc-nba-no-tor-2026-12-28-q1-pos-1p |
+| nba | BASKETBALL_TEAM_FIRST_QUARTER_TOTAL | TOTAL/FIRST_QUARTER | 52 | Will the first quarter total in NO Pelicans vs. TOR Raptors  | 57.5 | tsc-nba-no-tor-2026-12-28-q1-57pt5 @0.46; tsc-nba-no-tor-2026-12-28-q1-57pt5 @0.47 |
+| nba | BASKETBALL_TEAM_FIRST_QUARTER_WINNER | WINNER/FIRST_QUARTER | 39 | Will the TOR Raptors win the first quarter vs the NO Pelican |  | atc-nba-no-tor-2026-12-28-q1-tor (team 34) @0.54; atc-nba-no-tor-2026-12-28-q1-tor (team 3 |
+| nba | BASKETBALL_TEAM_FOURTH_QUARTER_SPREAD | SPREAD/FOURTH_QUARTER | 48 | Will the NO Pelicans cover +2.5 vs the TOR Raptors in the fo | 2.5 | asc-nba-no-tor-2026-12-28-q4-pos-2pt5 (team 42) @0.57; asc-nba-no-tor-2026-12-28-q4-pos-2p |
+| nba | BASKETBALL_TEAM_FOURTH_QUARTER_TOTAL | TOTAL/FOURTH_QUARTER | 52 | Will the fourth quarter total in NO Pelicans vs. TOR Raptors | 53.5 | tsc-nba-no-tor-2026-12-28-q4-53pt5 @0.49; tsc-nba-no-tor-2026-12-28-q4-53pt5 @0.50 |
+| nba | BASKETBALL_TEAM_FOURTH_QUARTER_WINNER | WINNER/FOURTH_QUARTER | 39 | Will the TOR Raptors win the fourth quarter vs the NO Pelica |  | atc-nba-no-tor-2026-12-28-q4-tor (team 34) @0.49; atc-nba-no-tor-2026-12-28-q4-tor (team 3 |
+| nba | BASKETBALL_TEAM_FULL_GAME_SPREAD | SPREAD/FULL_GAME | 135 | Will the NO Pelicans cover 4.5 vs the TOR Raptors in NO Peli | 4.5 | asc-nba-no-tor-2026-12-28-pos-4pt5 (team 42) @0.51; asc-nba-no-tor-2026-12-28-pos-4pt5 (te |
+| nba | BASKETBALL_TEAM_FULL_GAME_TOTAL | TOTAL/FULL_GAME | 121 | Will the total in NO Pelicans vs. TOR Raptors be more than 2 | 222.5 | tsc-nba-no-tor-2026-12-28-222pt5 @0.50; tsc-nba-no-tor-2026-12-28-222pt5 @0.51 |
+| nba | BASKETBALL_TEAM_FULL_GAME_WINNER | WINNER/FULL_GAME | 58 | Who will win in the upcoming basketball event NO Pelicans vs |  | aec-nba-no-tor-2026-12-28-v2 (team 42) @0.39; aec-nba-no-tor-2026-12-28-v2 (team 34) @0.39 |
+| nba | BASKETBALL_TEAM_SECOND_HALF_SPREAD | SPREAD/SECOND_HALF | 76 | Will the NO Pelicans cover +0.5 vs the TOR Raptors in the se | 0.5 | asc-nba-no-tor-2026-12-28-sh-pos-0pt5 (team 42) @0.49; asc-nba-no-tor-2026-12-28-sh-pos-0p |
+| nba | BASKETBALL_TEAM_SECOND_HALF_TOTAL | TOTAL/SECOND_HALF | 76 | Will the second half total in NO Pelicans vs. TOR Raptors be | 107.5 | tsc-nba-no-tor-2026-12-28-sh-107pt5 @0.48; tsc-nba-no-tor-2026-12-28-sh-107pt5 @0.49 |
+| nba | BASKETBALL_TEAM_SECOND_HALF_WINNER | WINNER/SECOND_HALF | 39 | Will the TOR Raptors win the second half vs the NO Pelicans? |  | atc-nba-no-tor-2026-12-28-sh-tor (team 34) @0.52; atc-nba-no-tor-2026-12-28-sh-tor (team 3 |
+| nba | BASKETBALL_TEAM_SECOND_QUARTER_SPREAD | SPREAD/SECOND_QUARTER | 48 | Will the NO Pelicans cover +2.5 vs the TOR Raptors in the se | 2.5 | asc-nba-no-tor-2026-12-28-q2-pos-2pt5 (team 42) @0.59; asc-nba-no-tor-2026-12-28-q2-pos-2p |
+| nba | BASKETBALL_TEAM_SECOND_QUARTER_TOTAL | TOTAL/SECOND_QUARTER | 52 | Will the second quarter total in NO Pelicans vs. TOR Raptors | 57.5 | tsc-nba-no-tor-2026-12-28-q2-57pt5 @0.45; tsc-nba-no-tor-2026-12-28-q2-57pt5 @0.46 |
+| nba | BASKETBALL_TEAM_SECOND_QUARTER_WINNER | WINNER/SECOND_QUARTER | 39 | Will the TOR Raptors win the second quarter vs the NO Pelica |  | atc-nba-no-tor-2026-12-28-q2-tor (team 34) @0.51; atc-nba-no-tor-2026-12-28-q2-tor (team 3 |
+| nba | BASKETBALL_TEAM_THIRD_QUARTER_SPREAD | SPREAD/THIRD_QUARTER | 48 | Will the NO Pelicans cover +2.5 vs the TOR Raptors in the th | 2.5 | asc-nba-no-tor-2026-12-28-q3-pos-2pt5 (team 42) @0.59; asc-nba-no-tor-2026-12-28-q3-pos-2p |
+| nba | BASKETBALL_TEAM_THIRD_QUARTER_TOTAL | TOTAL/THIRD_QUARTER | 52 | Will the third quarter total in NO Pelicans vs. TOR Raptors  | 54.5 | tsc-nba-no-tor-2026-12-28-q3-54pt5 @0.51; tsc-nba-no-tor-2026-12-28-q3-54pt5 @0.52 |
+| nba | BASKETBALL_TEAM_THIRD_QUARTER_WINNER | WINNER/THIRD_QUARTER | 39 | Will the TOR Raptors win the third quarter vs the NO Pelican |  | atc-nba-no-tor-2026-12-28-q3-tor (team 34) @0.50; atc-nba-no-tor-2026-12-28-q3-tor (team 3 |
+| nba | BASKETBALL_TEAM_TOTAL_POINTS | OTHER/UNKNOWN | 152 | Will NO Pelicans score more than 92.5 points in NO Pelicans  | 92.5 | tsc-nba-no-tor-2026-12-28-tt-no-fg-92pt5 (team 42) @0.96; tsc-nba-no-tor-2026-12-28-tt-no- |
+| nba | BASKETBALL_TEAM_TOTAL_POINTS_FIRST_HALF | OTHER/UNKNOWN | 88 | Will NO Pelicans score more than 46.5 points in the first ha | 46.5 | tsc-nba-no-tor-2026-12-28-tt-no-fh-46pt5 (team 42) @0.89; tsc-nba-no-tor-2026-12-28-tt-no- |
+| nba | BASKETBALL_TEAM_TOTAL_POINTS_SECOND_HALF | OTHER/UNKNOWN | 40 | Will TOR Raptors score more than 52.5 points in the second h | 52.5 | tsc-nba-no-tor-2026-12-28-tt-tor-sh-52pt5 (team 34) @0.63; tsc-nba-no-tor-2026-12-28-tt-to |
+| ncaab | BASKETBALL_GAME_RACE_TO_POINTS | OTHER/UNKNOWN | 540 | Will Texas Tech reach 20 points before Mississippi Valley St | 20 | astatc-cbb-msvlst-txtech-2026-12-28-race20-txtech (team 1770) @0.70; astatc-cbb-msvlst-txt |
+| ncaab | BASKETBALL_TEAM_FIRST_HALF_SPREAD | SPREAD/FIRST_HALF | 70 | Will Charleston Southern cover +6.5 vs Old Dominion in the f | 6.5 | asc-cbb-chsou-old-2026-12-28-fh-pos-6pt5 (team 1747) @0.46; asc-cbb-chsou-old-2026-12-28-f |
+| ncaab | BASKETBALL_TEAM_FIRST_HALF_TOTAL | TOTAL/FIRST_HALF | 70 | Will the first half total in Charleston Southern vs. Old Dom | 68.5 | tsc-cbb-chsou-old-2026-12-28-fh-68pt5 @0.49; tsc-cbb-chsou-old-2026-12-28-fh-68pt5 @0.51 |
+| ncaab | BASKETBALL_TEAM_FULL_GAME_SPREAD | SPREAD/FULL_GAME | 399 | Will Charleston Southern cover +12.5 vs Old Dominion in Char | 12.5 | asc-cbb-chsou-old-2026-12-28-pos-12pt5 (team 1747) @0.52; asc-cbb-chsou-old-2026-12-28-pos |
+| ncaab | BASKETBALL_TEAM_FULL_GAME_TOTAL | TOTAL/FULL_GAME | 414 | Will the total in Charleston Southern vs. Old Dominion be mo | 146.5 | tsc-cbb-chsou-old-2026-12-28-146pt5 @0.48; tsc-cbb-chsou-old-2026-12-28-146pt5 @0.50 |
+| ncaab | BASKETBALL_TEAM_FULL_GAME_WINNER | WINNER/FULL_GAME | 686 | Who will win in the upcoming basketball event Charleston Sou |  | aec-cbb-chsou-old-2026-12-28 (team 1747) @0.12; aec-cbb-chsou-old-2026-12-28 (team 1797) @ |
+| ncaab | BASKETBALL_TEAM_TOTAL_POINTS | OTHER/UNKNOWN | 84 | Will Old Dominion score more than 79.5 points in Charleston  | 79.5 | tsc-cbb-chsou-old-2026-12-28-tt-old-fg-79pt5 (team 1797) @0.46; tsc-cbb-chsou-old-2026-12- |
+| nhl | HOCKEY_GAME_OVERTIME | OTHER/UNKNOWN | 18 | Will the NHL hockey game between Golden Knights and Wild on  | 0.5 | astatc-nhl-veg-min-2026-12-28-ot (team 1506) @0.21; astatc-nhl-veg-min-2026-12-28-ot (team |
+| nhl | HOCKEY_PLAYER_ASSISTS | OTHER/UNKNOWN | 238 | Will Kirill Kaprizov record at least 1 assists in VGK vs MIN | 1 | astatc-nhl-veg-min-2026-12-28-ast-kirkap-gte1 (team 1506) @0.49; astatc-nhl-veg-min-2026-1 |
+| nhl | HOCKEY_PLAYER_GOALS | OTHER/UNKNOWN | 271 | Will Kirill Kaprizov record at least 1 goals in VGK vs MIN? | 1 | astatc-nhl-veg-min-2026-12-28-goals-kirkap-gte1 (team 1506) @0.43; astatc-nhl-veg-min-2026 |
+| nhl | HOCKEY_PLAYER_POINTS | OTHER/UNKNOWN | 307 | Will Jonathan Marchessault record at least 1 points in NSH v | 1 | astatc-nhl-nas-fla-2026-12-28-pts-jonmar-gte1 (team 1504) @0.50; astatc-nhl-nas-fla-2026-1 |
+| nhl | HOCKEY_TEAM_FIRST_PERIOD_SPREAD | SPREAD/FIRST_PERIOD | 36 | Will VGK Golden Knights cover +1.5 vs MIN Wild in the first  | 1.5 | asc-nhl-veg-min-2026-12-28-p1-pos-1pt5 (team 1513) @0.87; asc-nhl-veg-min-2026-12-28-p1-po |
+| nhl | HOCKEY_TEAM_FIRST_PERIOD_TOTAL | TOTAL/FIRST_PERIOD | 72 | Will VGK vs MIN have more than 1.5 goals in the first period | 1.5 | tsc-nhl-veg-min-2026-12-28-p1-1pt5 @0.55; tsc-nhl-veg-min-2026-12-28-p1-1pt5 @0.56 |
+| nhl | HOCKEY_TEAM_FIRST_PERIOD_WINNER | WINNER/FIRST_PERIOD | 54 | Will MIN Wild win the first period of VGK vs MIN? |  | atc-nhl-veg-min-2026-12-28-p1-min (team 1506) @0.35; atc-nhl-veg-min-2026-12-28-p1-min (te |
+| nhl | HOCKEY_TEAM_FULL_GAME_SPREAD | SPREAD/FULL_GAME | 108 | Will the VGK Golden Knights cover 1.5 vs the MIN Wild in VGK | 1.5 | asc-nhl-veg-min-2026-12-28-pos-1pt5 (team 1513) @0.62; asc-nhl-veg-min-2026-12-28-pos-1pt5 |
+| nhl | HOCKEY_TEAM_FULL_GAME_TOTAL | TOTAL/FULL_GAME | 144 | Will the total in VGK vs MIN be more than 6.5? | 6.5 | tsc-nhl-veg-min-2026-12-28-6pt5 @0.45; tsc-nhl-veg-min-2026-12-28-6pt5 @0.46 |
+| nhl | HOCKEY_TEAM_FULL_GAME_WINNER | WINNER/FULL_GAME | 36 | Who will win in the upcoming hockey event VGK Golden Knights |  | aec-nhl-veg-min-2026-12-28 (team 1513) @0.39; aec-nhl-veg-min-2026-12-28 (team 1506) @0.40 |
+| nhl | HOCKEY_TEAM_REGULATION_WINNER | WINNER/REGULATION | 54 | Will MIN Wild lead after regulation of VGK vs MIN? |  | atc-nhl-veg-min-2026-12-28-reg-min (team 1506) @0.46; atc-nhl-veg-min-2026-12-28-reg-min ( |
+| nhl | HOCKEY_TEAM_SAVES | OTHER/UNKNOWN | 55 | Will VGK Golden Knights record 21 or more saves in VGK vs MI | 21 | astatc-nhl-veg-min-2026-12-28-saves-veg-gte21 (team 1513) @0.82; astatc-nhl-veg-min-2026-1 |
+| nhl | HOCKEY_TEAM_SECOND_PERIOD_SPREAD | SPREAD/SECOND_PERIOD | 36 | Will VGK Golden Knights cover +1.5 vs MIN Wild in the second | 1.5 | asc-nhl-veg-min-2026-12-28-p2-pos-1pt5 (team 1513) @0.83; asc-nhl-veg-min-2026-12-28-p2-po |
+| nhl | HOCKEY_TEAM_SECOND_PERIOD_TOTAL | TOTAL/SECOND_PERIOD | 72 | Will VGK vs MIN have more than 1.5 goals in the second perio | 1.5 | tsc-nhl-veg-min-2026-12-28-p2-1pt5 @0.62; tsc-nhl-veg-min-2026-12-28-p2-1pt5 @0.63 |
+| nhl | HOCKEY_TEAM_SECOND_PERIOD_WINNER | WINNER/SECOND_PERIOD | 54 | Will MIN Wild win the second period of VGK vs MIN? |  | atc-nhl-veg-min-2026-12-28-p2-min (team 1506) @0.39; atc-nhl-veg-min-2026-12-28-p2-min (te |
+| nhl | HOCKEY_TEAM_THIRD_PERIOD_SPREAD | SPREAD/THIRD_PERIOD | 36 | Will VGK Golden Knights cover +1.5 vs MIN Wild in the third  | 1.5 | asc-nhl-veg-min-2026-12-28-p3-pos-1pt5 (team 1513) @0.80; asc-nhl-veg-min-2026-12-28-p3-po |
+| nhl | HOCKEY_TEAM_THIRD_PERIOD_TOTAL | TOTAL/THIRD_PERIOD | 72 | Will VGK vs MIN have more than 2.5 goals in the third period | 2.5 | tsc-nhl-veg-min-2026-12-28-p3-2pt5 @0.39; tsc-nhl-veg-min-2026-12-28-p3-2pt5 @0.40 |
+| nhl | HOCKEY_TEAM_THIRD_PERIOD_WINNER | WINNER/THIRD_PERIOD | 54 | Will MIN Wild win the third period of VGK vs MIN? |  | atc-nhl-veg-min-2026-12-28-p3-min (team 1506) @0.42; atc-nhl-veg-min-2026-12-28-p3-min (te |
+| nhl | HOCKEY_TEAM_TOTAL_GOALS | OTHER/UNKNOWN | 216 | Will CBJ Blue Jackets score more than 2.5 goals in CBJ vs MT | 2.5 | tsc-nhl-cbj-mon-2026-12-29-tt-cbj-2pt5 (team 1499) @0.49; tsc-nhl-cbj-mon-2026-12-29-tt-cb |
+| nfl | FOOTBALL_GAME_DOUBLE_RESULT | OTHER/UNKNOWN | 9 | Halftime / Full Time: NYG 1H / NYG Game |  | astatc-nfl-nyg-det-2026-12-28-htft-away-away @0.16; astatc-nfl-nyg-det-2026-12-28-htft-awa |
+| nfl | FOOTBALL_GAME_EXACT_MARGIN | OTHER/UNKNOWN | 7 | Exact Margin of Victory: NY Giants by 15+ |  | astatc-nfl-nyg-det-2026-12-28-margin-long-15-plus @0.01; astatc-nfl-nyg-det-2026-12-28-mar |
+| nfl | FOOTBALL_GAME_FIRST_HALF_TOTAL | TOTAL/FIRST_HALF | 11 | Will the total in NY Giants vs. DET Lions be more than 24.5? | 24.5 | tsc-nfl-nyg-det-2026-12-28-1h-24pt5 @0.48; tsc-nfl-nyg-det-2026-12-28-1h-24pt5 @0.49 |
+| nfl | FOOTBALL_GAME_FIRST_QUARTER_TOTAL | TOTAL/FIRST_QUARTER | 15 | Will the total in NY Giants vs. DET Lions be more than 9.5? | 9.5 | tsc-nfl-nyg-det-2026-12-28-1q-9pt5 @0.55; tsc-nfl-nyg-det-2026-12-28-1q-9pt5 @0.56 |
+| nfl | FOOTBALL_GAME_FIRST_SCORE | OTHER/UNKNOWN | 3 | First Team to Score Points: New York Giants |  | astatc-nfl-nyg-det-2026-12-28-fs-nyg (team 71) @0.38; astatc-nfl-nyg-det-2026-12-28-fs-nyg |
+| nfl | FOOTBALL_GAME_FIRST_TOUCHDOWN | OTHER/UNKNOWN | 3 | First Team to Score a Touchdown: New York Giants |  | astatc-nfl-nyg-det-2026-12-28-ftd-nyg (team 71) @0.34; astatc-nfl-nyg-det-2026-12-28-ftd-n |
+| nfl | FOOTBALL_GAME_FOURTH_QUARTER_TOTAL | TOTAL/FOURTH_QUARTER | 15 | Will the total in NY Giants vs. DET Lions be more than 13.5? | 13.5 | tsc-nfl-nyg-det-2026-12-28-4q-13pt5 @0.53; tsc-nfl-nyg-det-2026-12-28-4q-13pt5 @0.54 |
+| nfl | FOOTBALL_GAME_OVERTIME | OTHER/UNKNOWN | 1 | Overtime?: Over 0.5 | 0.5 | astatc-nfl-nyg-det-2026-12-28-ot-0pt5 @0.05; astatc-nfl-nyg-det-2026-12-28-ot-0pt5 @0.06 |
+| nfl | FOOTBALL_GAME_RACE_TO_POINTS | OTHER/UNKNOWN | 15 | Race to 14 Points: New York Giants | 14 | astatc-nfl-nyg-det-2026-12-28-race14-nyg (team 71) @0.29; astatc-nfl-nyg-det-2026-12-28-ra |
+| nfl | FOOTBALL_GAME_SAFETY | OTHER/UNKNOWN | 1 | Will there be a Safety?: Over 0.5 | 0.5 | astatc-nfl-nyg-det-2026-12-28-safety-0pt5 @0.06; astatc-nfl-nyg-det-2026-12-28-safety-0pt5 |
+| nfl | FOOTBALL_GAME_SECOND_HALF_TOTAL | TOTAL/SECOND_HALF | 11 | Will the total in NY Giants vs. DET Lions be more than 24.5? | 24.5 | tsc-nfl-nyg-det-2026-12-28-2h-24pt5 @0.50; tsc-nfl-nyg-det-2026-12-28-2h-24pt5 @0.51 |
+| nfl | FOOTBALL_GAME_SECOND_QUARTER_TOTAL | TOTAL/SECOND_QUARTER | 15 | Will the total in NY Giants vs. DET Lions be more than 15.5? | 15.5 | tsc-nfl-nyg-det-2026-12-28-2q-15pt5 @0.50; tsc-nfl-nyg-det-2026-12-28-2q-15pt5 @0.51 |
+| nfl | FOOTBALL_GAME_THIRD_QUARTER_TOTAL | TOTAL/THIRD_QUARTER | 15 | Will the total in NY Giants vs. DET Lions be more than 10.5? | 10.5 | tsc-nfl-nyg-det-2026-12-28-3q-10pt5 @0.45; tsc-nfl-nyg-det-2026-12-28-3q-10pt5 @0.46 |
+| nfl | FOOTBALL_GAME_TOTAL_DEFENSIVE_SPECIAL_TEAMS_TOUCHDOWNS | OTHER/UNKNOWN | 1 | Total Defensive/Special Teams Touchdowns: Over 0.5 | 0.5 | astatc-nfl-nyg-det-2026-12-28-dstd-0pt5 @0.21; astatc-nfl-nyg-det-2026-12-28-dstd-0pt5 @0. |
+| nfl | FOOTBALL_GAME_TOTAL_TWO_POINT_CONVERSIONS | OTHER/UNKNOWN | 1 | Total Successful Two-Point Conversions: Over 0.5 | 0.5 | astatc-nfl-nyg-det-2026-12-28-2pc-0pt5 @0.20; astatc-nfl-nyg-det-2026-12-28-2pc-0pt5 @0.21 |
+| nfl | FOOTBALL_PLAYER_FANTASY_POINTS_PPR | OTHER/UNKNOWN | 10 | Will Jameson Williams record 14+ fantasy points (PPR scoring | 14 | astatc-nfl-nyg-det-2026-12-28-fpts-jamwil-gte14 (team 58) @0.49; astatc-nfl-nyg-det-2026-1 |
+| nfl | FOOTBALL_PLAYER_FIRST_TOUCHDOWN | OTHER/UNKNOWN | 22 | Will Brock Wright score the first touchdown? |  | astatc-nfl-nyg-det-2026-12-28-firsttd-browri (team 58) @0.02; astatc-nfl-nyg-det-2026-12-2 |
+| nfl | FOOTBALL_PLAYER_INTERCEPTIONS_THROWN | OTHER/UNKNOWN | 4 | Will Jared Goff throw 1+ interceptions? | 1 | astatc-nfl-nyg-det-2026-12-28-int-jargof-gte1 (team 58) @0.39; astatc-nfl-nyg-det-2026-12- |
+| nfl | FOOTBALL_PLAYER_LONGEST_RECEPTION | OTHER/UNKNOWN | 5 | Will Isaiah Likely record 20+ longest reception? | 20 | astatc-nfl-nyg-det-2026-12-28-lrec-isalik-gte20 (team 71) @0.53; astatc-nfl-nyg-det-2026-1 |
+| nfl | FOOTBALL_PLAYER_MOST_PASSING_YARDS | OTHER/UNKNOWN | 2 | Will Jared Goff record the most passing yards? |  | astatc-nfl-nyg-det-2026-12-28-mpyd-jargof (team 58) @0.67; astatc-nfl-nyg-det-2026-12-28-m |
+| nfl | FOOTBALL_PLAYER_PASSING_ATTEMPTS | OTHER/UNKNOWN | 6 | Will Jared Goff record 28+ passing attempts? | 28 | astatc-nfl-nyg-det-2026-12-28-patt-jargof-gte28 (team 58) @0.72; astatc-nfl-nyg-det-2026-1 |
+| nfl | FOOTBALL_PLAYER_PASSING_COMPLETIONS | OTHER/UNKNOWN | 6 | Will Jared Goff record 20+ passing completions? | 20 | astatc-nfl-nyg-det-2026-12-28-pcmp-jargof-gte20 (team 58) @0.66; astatc-nfl-nyg-det-2026-1 |
+| nfl | FOOTBALL_PLAYER_PASSING_TOUCHDOWNS | OTHER/UNKNOWN | 8 | Will Jared Goff record 1+ passing touchdowns? | 1 | astatc-nfl-nyg-det-2026-12-28-ptd-jargof-gte1 (team 58) @0.92; astatc-nfl-nyg-det-2026-12- |
+| nfl | FOOTBALL_PLAYER_PASSING_YARDS | OTHER/UNKNOWN | 18 | Will Jared Goff record 150+ passing yards? | 150 | astatc-nfl-nyg-det-2026-12-28-pyd-jargof-gte150 (team 58) @0.97; astatc-nfl-nyg-det-2026-1 |
+| nfl | FOOTBALL_PLAYER_RECEIVING_YARDS | OTHER/UNKNOWN | 59 | Will Isaiah Likely record 10+ receiving yards? | 10 | astatc-nfl-nyg-det-2026-12-28-recyd-isalik-gte10 (team 71) @0.96; astatc-nfl-nyg-det-2026- |
+| nfl | FOOTBALL_PLAYER_RECEPTIONS | OTHER/UNKNOWN | 32 | Will Isaiah Likely record 3+ receptions? | 3 | astatc-nfl-nyg-det-2026-12-28-rec-isalik-gte3 (team 71) @0.85; astatc-nfl-nyg-det-2026-12- |
+| nfl | FOOTBALL_PLAYER_RUSHING_ATTEMPTS | OTHER/UNKNOWN | 6 | Will Cam Skattebo record 12+ rushing attempts? | 12 | astatc-nfl-nyg-det-2026-12-28-ratt-camska-gte12 (team 71) @0.63; astatc-nfl-nyg-det-2026-1 |
+| nfl | FOOTBALL_PLAYER_RUSHING_YARDS | OTHER/UNKNOWN | 27 | Will Cam Skattebo record 10+ rushing yards? | 10 | astatc-nfl-nyg-det-2026-12-28-ryd-camska-gte10 (team 71) @0.97; astatc-nfl-nyg-det-2026-12 |
+| nfl | FOOTBALL_PLAYER_SCRIMMAGE_YARDS | OTHER/UNKNOWN | 3 | Will Jahmyr Gibbs record 140+ scrimmage yards? | 140 | astatc-nfl-nyg-det-2026-12-28-scrim-jahgib-gte140 (team 58) @0.58; astatc-nfl-nyg-det-2026 |
+| nfl | FOOTBALL_PLAYER_TEAM_FIRST_TOUCHDOWN | OTHER/UNKNOWN | 23 | Will Brock Wright score the first Detroit Lions touchdown? |  | astatc-nfl-nyg-det-2026-12-28-tftd-det-browri (team 58) @0.01; astatc-nfl-nyg-det-2026-12- |
+| nfl | FOOTBALL_PLAYER_TOUCHDOWNS | OTHER/UNKNOWN | 41 | Will Brock Wright record 1+ touchdowns? | 1 | astatc-nfl-nyg-det-2026-12-28-td-browri-gte1 (team 58) @0.09; astatc-nfl-nyg-det-2026-12-2 |
+| nfl | FOOTBALL_TEAM_FIRST_HALF_SPREAD | SPREAD/FIRST_HALF | 31 | Will the New York Giants cover 4.5 vs the Detroit Lions in N | 4.5 | asc-nfl-nyg-det-2026-12-28-1h-pos-4pt5 (team 71) @0.51; asc-nfl-nyg-det-2026-12-28-1h-pos- |
+| nfl | FOOTBALL_TEAM_FIRST_HALF_TOTAL | TEAM_TOTAL/FIRST_HALF | 16 | Will the total in NY Giants vs. DET Lions be more than 14.5? | 14.5 | tsc-nfl-nyg-det-2026-12-28-tt1h-det-14pt5 (team 58) @0.49; tsc-nfl-nyg-det-2026-12-28-tt1h |
+| nfl | FOOTBALL_TEAM_FIRST_HALF_WINNER | WINNER/FIRST_HALF | 3 | Will New York Giants win the first half? |  | atc-nfl-nyg-det-2026-12-28-winner-1h-nyg (team 71) @0.25; atc-nfl-nyg-det-2026-12-28-winne |
+| nfl | FOOTBALL_TEAM_FIRST_QUARTER_SPREAD | SPREAD/FIRST_QUARTER | 5 | Will the New York Giants cover 1.5 vs the Detroit Lions in N | 1.5 | asc-nfl-nyg-det-2026-12-28-1q-pos-1pt5 (team 71) @0.48; asc-nfl-nyg-det-2026-12-28-1q-pos- |
+| nfl | FOOTBALL_TEAM_FIRST_QUARTER_WINNER | WINNER/FIRST_QUARTER | 3 | Will New York Giants win the first quarter? |  | atc-nfl-nyg-det-2026-12-28-winner-1q-nyg (team 71) @0.26; atc-nfl-nyg-det-2026-12-28-winne |
+| nfl | FOOTBALL_TEAM_FOURTH_QUARTER_SPREAD | SPREAD/FOURTH_QUARTER | 5 | Will the New York Giants cover 1.5 vs the Detroit Lions in N | 1.5 | asc-nfl-nyg-det-2026-12-28-4q-pos-1pt5 (team 71) @0.52; asc-nfl-nyg-det-2026-12-28-4q-pos- |
+| nfl | FOOTBALL_TEAM_FOURTH_QUARTER_WINNER | WINNER/FOURTH_QUARTER | 3 | Will New York Giants win the fourth quarter? |  | atc-nfl-nyg-det-2026-12-28-winner-4q-nyg (team 71) @0.36; atc-nfl-nyg-det-2026-12-28-winne |
+| nfl | FOOTBALL_TEAM_FULL_GAME_SPREAD | SPREAD/FULL_GAME | 41 | Will the New York Giants cover 7.5 vs the Detroit Lions in N | 7.5 | asc-nfl-nyg-det-2026-12-28-pos-7pt5 (team 71) @0.53; asc-nfl-nyg-det-2026-12-28-pos-7pt5 ( |
+| nfl | FOOTBALL_TEAM_FULL_GAME_TOTAL | TOTAL/FULL_GAME | 29 | Will the total in NY Giants vs. DET Lions be more than 50.5? | 50.5 | tsc-nfl-nyg-det-2026-12-28-total-50pt5 @0.50; tsc-nfl-nyg-det-2026-12-28-total-50pt5 @0.51 |
+| nfl | FOOTBALL_TEAM_FULL_GAME_WINNER | WINNER/FULL_GAME | 13 | Who will win in the upcoming football event New York Giants  |  | aec-nfl-nyg-det-2026-12-28-v2 (team 71) @0.26; aec-nfl-nyg-det-2026-12-28-v2 (team 58) @0. |
+| nfl | FOOTBALL_TEAM_POINTS_FULL_GAME_TOTAL | TEAM_TOTAL/FULL_GAME | 34 | Will the total in NY Giants vs. DET Lions be more than 28.5? | 28.5 | tsc-nfl-nyg-det-2026-12-28-tt-det-28pt5 (team 58) @0.52; tsc-nfl-nyg-det-2026-12-28-tt-det |
+| nfl | FOOTBALL_TEAM_SECOND_HALF_SPREAD | SPREAD/SECOND_HALF | 31 | Will the New York Giants cover 2.5 vs the Detroit Lions in N | 2.5 | asc-nfl-nyg-det-2026-12-28-2h-pos-2pt5 (team 71) @0.46; asc-nfl-nyg-det-2026-12-28-2h-pos- |
+| nfl | FOOTBALL_TEAM_SECOND_HALF_TOTAL | TEAM_TOTAL/SECOND_HALF | 16 | Will the total in NY Giants vs. DET Lions be more than 13.5? | 13.5 | tsc-nfl-nyg-det-2026-12-28-tt2h-det-13pt5 (team 58) @0.54; tsc-nfl-nyg-det-2026-12-28-tt2h |
+| nfl | FOOTBALL_TEAM_SECOND_HALF_WINNER | WINNER/SECOND_HALF | 3 | Will New York Giants win the second half? |  | atc-nfl-nyg-det-2026-12-28-winner-2h-nyg (team 71) @0.36; atc-nfl-nyg-det-2026-12-28-winne |
+| nfl | FOOTBALL_TEAM_SECOND_QUARTER_SPREAD | SPREAD/SECOND_QUARTER | 5 | Will the New York Giants cover 2.5 vs the Detroit Lions in N | 2.5 | asc-nfl-nyg-det-2026-12-28-2q-pos-2pt5 (team 71) @0.45; asc-nfl-nyg-det-2026-12-28-2q-pos- |
+| nfl | FOOTBALL_TEAM_SECOND_QUARTER_WINNER | WINNER/SECOND_QUARTER | 3 | Will New York Giants win the second quarter? |  | atc-nfl-nyg-det-2026-12-28-winner-2q-nyg (team 71) @0.32; atc-nfl-nyg-det-2026-12-28-winne |
+| nfl | FOOTBALL_TEAM_THIRD_QUARTER_SPREAD | SPREAD/THIRD_QUARTER | 5 | Will the New York Giants cover 1.5 vs the Detroit Lions in N | 1.5 | asc-nfl-nyg-det-2026-12-28-3q-pos-1pt5 (team 71) @0.55; asc-nfl-nyg-det-2026-12-28-3q-pos- |
+| nfl | FOOTBALL_TEAM_THIRD_QUARTER_WINNER | WINNER/THIRD_QUARTER | 3 | Will New York Giants win the third quarter? |  | atc-nfl-nyg-det-2026-12-28-winner-3q-nyg (team 71) @0.31; atc-nfl-nyg-det-2026-12-28-winne |
+| nfl | FOOTBALL_TEAM_TOTAL_FIELD_GOALS_MADE | OTHER/UNKNOWN | 6 | Team Total Field Goals Made: Over 0.5 | 0.5 | astatc-nfl-nyg-det-2026-12-28-tfg-det-0pt5 (team 58) @0.85; astatc-nfl-nyg-det-2026-12-28- |
+| nfl | FOOTBALL_TEAM_TOTAL_OFFENSIVE_YARDS | OTHER/UNKNOWN | 6 | Team Total Offensive Yards: Over 250.5 | 250.5 | astatc-nfl-nyg-det-2026-12-28-toyd-det-250pt5 (team 58) @0.95; astatc-nfl-nyg-det-2026-12- |
+| nfl | FOOTBALL_TEAM_TOTAL_TOUCHDOWNS | OTHER/UNKNOWN | 6 | Team Total Touchdowns: Over 2.5 | 2.5 | astatc-nfl-nyg-det-2026-12-28-ttds-det-2pt5 (team 58) @0.70; astatc-nfl-nyg-det-2026-12-28 |
+| epl | SOCCER_GAME_BTTS | OTHER/UNKNOWN | 3 | Will both teams score in the match between Hull City AFC and | 1 | astatc-epl-hul-lee-2026-12-29-btts @0.49; astatc-epl-hul-lee-2026-12-29-btts @0.50 |
+| epl | SOCCER_GAME_EXACT_SCORE | OTHER/UNKNOWN | 48 | Will HUL vs LEE finish Draw 1-1? |  | astatc-epl-hul-lee-2026-12-29-es-1-1 @0.12; astatc-epl-hul-lee-2026-12-29-es-1-1 @0.14 |
+| epl | SOCCER_GAME_FIRST_HALF_BTTS | OTHER/UNKNOWN | 3 | Will both teams score in the first half between Hull City AF | 1 | astatc-epl-hul-lee-2026-12-29-fh-btts @0.17; astatc-epl-hul-lee-2026-12-29-fh-btts @0.18 |
+| epl | SOCCER_GAME_FIRST_HALF_EXACT_SCORE | OTHER/UNKNOWN | 27 | Will HUL vs LEE be Draw 1-1 at halftime? |  | astatc-epl-hul-lee-2026-12-29-fh-es-1-1 @0.08; astatc-epl-hul-lee-2026-12-29-fh-es-1-1 @0. |
+| epl | SOCCER_GAME_FIRST_HALF_FIRST_TEAM_TO_SCORE | OTHER/UNKNOWN | 9 | Will None be the first to score a goal in the first half on  |  | astatc-epl-hul-lee-2026-12-29-fh-ftts-none @0.16; astatc-epl-hul-lee-2026-12-29-fh-ftts-no |
+| epl | SOCCER_GAME_FIRST_TEAM_TO_SCORE | OTHER/UNKNOWN | 9 | Will Hull City AFC be the first to score a goal on 2026-12-2 |  | astatc-epl-hul-lee-2026-12-29-ftts-hul (team 2706) @0.29; astatc-epl-hul-lee-2026-12-29-ft |
+| epl | SOCCER_GAME_SECOND_HALF_BTTS | OTHER/UNKNOWN | 3 | Will both teams score in the second half between Hull City A | 1 | astatc-epl-hul-lee-2026-12-29-sh-btts @0.23; astatc-epl-hul-lee-2026-12-29-sh-btts @0.26 |
+| epl | SOCCER_GAME_SECOND_HALF_FIRST_TEAM_TO_SCORE | OTHER/UNKNOWN | 9 | Will Hull City AFC be the first to score a goal in the secon |  | astatc-epl-hul-lee-2026-12-29-sh-ftts-hul (team 2706) @0.13; astatc-epl-hul-lee-2026-12-29 |
+| epl | SOCCER_GAME_TOTAL_CORNERS | OTHER/UNKNOWN | 21 | Will EVE vs MNC's corners be above 10.5 on Dec 29, 2026? | 10.5 | astatc-epl-eve-mnc-2026-12-29-cor-all-gt10pt5 @0.46; astatc-epl-eve-mnc-2026-12-29-cor-all |
+| epl | SOCCER_PLAYER_GOALS | OTHER/UNKNOWN | 39 | Will Dominic Calvert-Lewin record at least 3 goals in HUL vs | 3 | astatc-epl-hul-lee-2026-12-29-g-epldomlew-gte3 (team 2716) @0.03; astatc-epl-hul-lee-2026- |
+| epl | SOCCER_TEAM_FIRST_HALF_SPREAD | SPREAD/FIRST_HALF | 12 | Will the Hull City AFC cover 1.5 vs the Leeds United FC in H | 1.5 | asc-epl-hul-lee-2026-12-29-fh-pos-1pt5 (team 2706) @0.88; asc-epl-hul-lee-2026-12-29-fh-po |
+| epl | SOCCER_TEAM_FIRST_HALF_TOTAL | TOTAL/FIRST_HALF | 15 | Will the total in HUL vs LEE be more than 0.5? | 0.5 | tsc-epl-hul-lee-2026-12-29-fh-0pt5 @0.66; tsc-epl-hul-lee-2026-12-29-fh-0pt5 @0.68 |
+| epl | SOCCER_TEAM_FIRST_HALF_WINNER | WINNER/FIRST_HALF | 9 | Will Leeds United FC lead Hull City AFC at halftime? |  | atc-epl-hul-lee-2026-12-29-fh-lee (team 2716) @0.37; atc-epl-hul-lee-2026-12-29-fh-lee (te |
+| epl | SOCCER_TEAM_FULL_GAME_SPREAD | SPREAD/FULL_GAME | 12 | Will the Hull City AFC cover 1.5 vs the Leeds United FC in H | 1.5 | asc-epl-hul-lee-2026-12-29-pos-1pt5 (team 2706) @0.73; asc-epl-hul-lee-2026-12-29-pos-1pt5 |
+| epl | SOCCER_TEAM_FULL_GAME_TOTAL | TOTAL/FULL_GAME | 18 | Will the total in HUL vs LEE be more than 2.5? | 2.5 | tsc-epl-hul-lee-2026-12-29-2pt5 @0.45; tsc-epl-hul-lee-2026-12-29-2pt5 @0.46 |
+| epl | SOCCER_TEAM_FULL_TIME_WINNER | WINNER/FULL_TIME | 60 | Will Hull City AFC win against Leeds United FC in the Premie |  | atc-epl-hul-lee-2026-12-29-hul (team 2706) @0.20; atc-epl-hul-lee-2026-12-29-hul (team 270 |
+| epl | SOCCER_TEAM_SECOND_HALF_SPREAD | SPREAD/SECOND_HALF | 12 | Will the Hull City AFC cover 1.5 vs the Leeds United FC in H | 1.5 | asc-epl-hul-lee-2026-12-29-sh-pos-1pt5 (team 2706) @0.84; asc-epl-hul-lee-2026-12-29-sh-po |
+| epl | SOCCER_TEAM_SECOND_HALF_TOTAL | TOTAL/SECOND_HALF | 15 | Will the total in HUL vs LEE be more than 1.5? | 1.5 | tsc-epl-hul-lee-2026-12-29-sh-1pt5 @0.38; tsc-epl-hul-lee-2026-12-29-sh-1pt5 @0.42 |
+| epl | SOCCER_TEAM_SECOND_HALF_WINNER | WINNER/SECOND_HALF | 9 | Will Hull City AFC win the second half against Leeds United  |  | atc-epl-hul-lee-2026-12-29-sh-hul (team 2706) @0.18; atc-epl-hul-lee-2026-12-29-sh-hul (te |
+| epl | SOCCER_TEAM_TOTAL_GOALS | OTHER/UNKNOWN | 18 | Will Leeds United FC score more than 1.5 goals in 90 minutes | 1.5 | tsc-epl-hul-lee-2026-12-29-ttg-lee-1pt5 (team 2716) @0.45; tsc-epl-hul-lee-2026-12-29-ttg- |
+| epl | SOCCER_TEAM_TOTAL_GOALS_FIRST_HALF | OTHER/UNKNOWN | 12 | Will Brighton & Hove Albion FC score more than 0.5 goals in  | 0.5 | tsc-epl-tot-bha-2026-12-29-ttg-fh-bha-0pt5 (team 2708) @0.46; tsc-epl-tot-bha-2026-12-29-t |
+| laliga | SOCCER_TEAM_FULL_TIME_WINNER | WINNER/FULL_TIME | 30 | Will Rayo Vallecano de Madrid win against Club Atletico de M |  | atc-lal-ray-atm-2027-01-02-ray (team 3448) @0.20; atc-lal-ray-atm-2027-01-02-ray (team 344 |
+| seriea | SOCCER_TEAM_FULL_TIME_WINNER | WINNER/FULL_TIME | 36 | Will Cagliari Calcio win against Genoa CFC in the Serie A ma |  | atc-sea-cag-gen-2027-01-02-cag (team 3434) @0.34; atc-sea-cag-gen-2027-01-02-cag (team 343 |
 | ligue1 | SOCCER_TEAM_FULL_TIME_WINNER | WINNER/FULL_TIME | 27 | Will Stade Brestois 29 win against Olympique de Marseille in |  | atc-lg1-sbr-olm-2027-01-02-sbr (team 25614) @0.36; atc-lg1-sbr-olm-2027-01-02-sbr (team 25 |
 
 ## All leagues
@@ -364,7 +364,6 @@
 | atpdb | ATP Doubles | True |
 | iris | Irish Open | True |
 | britmast | British Masters | True |
-| dubadese | Dubai Desert Classic | True |
 | utr | UTR | True |
 | bbl | Basketball Bundesliga | True |
 | dwcs | Dana White's Contender Series | True |
@@ -376,6 +375,7 @@
 | nexocham | Nexo Championship | True |
 | county | County Championship | True |
 | bankutah | Bank of Utah Championship | True |
+| dubadese | Dubai Desert Classic | True |
 | cmpcup | Campeones Cup | True |
 | nbl | Australia NBL | True |
 | nwarkach | NW Arkansas Championship | True |
@@ -429,11 +429,11 @@
 | bsl | Turkey BSL | True |
 | lba | Italy LBA Serie A | True |
 | lkl | Lithuania LKL | True |
+| mitselec | Mitsubishi Electric Championship | True |
 | buttberm | Butterfield Bermuda Championship | True |
 | lottcham | LOTTE Championship | True |
 | lehivall | Lehigh Valley Classic | True |
 | cnl | CONCACAF Nations League | True |
-| mitselec | Mitsubishi Electric Championship | True |
 | shl | SHL | True |
 | snhl | National League | True |
 | cehl | Czech Extraliga | True |
@@ -571,9 +571,7 @@
 | jpbl2 | Japan B.League One | True |
 | itsc | Supercoppa Italiana | True |
 | austpgac | Australian PGA Championship | True |
-| masttour | Masters Tournament | True |
 | sonycham | Sony Championship Hawaii | True |
-| bahagrea | Bahamas Great Abaco Classic | True |
 | heroworl | Hero World Challenge | True |
 | smat | SMAT | True |
 | maharaja | Maharaja Trophy | True |
@@ -590,12 +588,15 @@
 | npl | NPL | True |
 | shpageeza | Shpageeza Cricket League | True |
 | thait20 | Thailand T20 Super League | True |
+| masttour | Masters Tournament | True |
 | maur | Mauritius Open | True |
+| bahagrea | Bahamas Great Abaco Classic | True |
 | aust | Australian Open | True |
 | nedbgolf | Nedbank Golf Challenge | True |
 | ausodc | Australia One-Day Cup | True |
 | sheffield | Sheffield Shield | True |
 | plunket | Plunket Shield | True |
+| fide | FIDE | True |
 | bahagolf | Bahamas Golf Classic | True |
 | fordtrophy | Ford Trophy | True |
 | hjs | Hallyburton Johnstone Shield Women | True |
