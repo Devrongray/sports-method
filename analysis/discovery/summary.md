@@ -1,222 +1,221 @@
-# Polymarket US discovery 2027-01-01T16:35:25+00:00
+# Polymarket US discovery 2027-01-02T15:15:54+00:00
 
-474 leagues listed.
+475 leagues listed.
 
 | Sport | Slug | Listed | Events | Next 36h | Main lines to record (next 36h) | Unclassified types | Note |
 |---|---|---|---|---|---|---|---|
 | mlb | mlb | yes | 0 | 0 | 0 | - | candidates: mlb |
-| nba | nba | yes | 44 | 16 | 388 | BASKETBALL_PLAYER_ASSISTS, BASKETBALL_PLAYER_POINTS, BASKETBALL_PLAYER_REBOUNDS, BASKETBALL_TEAM_TOTAL_POINTS, BASKETBALL_TEAM_TOTAL_POINTS_FIRST_HALF, BASKETBALL_PLAYER_THREES, BASKETBALL_PLAYER_POINTS_REBOUNDS_ASSISTS, BASKETBALL_PLAYER_BLOCKS, BASKETBALL_GAME_RACE_TO_POINTS, BASKETBALL_PLAYER_DOUBLE_DOUBLE, BASKETBALL_PLAYER_STEALS, BASKETBALL_TEAM_TOTAL_POINTS_SECOND_HALF, BASKETBALL_GAME_WINNING_MARGIN, BASKETBALL_PLAYER_TRIPLE_DOUBLE, BASKETBALL_GAME_OVERTIME |  |
-| ncaab | cbb | yes | 692 | 149 | 219 | BASKETBALL_TEAM_TOTAL_POINTS, BASKETBALL_GAME_RACE_TO_POINTS |  |
-| nhl | nhl | yes | 40 | 19 | 399 | HOCKEY_TEAM_TOTAL_GOALS, HOCKEY_TEAM_SAVES, HOCKEY_PLAYER_POINTS, HOCKEY_PLAYER_ASSISTS, HOCKEY_PLAYER_GOALS, HOCKEY_GAME_OVERTIME |  |
-| nfl | nfl | yes | 15 | 2 | 14 | FOOTBALL_PLAYER_PASSING_YARDS, FOOTBALL_PLAYER_RECEIVING_YARDS, FOOTBALL_PLAYER_RUSHING_YARDS, FOOTBALL_PLAYER_RUSHING_ATTEMPTS, FOOTBALL_PLAYER_RECEPTIONS, FOOTBALL_TEAM_TOTAL_OFFENSIVE_YARDS, FOOTBALL_TEAM_TOTAL_FIELD_GOALS_MADE, FOOTBALL_PLAYER_PASSING_TOUCHDOWNS, FOOTBALL_GAME_RACE_TO_POINTS, FOOTBALL_PLAYER_MOST_PASSING_YARDS, FOOTBALL_PLAYER_PASSING_ATTEMPTS, FOOTBALL_PLAYER_LONGEST_RECEPTION, FOOTBALL_GAME_FIRST_SCORE, FOOTBALL_TEAM_TOTAL_TOUCHDOWNS, FOOTBALL_GAME_FIRST_TOUCHDOWN, FOOTBALL_PLAYER_PASSING_COMPLETIONS, FOOTBALL_PLAYER_FANTASY_POINTS_PPR, FOOTBALL_GAME_DOUBLE_RESULT, FOOTBALL_PLAYER_INTERCEPTIONS_THROWN, FOOTBALL_PLAYER_TOUCHDOWNS, FOOTBALL_GAME_TOTAL_TWO_POINT_CONVERSIONS, FOOTBALL_GAME_EXACT_MARGIN, FOOTBALL_PLAYER_TEAM_FIRST_TOUCHDOWN, FOOTBALL_GAME_TOTAL_DEFENSIVE_SPECIAL_TEAMS_TOUCHDOWNS, FOOTBALL_PLAYER_FIRST_TOUCHDOWN, FOOTBALL_GAME_SAFETY, FOOTBALL_GAME_OVERTIME, FOOTBALL_PLAYER_SCRIMMAGE_YARDS |  |
-| cs2 | cs2 | yes | 17 | 11 | 39 | - |  |
+| nba | nba | yes | 50 | 18 | 482 | BASKETBALL_PLAYER_ASSISTS, BASKETBALL_PLAYER_POINTS, BASKETBALL_PLAYER_REBOUNDS, BASKETBALL_TEAM_TOTAL_POINTS, BASKETBALL_PLAYER_THREES, BASKETBALL_PLAYER_POINTS_REBOUNDS_ASSISTS, BASKETBALL_TEAM_TOTAL_POINTS_FIRST_HALF, BASKETBALL_PLAYER_STEALS, BASKETBALL_GAME_RACE_TO_POINTS, BASKETBALL_PLAYER_BLOCKS, BASKETBALL_TEAM_TOTAL_POINTS_SECOND_HALF, BASKETBALL_PLAYER_DOUBLE_DOUBLE, BASKETBALL_GAME_WINNING_MARGIN, BASKETBALL_GAME_OVERTIME, BASKETBALL_PLAYER_TRIPLE_DOUBLE |  |
+| ncaab | cbb | yes | 822 | 162 | 647 | BASKETBALL_TEAM_TOTAL_POINTS |  |
+| nhl | nhl | yes | 39 | 19 | 399 | HOCKEY_TEAM_TOTAL_GOALS, HOCKEY_TEAM_SAVES, HOCKEY_PLAYER_POINTS, HOCKEY_PLAYER_ASSISTS, HOCKEY_PLAYER_GOALS, HOCKEY_GAME_OVERTIME |  |
+| nfl | nfl | yes | 15 | 14 | 98 | FOOTBALL_PLAYER_RECEIVING_YARDS, FOOTBALL_PLAYER_RUSHING_YARDS, FOOTBALL_PLAYER_RUSHING_ATTEMPTS, FOOTBALL_PLAYER_RECEPTIONS, FOOTBALL_TEAM_TOTAL_OFFENSIVE_YARDS, FOOTBALL_PLAYER_PASSING_ATTEMPTS, FOOTBALL_PLAYER_PASSING_YARDS, FOOTBALL_TEAM_TOTAL_FIELD_GOALS_MADE, FOOTBALL_PLAYER_PASSING_TOUCHDOWNS, FOOTBALL_GAME_RACE_TO_POINTS, FOOTBALL_PLAYER_MOST_PASSING_YARDS, FOOTBALL_PLAYER_LONGEST_RECEPTION, FOOTBALL_PLAYER_PASSING_COMPLETIONS, FOOTBALL_GAME_FIRST_SCORE, FOOTBALL_TEAM_TOTAL_TOUCHDOWNS, FOOTBALL_GAME_FIRST_TOUCHDOWN, FOOTBALL_PLAYER_FANTASY_POINTS_PPR, FOOTBALL_GAME_DOUBLE_RESULT, FOOTBALL_PLAYER_INTERCEPTIONS_THROWN, FOOTBALL_PLAYER_TOUCHDOWNS, FOOTBALL_PLAYER_TEAM_FIRST_TOUCHDOWN, FOOTBALL_GAME_TOTAL_TWO_POINT_CONVERSIONS, FOOTBALL_GAME_EXACT_MARGIN, FOOTBALL_GAME_TOTAL_DEFENSIVE_SPECIAL_TEAMS_TOUCHDOWNS, FOOTBALL_PLAYER_FIRST_TOUCHDOWN, FOOTBALL_GAME_SAFETY, FOOTBALL_GAME_OVERTIME, FOOTBALL_PLAYER_SCRIMMAGE_YARDS |  |
+| cs2 | cs2 | yes | 19 | 16 | 68 | - |  |
 | lol | lol | yes | 0 | 0 | 0 | - | candidates: etpl, nbasl, lol, blw, mlc, mlp, cpl, spl, egpl, sclc, kl1, cpbl, swsl, swcl, t20gsl |
-| epl | epl | yes | 20 | 8 | 96 | SOCCER_GAME_EXACT_SCORE, SOCCER_GAME_FIRST_TEAM_TO_SCORE, SOCCER_GAME_FIRST_HALF_EXACT_SCORE, SOCCER_GAME_SECOND_HALF_BTTS, SOCCER_GAME_SECOND_HALF_FIRST_TEAM_TO_SCORE, SOCCER_TEAM_TOTAL_GOALS, SOCCER_TEAM_TOTAL_GOALS_FIRST_HALF, SOCCER_GAME_TOTAL_CORNERS, SOCCER_GAME_FIRST_HALF_FIRST_TEAM_TO_SCORE, SOCCER_GAME_BTTS, SOCCER_PLAYER_GOALS, SOCCER_GAME_FIRST_HALF_BTTS |  |
-| laliga | lal | yes | 13 | 4 | 48 | SOCCER_PLAYER_GOALS, SOCCER_GAME_EXACT_SCORE, SOCCER_GAME_TOTAL_CORNERS, SOCCER_GAME_BTTS, SOCCER_GAME_FIRST_TEAM_TO_SCORE, SOCCER_TEAM_TOTAL_GOALS_FIRST_HALF, SOCCER_GAME_FIRST_HALF_EXACT_SCORE, SOCCER_TEAM_TOTAL_GOALS, SOCCER_GAME_FIRST_HALF_BTTS, SOCCER_GAME_SECOND_HALF_BTTS |  |
-| bundesliga | bun | yes | 6 | 0 | 0 | - |  |
-| seriea | sea | yes | 21 | 5 | 60 | SOCCER_PLAYER_GOALS, SOCCER_TEAM_TOTAL_GOALS, SOCCER_GAME_EXACT_SCORE, SOCCER_GAME_SECOND_HALF_BTTS, SOCCER_GAME_BTTS, SOCCER_GAME_TOTAL_CORNERS, SOCCER_GAME_FIRST_HALF_BTTS, SOCCER_GAME_FIRST_TEAM_TO_SCORE, SOCCER_TEAM_TOTAL_GOALS_FIRST_HALF |  |
-| ligue1 | lg1 | yes | 9 | 5 | 60 | SOCCER_GAME_TOTAL_CORNERS, SOCCER_GAME_EXACT_SCORE, SOCCER_GAME_FIRST_TEAM_TO_SCORE, SOCCER_GAME_FIRST_HALF_BTTS, SOCCER_TEAM_TOTAL_GOALS, SOCCER_GAME_BTTS, SOCCER_TEAM_TOTAL_GOALS_FIRST_HALF, SOCCER_GAME_SECOND_HALF_BTTS, SOCCER_PLAYER_GOALS |  |
+| epl | epl | yes | 18 | 3 | 36 | SOCCER_PLAYER_GOALS, SOCCER_GAME_FIRST_TEAM_TO_SCORE, SOCCER_TEAM_TOTAL_GOALS_FIRST_HALF, SOCCER_GAME_TOTAL_CORNERS, SOCCER_GAME_FIRST_HALF_EXACT_SCORE, SOCCER_TEAM_TOTAL_GOALS, SOCCER_GAME_EXACT_SCORE, SOCCER_GAME_FIRST_HALF_FIRST_TEAM_TO_SCORE, SOCCER_GAME_SECOND_HALF_BTTS, SOCCER_GAME_SECOND_HALF_FIRST_TEAM_TO_SCORE, SOCCER_GAME_FIRST_HALF_BTTS, SOCCER_GAME_BTTS |  |
+| laliga | lal | yes | 14 | 7 | 84 | SOCCER_PLAYER_GOALS, SOCCER_GAME_EXACT_SCORE, SOCCER_GAME_FIRST_HALF_EXACT_SCORE, SOCCER_TEAM_TOTAL_GOALS, SOCCER_GAME_TOTAL_CORNERS, SOCCER_GAME_SECOND_HALF_BTTS, SOCCER_TEAM_TOTAL_GOALS_FIRST_HALF, SOCCER_GAME_BTTS, SOCCER_GAME_FIRST_HALF_BTTS, SOCCER_GAME_FIRST_TEAM_TO_SCORE |  |
+| bundesliga | bun | yes | 8 | 0 | 0 | - |  |
+| seriea | sea | yes | 25 | 7 | 84 | SOCCER_PLAYER_GOALS, SOCCER_TEAM_TOTAL_GOALS, SOCCER_GAME_TOTAL_CORNERS, SOCCER_GAME_EXACT_SCORE, SOCCER_TEAM_TOTAL_GOALS_FIRST_HALF, SOCCER_GAME_FIRST_TEAM_TO_SCORE, SOCCER_GAME_FIRST_HALF_BTTS, SOCCER_GAME_SECOND_HALF_BTTS, SOCCER_GAME_BTTS |  |
+| ligue1 | lg1 | yes | 9 | 9 | 108 | SOCCER_GAME_TOTAL_CORNERS, SOCCER_GAME_EXACT_SCORE, SOCCER_GAME_FIRST_TEAM_TO_SCORE, SOCCER_GAME_FIRST_HALF_BTTS, SOCCER_TEAM_TOTAL_GOALS, SOCCER_GAME_BTTS, SOCCER_TEAM_TOTAL_GOALS_FIRST_HALF, SOCCER_GAME_SECOND_HALF_BTTS, SOCCER_PLAYER_GOALS |  |
 
 ## Market types seen, with one example each
 
 | Sport | Raw type | Class/segment | Count | Example question | Line | Sides |
 |---|---|---|---|---|---|---|
-| nba | BASKETBALL_GAME_OVERTIME | OTHER/UNKNOWN | 16 | Will CLE Cavaliers vs. CHA Hornets go to overtime? | 0.5 | astatc-nba-cle-cha-2027-01-02-ot @0.01; astatc-nba-cle-cha-2027-01-02-ot @0.10 |
-| nba | BASKETBALL_GAME_RACE_TO_POINTS | OTHER/UNKNOWN | 464 | Will the DEN Nuggets reach 10 points before the NY Knicks? | 10 | astatc-nba-ny-den-2027-01-02-race10-den (team 40) @0.49; astatc-nba-ny-den-2027-01-02-race |
-| nba | BASKETBALL_GAME_WINNING_MARGIN | OTHER/UNKNOWN | 160 | Will the SA Spurs beat the WAS Wizards by 21+ points? |  | astatc-nba-sa-was-2027-01-01-wm-sa-21p @0.24; astatc-nba-sa-was-2027-01-01-wm-sa-21p @0.25 |
-| nba | BASKETBALL_PLAYER_ASSISTS | OTHER/UNKNOWN | 242 | Will Jalen Duren record at least 2 assists in ORL Magic vs.  | 2 | astatc-nba-orl-det-2027-01-01-ast-jaldur-gte2 (team 23) @0.49; astatc-nba-orl-det-2027-01- |
-| nba | BASKETBALL_PLAYER_BLOCKS | OTHER/UNKNOWN | 98 | Will Victor Wembanyama record at least 2 blocks in SA Spurs  | 2 | astatc-nba-sa-was-2027-01-01-blk-vicwem-gte2 (team 33) @0.78; astatc-nba-sa-was-2027-01-01 |
-| nba | BASKETBALL_PLAYER_DOUBLE_DOUBLE | OTHER/UNKNOWN | 42 | Will Kel'el Ware record a double-double in PHI 76ers vs. MIL |  | astatc-nba-phi-mil-2027-01-01-dd-kelwar (team 41) @0.49; astatc-nba-phi-mil-2027-01-01-dd- |
-| nba | BASKETBALL_PLAYER_POINTS | OTHER/UNKNOWN | 305 | Will Lauri Markkanen record at least 20 points in BOS Celtic | 20 | astatc-nba-bos-uta-2027-01-01-pts-laumar-gte20 (team 35) @0.49; astatc-nba-bos-uta-2027-01 |
-| nba | BASKETBALL_PLAYER_POINTS_REBOUNDS_ASSISTS | OTHER/UNKNOWN | 303 | Will Stephon Castle record at least 20 combined points, rebo | 20 | astatc-nba-sa-was-2027-01-01-pra-stecas-gte20 (team 33) @0.86; astatc-nba-sa-was-2027-01-0 |
-| nba | BASKETBALL_PLAYER_REBOUNDS | OTHER/UNKNOWN | 310 | Will Victor Wembanyama record at least 4 total rebounds in S | 4 | astatc-nba-sa-was-2027-01-01-reb-vicwem-gte4 (team 33) @0.98; astatc-nba-sa-was-2027-01-01 |
-| nba | BASKETBALL_PLAYER_STEALS | OTHER/UNKNOWN | 154 | Will Devin Vassell record at least 1 steals in SA Spurs vs.  | 1 | astatc-nba-sa-was-2027-01-01-stl-devvas-gte1 (team 33) @0.74; astatc-nba-sa-was-2027-01-01 |
-| nba | BASKETBALL_PLAYER_THREES | OTHER/UNKNOWN | 305 | Will Alperen Sengun record at least 1 three-point field goal | 1 | astatc-nba-dal-hou-2027-01-01-3pm-alpsen-gte1 (team 18) @0.49; astatc-nba-dal-hou-2027-01- |
-| nba | BASKETBALL_PLAYER_TRIPLE_DOUBLE | OTHER/UNKNOWN | 6 | Will Stephon Castle record a triple-double in SA Spurs vs. W |  | astatc-nba-sa-was-2027-01-01-td-stecas (team 33) @0.02; astatc-nba-sa-was-2027-01-01-td-st |
-| nba | BASKETBALL_TEAM_FIRST_HALF_SPREAD | SPREAD/FIRST_HALF | 114 | Will the SA Spurs cover -7.5 vs the WAS Wizards in the first | -7.5 | asc-nba-sa-was-2027-01-01-fh-neg-7pt5 (team 33) @0.50; asc-nba-sa-was-2027-01-01-fh-neg-7p |
-| nba | BASKETBALL_TEAM_FIRST_HALF_TOTAL | TOTAL/FIRST_HALF | 102 | Will the first half total in SA Spurs vs. WAS Wizards be mor | 112.5 | tsc-nba-sa-was-2027-01-01-fh-112pt5 @0.47; tsc-nba-sa-was-2027-01-01-fh-112pt5 @0.48 |
-| nba | BASKETBALL_TEAM_FIRST_HALF_WINNER | WINNER/FIRST_HALF | 48 | Will the SA Spurs win the first half vs the WAS Wizards? |  | atc-nba-sa-was-2027-01-01-fh-sa (team 33) @0.74; atc-nba-sa-was-2027-01-01-fh-sa (team 33) |
-| nba | BASKETBALL_TEAM_FIRST_QUARTER_SPREAD | SPREAD/FIRST_QUARTER | 60 | Will the SA Spurs cover -4.5 vs the WAS Wizards in the first | -4.5 | asc-nba-sa-was-2027-01-01-q1-neg-4pt5 (team 33) @0.49; asc-nba-sa-was-2027-01-01-q1-neg-4p |
-| nba | BASKETBALL_TEAM_FIRST_QUARTER_TOTAL | TOTAL/FIRST_QUARTER | 78 | Will the first quarter total in SA Spurs vs. WAS Wizards be  | 56.5 | tsc-nba-sa-was-2027-01-01-q1-56pt5 @0.48; tsc-nba-sa-was-2027-01-01-q1-56pt5 @0.49 |
-| nba | BASKETBALL_TEAM_FIRST_QUARTER_WINNER | WINNER/FIRST_QUARTER | 48 | Will the SA Spurs win the first quarter vs the WAS Wizards? |  | atc-nba-sa-was-2027-01-01-q1-sa (team 33) @0.67; atc-nba-sa-was-2027-01-01-q1-sa (team 33) |
-| nba | BASKETBALL_TEAM_FOURTH_QUARTER_SPREAD | SPREAD/FOURTH_QUARTER | 72 | Will the SA Spurs cover -2.5 vs the WAS Wizards in the fourt | -2.5 | asc-nba-sa-was-2027-01-01-q4-neg-2pt5 (team 33) @0.44; asc-nba-sa-was-2027-01-01-q4-neg-2p |
-| nba | BASKETBALL_TEAM_FOURTH_QUARTER_TOTAL | TOTAL/FOURTH_QUARTER | 78 | Will the fourth quarter total in SA Spurs vs. WAS Wizards be | 51.5 | tsc-nba-sa-was-2027-01-01-q4-51pt5 @0.51; tsc-nba-sa-was-2027-01-01-q4-51pt5 @0.52 |
-| nba | BASKETBALL_TEAM_FOURTH_QUARTER_WINNER | WINNER/FOURTH_QUARTER | 48 | Will the SA Spurs win the fourth quarter vs the WAS Wizards? |  | atc-nba-sa-was-2027-01-01-q4-sa (team 33) @0.58; atc-nba-sa-was-2027-01-01-q4-sa (team 33) |
-| nba | BASKETBALL_TEAM_FULL_GAME_SPREAD | SPREAD/FULL_GAME | 203 | Will the SA Spurs cover -12.5 vs the WAS Wizards in SA Spurs | -12.5 | asc-nba-sa-was-2027-01-01-neg-12pt5 (team 33) @0.50; asc-nba-sa-was-2027-01-01-neg-12pt5 ( |
-| nba | BASKETBALL_TEAM_FULL_GAME_TOTAL | TOTAL/FULL_GAME | 184 | Will the total in SA Spurs vs. WAS Wizards be more than 215. | 215.5 | tsc-nba-sa-was-2027-01-01-215pt5 @0.52; tsc-nba-sa-was-2027-01-01-215pt5 @0.53 |
-| nba | BASKETBALL_TEAM_FULL_GAME_WINNER | WINNER/FULL_GAME | 44 | Who will win in the upcoming basketball event SA Spurs vs WA |  | aec-nba-sa-was-2027-01-01-v2 (team 33) @0.85; aec-nba-sa-was-2027-01-01-v2 (team 36) @0.85 |
-| nba | BASKETBALL_TEAM_SECOND_HALF_SPREAD | SPREAD/SECOND_HALF | 114 | Will the SA Spurs cover -4.5 vs the WAS Wizards in the secon | -4.5 | asc-nba-sa-was-2027-01-01-sh-neg-4pt5 (team 33) @0.48; asc-nba-sa-was-2027-01-01-sh-neg-4p |
-| nba | BASKETBALL_TEAM_SECOND_HALF_TOTAL | TOTAL/SECOND_HALF | 114 | Will the second half total in SA Spurs vs. WAS Wizards be mo | 106.5 | tsc-nba-sa-was-2027-01-01-sh-106pt5 @0.47; tsc-nba-sa-was-2027-01-01-sh-106pt5 @0.48 |
-| nba | BASKETBALL_TEAM_SECOND_HALF_WINNER | WINNER/SECOND_HALF | 48 | Will the SA Spurs win the second half vs the WAS Wizards? |  | atc-nba-sa-was-2027-01-01-sh-sa (team 33) @0.65; atc-nba-sa-was-2027-01-01-sh-sa (team 33) |
-| nba | BASKETBALL_TEAM_SECOND_QUARTER_SPREAD | SPREAD/SECOND_QUARTER | 72 | Will the SA Spurs cover -3.5 vs the WAS Wizards in the secon | -3.5 | asc-nba-sa-was-2027-01-01-q2-neg-3pt5 (team 33) @0.47; asc-nba-sa-was-2027-01-01-q2-neg-3p |
-| nba | BASKETBALL_TEAM_SECOND_QUARTER_TOTAL | TOTAL/SECOND_QUARTER | 78 | Will the second quarter total in SA Spurs vs. WAS Wizards be | 55.5 | tsc-nba-sa-was-2027-01-01-q2-55pt5 @0.49; tsc-nba-sa-was-2027-01-01-q2-55pt5 @0.50 |
-| nba | BASKETBALL_TEAM_SECOND_QUARTER_WINNER | WINNER/SECOND_QUARTER | 48 | Will the SA Spurs win the second quarter vs the WAS Wizards? |  | atc-nba-sa-was-2027-01-01-q2-sa (team 33) @0.61; atc-nba-sa-was-2027-01-01-q2-sa (team 33) |
-| nba | BASKETBALL_TEAM_THIRD_QUARTER_SPREAD | SPREAD/THIRD_QUARTER | 72 | Will the SA Spurs cover -3.5 vs the WAS Wizards in the third | -3.5 | asc-nba-sa-was-2027-01-01-q3-neg-3pt5 (team 33) @0.51; asc-nba-sa-was-2027-01-01-q3-neg-3p |
-| nba | BASKETBALL_TEAM_THIRD_QUARTER_TOTAL | TOTAL/THIRD_QUARTER | 78 | Will the third quarter total in SA Spurs vs. WAS Wizards be  | 53.5 | tsc-nba-sa-was-2027-01-01-q3-53pt5 @0.51; tsc-nba-sa-was-2027-01-01-q3-53pt5 @0.52 |
-| nba | BASKETBALL_TEAM_THIRD_QUARTER_WINNER | WINNER/THIRD_QUARTER | 48 | Will the SA Spurs win the third quarter vs the WAS Wizards? |  | atc-nba-sa-was-2027-01-01-q3-sa (team 33) @0.60; atc-nba-sa-was-2027-01-01-q3-sa (team 33) |
-| nba | BASKETBALL_TEAM_TOTAL_POINTS | OTHER/UNKNOWN | 228 | Will SA Spurs score more than 115.5 points in SA Spurs vs. W | 115.5 | tsc-nba-sa-was-2027-01-01-tt-sa-fg-115pt5 (team 33) @0.49; tsc-nba-sa-was-2027-01-01-tt-sa |
-| nba | BASKETBALL_TEAM_TOTAL_POINTS_FIRST_HALF | OTHER/UNKNOWN | 132 | Will WAS Wizards score more than 41.5 points in the first ha | 41.5 | tsc-nba-sa-was-2027-01-01-tt-was-fh-41pt5 (team 36) @0.88; tsc-nba-sa-was-2027-01-01-tt-wa |
-| nba | BASKETBALL_TEAM_TOTAL_POINTS_SECOND_HALF | OTHER/UNKNOWN | 60 | Will WAS Wizards score more than 47.5 points in the second h | 47.5 | tsc-nba-sa-was-2027-01-01-tt-was-sh-47pt5 (team 36) @0.64; tsc-nba-sa-was-2027-01-01-tt-wa |
-| ncaab | BASKETBALL_GAME_RACE_TO_POINTS | OTHER/UNKNOWN | 20 | Will UIC reach 50 points before Belmont? | 50 | astatc-cbb-illchi-belm-2027-01-01-race50-illchi (team 1816) @0.46; astatc-cbb-illchi-belm- |
-| ncaab | BASKETBALL_TEAM_FIRST_HALF_SPREAD | SPREAD/FIRST_HALF | 60 | Will UNC Asheville cover +0.5 vs USC Upstate in the first ha | 0.5 | asc-cbb-ncashe-scup-2027-01-01-fh-pos-0pt5 (team 1739) @0.51; asc-cbb-ncashe-scup-2027-01- |
-| ncaab | BASKETBALL_TEAM_FIRST_HALF_TOTAL | TOTAL/FIRST_HALF | 60 | Will the first half total in UNC Asheville vs. USC Upstate b | 68.5 | tsc-cbb-ncashe-scup-2027-01-01-fh-68pt5 @0.43; tsc-cbb-ncashe-scup-2027-01-01-fh-68pt5 @0. |
-| ncaab | BASKETBALL_TEAM_FULL_GAME_SPREAD | SPREAD/FULL_GAME | 560 | Will UNC Asheville cover -1.5 vs USC Upstate in UNC Ashevill | -1.5 | asc-cbb-ncashe-scup-2027-01-01-neg-1pt5 (team 1739) @0.47; asc-cbb-ncashe-scup-2027-01-01- |
-| ncaab | BASKETBALL_TEAM_FULL_GAME_TOTAL | TOTAL/FULL_GAME | 589 | Will the total in UNC Asheville vs. USC Upstate be more than | 143.5 | tsc-cbb-ncashe-scup-2027-01-01-143pt5 @0.50; tsc-cbb-ncashe-scup-2027-01-01-143pt5 @0.52 |
-| ncaab | BASKETBALL_TEAM_FULL_GAME_WINNER | WINNER/FULL_GAME | 692 | Who will win in the upcoming basketball event UNC Asheville  |  | aec-cbb-ncashe-scup-2027-01-01 (team 1739) @0.50; aec-cbb-ncashe-scup-2027-01-01 (team 170 |
-| ncaab | BASKETBALL_TEAM_TOTAL_POINTS | OTHER/UNKNOWN | 72 | Will UNC Asheville score more than 72.5 points in UNC Ashevi | 72.5 | tsc-cbb-ncashe-scup-2027-01-01-tt-ncashe-fg-72pt5 (team 1739) @0.46; tsc-cbb-ncashe-scup-2 |
-| nhl | HOCKEY_GAME_OVERTIME | OTHER/UNKNOWN | 19 | Will the NHL hockey game between Panthers and Predators on 2 | 0.5 | astatc-nhl-fla-nas-2027-01-01-ot (team 1504) @0.23; astatc-nhl-fla-nas-2027-01-01-ot (team |
-| nhl | HOCKEY_PLAYER_ASSISTS | OTHER/UNKNOWN | 160 | Will Matthew Tkachuk record at least 1 assists in FLA vs NSH | 1 | astatc-nhl-fla-nas-2027-01-01-ast-mattka-gte1 (team 1491) @0.49; astatc-nhl-fla-nas-2027-0 |
-| nhl | HOCKEY_PLAYER_GOALS | OTHER/UNKNOWN | 192 | Will Filip Forsberg record at least 1 goals in FLA vs NSH? | 1 | astatc-nhl-fla-nas-2027-01-01-goals-filfor-gte1 (team 1504) @0.38; astatc-nhl-fla-nas-2027 |
-| nhl | HOCKEY_PLAYER_POINTS | OTHER/UNKNOWN | 207 | Will Frank Nazar record at least 1 points in BOS vs CHI? | 1 | astatc-nhl-bos-chi-2027-01-01-pts-franaz-gte1 (team 1500) @0.52; astatc-nhl-bos-chi-2027-0 |
-| nhl | HOCKEY_TEAM_FIRST_PERIOD_SPREAD | SPREAD/FIRST_PERIOD | 38 | Will FLA Panthers cover -1.5 vs NSH Predators in the first p | -1.5 | asc-nhl-fla-nas-2027-01-01-p1-neg-1pt5 (team 1491) @0.11; asc-nhl-fla-nas-2027-01-01-p1-ne |
-| nhl | HOCKEY_TEAM_FIRST_PERIOD_TOTAL | TOTAL/FIRST_PERIOD | 76 | Will FLA vs NSH have more than 1.5 goals in the first period | 1.5 | tsc-nhl-fla-nas-2027-01-01-p1-1pt5 @0.53; tsc-nhl-fla-nas-2027-01-01-p1-1pt5 @0.54 |
-| nhl | HOCKEY_TEAM_FIRST_PERIOD_WINNER | WINNER/FIRST_PERIOD | 57 | Will FLA Panthers win the first period of FLA vs NSH? |  | atc-nhl-fla-nas-2027-01-01-p1-fla (team 1491) @0.36; atc-nhl-fla-nas-2027-01-01-p1-fla (te |
-| nhl | HOCKEY_TEAM_FULL_GAME_SPREAD | SPREAD/FULL_GAME | 114 | Will the FLA Panthers cover -1.5 vs the NSH Predators in FLA | -1.5 | asc-nhl-fla-nas-2027-01-01-neg-1pt5 (team 1491) @0.34; asc-nhl-fla-nas-2027-01-01-neg-1pt5 |
-| nhl | HOCKEY_TEAM_FULL_GAME_TOTAL | TOTAL/FULL_GAME | 152 | Will the total in FLA vs NSH be more than 6.5? | 6.5 | tsc-nhl-fla-nas-2027-01-01-6pt5 @0.46; tsc-nhl-fla-nas-2027-01-01-6pt5 @0.47 |
-| nhl | HOCKEY_TEAM_FULL_GAME_WINNER | WINNER/FULL_GAME | 40 | Who will win in the upcoming hockey event FLA Panthers vs NS |  | aec-nhl-fla-nas-2027-01-01 (team 1491) @0.57; aec-nhl-fla-nas-2027-01-01 (team 1504) @0.58 |
-| nhl | HOCKEY_TEAM_REGULATION_WINNER | WINNER/REGULATION | 57 | Will FLA Panthers lead after regulation of FLA vs NSH? |  | atc-nhl-fla-nas-2027-01-01-reg-fla (team 1491) @0.43; atc-nhl-fla-nas-2027-01-01-reg-fla ( |
-| nhl | HOCKEY_TEAM_SAVES | OTHER/UNKNOWN | 20 | Will NSH Predators record 22 or more saves in FLA vs NSH? | 22 | astatc-nhl-fla-nas-2027-01-01-saves-nas-gte22 (team 1504) @0.74; astatc-nhl-fla-nas-2027-0 |
-| nhl | HOCKEY_TEAM_SECOND_PERIOD_SPREAD | SPREAD/SECOND_PERIOD | 38 | Will FLA Panthers cover -1.5 vs NSH Predators in the second  | -1.5 | asc-nhl-fla-nas-2027-01-01-p2-neg-1pt5 (team 1491) @0.14; asc-nhl-fla-nas-2027-01-01-p2-ne |
-| nhl | HOCKEY_TEAM_SECOND_PERIOD_TOTAL | TOTAL/SECOND_PERIOD | 76 | Will FLA vs NSH have more than 1.5 goals in the second perio | 1.5 | tsc-nhl-fla-nas-2027-01-01-p2-1pt5 @0.62; tsc-nhl-fla-nas-2027-01-01-p2-1pt5 @0.63 |
-| nhl | HOCKEY_TEAM_SECOND_PERIOD_WINNER | WINNER/SECOND_PERIOD | 57 | Will FLA Panthers win the second period of FLA vs NSH? |  | atc-nhl-fla-nas-2027-01-01-p2-fla (team 1491) @0.38; atc-nhl-fla-nas-2027-01-01-p2-fla (te |
-| nhl | HOCKEY_TEAM_THIRD_PERIOD_SPREAD | SPREAD/THIRD_PERIOD | 38 | Will FLA Panthers cover -1.5 vs NSH Predators in the third p | -1.5 | asc-nhl-fla-nas-2027-01-01-p3-neg-1pt5 (team 1491) @0.16; asc-nhl-fla-nas-2027-01-01-p3-ne |
-| nhl | HOCKEY_TEAM_THIRD_PERIOD_TOTAL | TOTAL/THIRD_PERIOD | 76 | Will FLA vs NSH have more than 2.5 goals in the third period | 2.5 | tsc-nhl-fla-nas-2027-01-01-p3-2pt5 @0.40; tsc-nhl-fla-nas-2027-01-01-p3-2pt5 @0.41 |
-| nhl | HOCKEY_TEAM_THIRD_PERIOD_WINNER | WINNER/THIRD_PERIOD | 57 | Will FLA Panthers win the third period of FLA vs NSH? |  | atc-nhl-fla-nas-2027-01-01-p3-fla (team 1491) @0.40; atc-nhl-fla-nas-2027-01-01-p3-fla (te |
-| nhl | HOCKEY_TEAM_TOTAL_GOALS | OTHER/UNKNOWN | 228 | Will PIT Penguins score more than 2.5 goals in MIN vs PIT? | 2.5 | tsc-nhl-min-pit-2027-01-01-tt-pit-2pt5 (team 1497) @0.50; tsc-nhl-min-pit-2027-01-01-tt-pi |
-| nfl | FOOTBALL_GAME_DOUBLE_RESULT | OTHER/UNKNOWN | 18 | Halftime / Full Time: JAX 1H / JAX Game |  | astatc-nfl-was-jax-2027-01-02-htft-home-home @0.47; astatc-nfl-was-jax-2027-01-02-htft-hom |
-| nfl | FOOTBALL_GAME_EXACT_MARGIN | OTHER/UNKNOWN | 14 | Exact Margin of Victory: JAC Jaguars by 15+ |  | astatc-nfl-was-jax-2027-01-02-margin-short-15-plus @0.24; astatc-nfl-was-jax-2027-01-02-ma |
-| nfl | FOOTBALL_GAME_FIRST_HALF_TOTAL | TOTAL/FIRST_HALF | 22 | Will the total in WAS Commanders vs. JAC Jaguars be more tha | 21.5 | tsc-nfl-was-jax-2027-01-02-1h-21pt5 @0.48; tsc-nfl-was-jax-2027-01-02-1h-21pt5 @0.50 |
-| nfl | FOOTBALL_GAME_FIRST_QUARTER_TOTAL | TOTAL/FIRST_QUARTER | 24 | Will the total in WAS Commanders vs. JAC Jaguars be more tha | 7.5 | tsc-nfl-was-jax-2027-01-02-1q-7pt5 @0.46; tsc-nfl-was-jax-2027-01-02-1q-7pt5 @0.50 |
-| nfl | FOOTBALL_GAME_FIRST_SCORE | OTHER/UNKNOWN | 6 | First Team to Score Points: Jacksonville Jaguars |  | astatc-nfl-was-jax-2027-01-02-fs-jax (team 62) @0.35; astatc-nfl-was-jax-2027-01-02-fs-jax |
-| nfl | FOOTBALL_GAME_FIRST_TOUCHDOWN | OTHER/UNKNOWN | 6 | First Team to Score a Touchdown: Jacksonville Jaguars |  | astatc-nfl-was-jax-2027-01-02-ftd-jax (team 62) @0.57; astatc-nfl-was-jax-2027-01-02-ftd-j |
-| nfl | FOOTBALL_GAME_FOURTH_QUARTER_TOTAL | TOTAL/FOURTH_QUARTER | 29 | Will the total in WAS Commanders vs. JAC Jaguars be more tha | 12.5 | tsc-nfl-was-jax-2027-01-02-4q-12pt5 @0.49; tsc-nfl-was-jax-2027-01-02-4q-12pt5 @0.53 |
-| nfl | FOOTBALL_GAME_OVERTIME | OTHER/UNKNOWN | 2 | Overtime?: Over 0.5 | 0.5 | astatc-nfl-was-jax-2027-01-02-ot-0pt5 @0.04; astatc-nfl-was-jax-2027-01-02-ot-0pt5 @0.07 |
-| nfl | FOOTBALL_GAME_RACE_TO_POINTS | OTHER/UNKNOWN | 30 | Race to 35 Points: Neither Team | 35 | astatc-nfl-was-jax-2027-01-02-race35-none @0.77; astatc-nfl-was-jax-2027-01-02-race35-none |
-| nfl | FOOTBALL_GAME_SAFETY | OTHER/UNKNOWN | 2 | Will there be a Safety?: Over 0.5 | 0.5 | astatc-nfl-was-jax-2027-01-02-safety-0pt5 @0.02; astatc-nfl-was-jax-2027-01-02-safety-0pt5 |
-| nfl | FOOTBALL_GAME_SECOND_HALF_TOTAL | TOTAL/SECOND_HALF | 22 | Will the total in WAS Commanders vs. JAC Jaguars be more tha | 21.5 | tsc-nfl-was-jax-2027-01-02-2h-21pt5 @0.47; tsc-nfl-was-jax-2027-01-02-2h-21pt5 @0.51 |
-| nfl | FOOTBALL_GAME_SECOND_QUARTER_TOTAL | TOTAL/SECOND_QUARTER | 28 | Will the total in WAS Commanders vs. JAC Jaguars be more tha | 13.5 | tsc-nfl-was-jax-2027-01-02-2q-13pt5 @0.44; tsc-nfl-was-jax-2027-01-02-2q-13pt5 @0.47 |
-| nfl | FOOTBALL_GAME_THIRD_QUARTER_TOTAL | TOTAL/THIRD_QUARTER | 28 | Will the total in WAS Commanders vs. JAC Jaguars be more tha | 8.5 | tsc-nfl-was-jax-2027-01-02-3q-8pt5 @0.49; tsc-nfl-was-jax-2027-01-02-3q-8pt5 @0.53 |
-| nfl | FOOTBALL_GAME_TOTAL_DEFENSIVE_SPECIAL_TEAMS_TOUCHDOWNS | OTHER/UNKNOWN | 2 | Total Defensive/Special Teams Touchdowns: Over 0.5 | 0.5 | astatc-nfl-was-jax-2027-01-02-dstd-0pt5 @0.19; astatc-nfl-was-jax-2027-01-02-dstd-0pt5 @0. |
-| nfl | FOOTBALL_GAME_TOTAL_TWO_POINT_CONVERSIONS | OTHER/UNKNOWN | 2 | Total Successful Two-Point Conversions: Over 0.5 | 0.5 | astatc-nfl-was-jax-2027-01-02-2pc-0pt5 @0.08; astatc-nfl-was-jax-2027-01-02-2pc-0pt5 @0.30 |
-| nfl | FOOTBALL_PLAYER_FANTASY_POINTS_PPR | OTHER/UNKNOWN | 20 | Will Antonio Williams record 11+ fantasy points (PPR scoring | 11 | astatc-nfl-was-jax-2027-01-02-fpts-antwil-gte11 (team 79) @0.49; astatc-nfl-was-jax-2027-0 |
-| nfl | FOOTBALL_PLAYER_FIRST_TOUCHDOWN | OTHER/UNKNOWN | 48 | Will Bhayshul Tuten score the first touchdown? |  | astatc-nfl-was-jax-2027-01-02-firsttd-bhatut (team 62) @0.14; astatc-nfl-was-jax-2027-01-0 |
-| nfl | FOOTBALL_PLAYER_INTERCEPTIONS_THROWN | OTHER/UNKNOWN | 8 | Will Trevor Lawrence throw 1+ interceptions? | 1 | astatc-nfl-was-jax-2027-01-02-int-trelaw-gte1 (team 62) @0.52; astatc-nfl-was-jax-2027-01- |
-| nfl | FOOTBALL_PLAYER_LONGEST_RECEPTION | OTHER/UNKNOWN | 8 | Will Parker Washington record 25+ longest reception? | 25 | astatc-nfl-was-jax-2027-01-02-lrec-parwas-gte25 (team 62) @0.41; astatc-nfl-was-jax-2027-0 |
-| nfl | FOOTBALL_PLAYER_MOST_PASSING_YARDS | OTHER/UNKNOWN | 4 | Will Trevor Lawrence record the most passing yards? |  | astatc-nfl-was-jax-2027-01-02-mpyd-trelaw (team 62) @0.37; astatc-nfl-was-jax-2027-01-02-m |
-| nfl | FOOTBALL_PLAYER_PASSING_ATTEMPTS | OTHER/UNKNOWN | 12 | Will Trevor Lawrence record 24+ passing attempts? | 24 | astatc-nfl-was-jax-2027-01-02-patt-trelaw-gte24 (team 62) @0.71; astatc-nfl-was-jax-2027-0 |
-| nfl | FOOTBALL_PLAYER_PASSING_COMPLETIONS | OTHER/UNKNOWN | 12 | Will Jayden Daniels record 18+ passing completions? | 18 | astatc-nfl-was-jax-2027-01-02-pcmp-jaydan-gte18 (team 79) @0.59; astatc-nfl-was-jax-2027-0 |
-| nfl | FOOTBALL_PLAYER_PASSING_TOUCHDOWNS | OTHER/UNKNOWN | 16 | Will Trevor Lawrence record 1+ passing touchdowns? | 1 | astatc-nfl-was-jax-2027-01-02-ptd-trelaw-gte1 (team 62) @0.82; astatc-nfl-was-jax-2027-01- |
-| nfl | FOOTBALL_PLAYER_PASSING_YARDS | OTHER/UNKNOWN | 36 | Will Jayden Daniels record 125+ passing yards? | 125 | astatc-nfl-was-jax-2027-01-02-pyd-jaydan-gte125 (team 79) @0.95; astatc-nfl-was-jax-2027-0 |
-| nfl | FOOTBALL_PLAYER_RECEIVING_YARDS | OTHER/UNKNOWN | 197 | Will Noah Gray record 15+ receiving yards? | 15 | astatc-nfl-kc-lac-2027-01-02-recyd-noagra-gte15 (team 63) @0.49; astatc-nfl-kc-lac-2027-01 |
-| nfl | FOOTBALL_PLAYER_RECEPTIONS | OTHER/UNKNOWN | 128 | Will Josh Cameron record 1+ receptions? | 1 | astatc-nfl-was-jax-2027-01-02-rec-joscam-gte1 (team 62) @0.77; astatc-nfl-was-jax-2027-01- |
-| nfl | FOOTBALL_PLAYER_RUSHING_ATTEMPTS | OTHER/UNKNOWN | 33 | Will J.K. Dobbins record 4+ rushing attempts? | 4 | astatc-nfl-was-jax-2027-01-02-ratt-jdob-gte4 (team 62) @0.64; astatc-nfl-was-jax-2027-01-0 |
-| nfl | FOOTBALL_PLAYER_RUSHING_YARDS | OTHER/UNKNOWN | 96 | Will Jayden Daniels record 30+ rushing yards? | 30 | astatc-nfl-was-jax-2027-01-02-ryd-jaydan-gte30 (team 79) @0.49; astatc-nfl-was-jax-2027-01 |
-| nfl | FOOTBALL_PLAYER_SCRIMMAGE_YARDS | OTHER/UNKNOWN | 3 | Will Kenneth Walker record 80+ scrimmage yards? | 80 | astatc-nfl-kc-lac-2027-01-02-scrim-kenwal-gte80 (team 63) @0.65; astatc-nfl-kc-lac-2027-01 |
-| nfl | FOOTBALL_PLAYER_TEAM_FIRST_TOUCHDOWN | OTHER/UNKNOWN | 50 | Will Jacory Croskey-Merritt score the first Washington Comma |  | astatc-nfl-was-jax-2027-01-02-tftd-was-jacomer (team 79) @0.16; astatc-nfl-was-jax-2027-01 |
-| nfl | FOOTBALL_PLAYER_TOUCHDOWNS | OTHER/UNKNOWN | 86 | Will Bhayshul Tuten record 1+ touchdowns? | 1 | astatc-nfl-was-jax-2027-01-02-td-bhatut-gte1 (team 62) @0.51; astatc-nfl-was-jax-2027-01-0 |
-| nfl | FOOTBALL_TEAM_FIRST_HALF_SPREAD | SPREAD/FIRST_HALF | 62 | Will the Washington Commanders cover 4.5 vs the Jacksonville | 4.5 | asc-nfl-was-jax-2027-01-02-1h-pos-4pt5 (team 79) @0.52; asc-nfl-was-jax-2027-01-02-1h-pos- |
-| nfl | FOOTBALL_TEAM_FIRST_HALF_TOTAL | TEAM_TOTAL/FIRST_HALF | 32 | Will Washington Commanders score more than 7.5 points in the | 7.5 | tsc-nfl-was-jax-2027-01-02-tt1h-was-7pt5 (team 79) @0.49; tsc-nfl-was-jax-2027-01-02-tt1h- |
-| nfl | FOOTBALL_TEAM_FIRST_HALF_WINNER | WINNER/FIRST_HALF | 6 | Will Jacksonville Jaguars win the first half? |  | atc-nfl-was-jax-2027-01-02-winner-1h-jax (team 62) @0.61; atc-nfl-was-jax-2027-01-02-winne |
-| nfl | FOOTBALL_TEAM_FIRST_QUARTER_SPREAD | SPREAD/FIRST_QUARTER | 10 | Will the Washington Commanders cover 0.5 vs the Jacksonville | 0.5 | asc-nfl-was-jax-2027-01-02-1q-pos-0pt5 (team 79) @0.44; asc-nfl-was-jax-2027-01-02-1q-pos- |
-| nfl | FOOTBALL_TEAM_FIRST_QUARTER_WINNER | WINNER/FIRST_QUARTER | 6 | Will Jacksonville Jaguars win the first quarter? |  | atc-nfl-was-jax-2027-01-02-winner-1q-jax (team 62) @0.48; atc-nfl-was-jax-2027-01-02-winne |
-| nfl | FOOTBALL_TEAM_FOURTH_QUARTER_SPREAD | SPREAD/FOURTH_QUARTER | 10 | Will the Washington Commanders cover 1.5 vs the Jacksonville | 1.5 | asc-nfl-was-jax-2027-01-02-4q-pos-1pt5 (team 79) @0.50; asc-nfl-was-jax-2027-01-02-4q-pos- |
-| nfl | FOOTBALL_TEAM_FOURTH_QUARTER_WINNER | WINNER/FOURTH_QUARTER | 6 | Will Jacksonville Jaguars win the fourth quarter? |  | atc-nfl-was-jax-2027-01-02-winner-4q-jax (team 62) @0.48; atc-nfl-was-jax-2027-01-02-winne |
-| nfl | FOOTBALL_TEAM_FULL_GAME_SPREAD | SPREAD/FULL_GAME | 82 | Will the Washington Commanders cover 6.5 vs the Jacksonville | 6.5 | asc-nfl-was-jax-2027-01-02-pos-6pt5 (team 79) @0.48; asc-nfl-was-jax-2027-01-02-pos-6pt5 ( |
-| nfl | FOOTBALL_TEAM_FULL_GAME_TOTAL | TOTAL/FULL_GAME | 58 | Will the total in WAS Commanders vs. JAC Jaguars be more tha | 43.5 | tsc-nfl-was-jax-2027-01-02-total-43pt5 @0.49; tsc-nfl-was-jax-2027-01-02-total-43pt5 @0.50 |
+| nba | BASKETBALL_GAME_OVERTIME | OTHER/UNKNOWN | 18 | Will CHA Hornets vs. MIL Bucks go to overtime? | 0.5 | astatc-nba-cha-mil-2027-01-03-ot @0.01; astatc-nba-cha-mil-2027-01-03-ot @0.09 |
+| nba | BASKETBALL_GAME_RACE_TO_POINTS | OTHER/UNKNOWN | 522 | Will the DEN Nuggets reach 10 points before the NY Knicks? | 10 | astatc-nba-ny-den-2027-01-02-race10-den (team 40) @0.49; astatc-nba-ny-den-2027-01-02-race |
+| nba | BASKETBALL_GAME_WINNING_MARGIN | OTHER/UNKNOWN | 180 | Will the CLE Cavaliers beat the CHA Hornets by 6-10 points? |  | astatc-nba-cle-cha-2027-01-02-wm-cle-6-10 @0.14; astatc-nba-cle-cha-2027-01-02-wm-cle-6-10 |
+| nba | BASKETBALL_PLAYER_ASSISTS | OTHER/UNKNOWN | 395 | Will Jaren Jackson Jr. record at least 2 assists in UTA Jazz | 2 | astatc-nba-uta-okc-2027-01-02-ast-jarjac-gte2 (team 35) @0.48; astatc-nba-uta-okc-2027-01- |
+| nba | BASKETBALL_PLAYER_BLOCKS | OTHER/UNKNOWN | 74 | Will Peyton Watson record at least 1 blocks in CLE Cavaliers | 1 | astatc-nba-cle-cha-2027-01-02-blk-peywat-gte1 (team 38) @0.64; astatc-nba-cle-cha-2027-01- |
+| nba | BASKETBALL_PLAYER_DOUBLE_DOUBLE | OTHER/UNKNOWN | 69 | Will Domantas Sabonis record a double-double in SAC Kings vs |  | astatc-nba-sac-pho-2027-01-02-dd-domsab (team 32) @0.48; astatc-nba-sac-pho-2027-01-02-dd- |
+| nba | BASKETBALL_PLAYER_POINTS | OTHER/UNKNOWN | 496 | Will Nicolas Claxton record at least 10 points in LA Lakers  | 10 | astatc-nba-lal-chi-2027-01-02-pts-niccla-gte10 (team 37) @0.47; astatc-nba-lal-chi-2027-01 |
+| nba | BASKETBALL_PLAYER_POINTS_REBOUNDS_ASSISTS | OTHER/UNKNOWN | 464 | Will Payton Pritchard record at least 25 combined points, re | 25 | astatc-nba-bos-por-2027-01-02-pra-paypri-gte25 (team 17) @0.47; astatc-nba-bos-por-2027-01 |
+| nba | BASKETBALL_PLAYER_REBOUNDS | OTHER/UNKNOWN | 537 | Will Evan Mobley record at least 2 total rebounds in CLE Cav | 2 | astatc-nba-cle-cha-2027-01-02-reb-evamob-gte2 (team 38) @0.98; astatc-nba-cle-cha-2027-01- |
+| nba | BASKETBALL_PLAYER_STEALS | OTHER/UNKNOWN | 226 | Will Donovan Mitchell record at least 1 steals in CLE Cavali | 1 | astatc-nba-cle-cha-2027-01-02-stl-donmit-gte1 (team 38) @0.76; astatc-nba-cle-cha-2027-01- |
+| nba | BASKETBALL_PLAYER_THREES | OTHER/UNKNOWN | 473 | Will Pascal Siakam record at least 2 three-point field goals | 2 | astatc-nba-min-ind-2027-01-02-3pm-passia-gte2 (team 19) @0.49; astatc-nba-min-ind-2027-01- |
+| nba | BASKETBALL_PLAYER_TRIPLE_DOUBLE | OTHER/UNKNOWN | 13 | Will James Harden record a triple-double in CLE Cavaliers vs |  | astatc-nba-cle-cha-2027-01-02-td-jamhar (team 38) @0.01; astatc-nba-cle-cha-2027-01-02-td- |
+| nba | BASKETBALL_TEAM_FIRST_HALF_SPREAD | SPREAD/FIRST_HALF | 190 | Will the CLE Cavaliers cover -0.5 vs the CHA Hornets in the  | -0.5 | asc-nba-cle-cha-2027-01-02-fh-neg-0pt5 (team 38) @0.50; asc-nba-cle-cha-2027-01-02-fh-neg- |
+| nba | BASKETBALL_TEAM_FIRST_HALF_TOTAL | TOTAL/FIRST_HALF | 170 | Will the first half total in CLE Cavaliers vs. CHA Hornets b | 105.5 | tsc-nba-cle-cha-2027-01-02-fh-105pt5 @0.48; tsc-nba-cle-cha-2027-01-02-fh-105pt5 @0.49 |
+| nba | BASKETBALL_TEAM_FIRST_HALF_WINNER | WINNER/FIRST_HALF | 54 | Will the CLE Cavaliers win the first half vs the CHA Hornets |  | atc-nba-cle-cha-2027-01-02-fh-cle (team 38) @0.49; atc-nba-cle-cha-2027-01-02-fh-cle (team |
+| nba | BASKETBALL_TEAM_FIRST_QUARTER_SPREAD | SPREAD/FIRST_QUARTER | 100 | Will the CLE Cavaliers cover -2.5 vs the CHA Hornets in the  | -2.5 | asc-nba-cle-cha-2027-01-02-q1-neg-2pt5 (team 38) @0.40; asc-nba-cle-cha-2027-01-02-q1-neg- |
+| nba | BASKETBALL_TEAM_FIRST_QUARTER_TOTAL | TOTAL/FIRST_QUARTER | 130 | Will the first quarter total in CLE Cavaliers vs. CHA Hornet | 52.5 | tsc-nba-cle-cha-2027-01-02-q1-52pt5 @0.53; tsc-nba-cle-cha-2027-01-02-q1-52pt5 @0.54 |
+| nba | BASKETBALL_TEAM_FIRST_QUARTER_WINNER | WINNER/FIRST_QUARTER | 54 | Will the CLE Cavaliers win the first quarter vs the CHA Horn |  | atc-nba-cle-cha-2027-01-02-q1-cle (team 38) @0.49; atc-nba-cle-cha-2027-01-02-q1-cle (team |
+| nba | BASKETBALL_TEAM_FOURTH_QUARTER_SPREAD | SPREAD/FOURTH_QUARTER | 120 | Will the CLE Cavaliers cover +1.5 vs the CHA Hornets in the  | 1.5 | asc-nba-cle-cha-2027-01-02-q4-pos-1pt5 (team 38) @0.61; asc-nba-cle-cha-2027-01-02-q4-pos- |
+| nba | BASKETBALL_TEAM_FOURTH_QUARTER_TOTAL | TOTAL/FOURTH_QUARTER | 130 | Will the fourth quarter total in CLE Cavaliers vs. CHA Horne | 54.5 | tsc-nba-cle-cha-2027-01-02-q4-54pt5 @0.49; tsc-nba-cle-cha-2027-01-02-q4-54pt5 @0.50 |
+| nba | BASKETBALL_TEAM_FOURTH_QUARTER_WINNER | WINNER/FOURTH_QUARTER | 54 | Will the CLE Cavaliers win the fourth quarter vs the CHA Hor |  | atc-nba-cle-cha-2027-01-02-q4-cle (team 38) @0.48; atc-nba-cle-cha-2027-01-02-q4-cle (team |
+| nba | BASKETBALL_TEAM_FULL_GAME_SPREAD | SPREAD/FULL_GAME | 335 | Will the CLE Cavaliers cover -2.5 vs the CHA Hornets in CLE  | -2.5 | asc-nba-cle-cha-2027-01-02-neg-2pt5 (team 38) @0.49; asc-nba-cle-cha-2027-01-02-neg-2pt5 ( |
+| nba | BASKETBALL_TEAM_FULL_GAME_TOTAL | TOTAL/FULL_GAME | 307 | Will the total in CLE Cavaliers vs. CHA Hornets be more than | 216.5 | tsc-nba-cle-cha-2027-01-02-216pt5 @0.50; tsc-nba-cle-cha-2027-01-02-216pt5 @0.51 |
+| nba | BASKETBALL_TEAM_FULL_GAME_WINNER | WINNER/FULL_GAME | 50 | Who will win in the upcoming basketball event CLE Cavaliers  |  | aec-nba-cle-cha-2027-01-02-v2 (team 38) @0.56; aec-nba-cle-cha-2027-01-02-v2 (team 16) @0. |
+| nba | BASKETBALL_TEAM_SECOND_HALF_SPREAD | SPREAD/SECOND_HALF | 190 | Will the CLE Cavaliers cover +0.5 vs the CHA Hornets in the  | 0.5 | asc-nba-cle-cha-2027-01-02-sh-pos-0pt5 (team 38) @0.53; asc-nba-cle-cha-2027-01-02-sh-pos- |
+| nba | BASKETBALL_TEAM_SECOND_HALF_TOTAL | TOTAL/SECOND_HALF | 190 | Will the second half total in CLE Cavaliers vs. CHA Hornets  | 110.5 | tsc-nba-cle-cha-2027-01-02-sh-110pt5 @0.51; tsc-nba-cle-cha-2027-01-02-sh-110pt5 @0.52 |
+| nba | BASKETBALL_TEAM_SECOND_HALF_WINNER | WINNER/SECOND_HALF | 54 | Will the CLE Cavaliers win the second half vs the CHA Hornet |  | atc-nba-cle-cha-2027-01-02-sh-cle (team 38) @0.49; atc-nba-cle-cha-2027-01-02-sh-cle (team |
+| nba | BASKETBALL_TEAM_SECOND_QUARTER_SPREAD | SPREAD/SECOND_QUARTER | 120 | Will the CLE Cavaliers cover -1.5 vs the CHA Hornets in the  | -1.5 | asc-nba-cle-cha-2027-01-02-q2-neg-1pt5 (team 38) @0.45; asc-nba-cle-cha-2027-01-02-q2-neg- |
+| nba | BASKETBALL_TEAM_SECOND_QUARTER_TOTAL | TOTAL/SECOND_QUARTER | 130 | Will the second quarter total in CLE Cavaliers vs. CHA Horne | 52.5 | tsc-nba-cle-cha-2027-01-02-q2-52pt5 @0.51; tsc-nba-cle-cha-2027-01-02-q2-52pt5 @0.52 |
+| nba | BASKETBALL_TEAM_SECOND_QUARTER_WINNER | WINNER/SECOND_QUARTER | 54 | Will the CLE Cavaliers win the second quarter vs the CHA Hor |  | atc-nba-cle-cha-2027-01-02-q2-cle (team 38) @0.46; atc-nba-cle-cha-2027-01-02-q2-cle (team |
+| nba | BASKETBALL_TEAM_THIRD_QUARTER_SPREAD | SPREAD/THIRD_QUARTER | 120 | Will the CLE Cavaliers cover +1.5 vs the CHA Hornets in the  | 1.5 | asc-nba-cle-cha-2027-01-02-q3-pos-1pt5 (team 38) @0.57; asc-nba-cle-cha-2027-01-02-q3-pos- |
+| nba | BASKETBALL_TEAM_THIRD_QUARTER_TOTAL | TOTAL/THIRD_QUARTER | 130 | Will the third quarter total in CLE Cavaliers vs. CHA Hornet | 56.5 | tsc-nba-cle-cha-2027-01-02-q3-56pt5 @0.50; tsc-nba-cle-cha-2027-01-02-q3-56pt5 @0.51 |
+| nba | BASKETBALL_TEAM_THIRD_QUARTER_WINNER | WINNER/THIRD_QUARTER | 54 | Will the CLE Cavaliers win the third quarter vs the CHA Horn |  | atc-nba-cle-cha-2027-01-02-q3-cle (team 38) @0.47; atc-nba-cle-cha-2027-01-02-q3-cle (team |
+| nba | BASKETBALL_TEAM_TOTAL_POINTS | OTHER/UNKNOWN | 380 | Will NO Pelicans score more than 112.5 points in MIA Heat vs | 112.5 | tsc-nba-mia-no-2027-01-02-tt-no-fg-112pt5 (team 42) @0.48; tsc-nba-mia-no-2027-01-02-tt-no |
+| nba | BASKETBALL_TEAM_TOTAL_POINTS_FIRST_HALF | OTHER/UNKNOWN | 220 | Will BKN Nets score more than 55.5 points in the first half  | 55.5 | tsc-nba-bkn-gs-2027-01-02-tt-bkn-fh-55pt5 (team 22) @0.48; tsc-nba-bkn-gs-2027-01-02-tt-bk |
+| nba | BASKETBALL_TEAM_TOTAL_POINTS_SECOND_HALF | OTHER/UNKNOWN | 100 | Will CLE Cavaliers score more than 56.5 points in the second | 56.5 | tsc-nba-cle-cha-2027-01-02-tt-cle-sh-56pt5 (team 38) @0.42; tsc-nba-cle-cha-2027-01-02-tt- |
+| ncaab | BASKETBALL_TEAM_FIRST_HALF_SPREAD | SPREAD/FIRST_HALF | 530 | Will Texas Tech cover -0.5 vs Cincinnati in the first half o | -0.5 | asc-cbb-txtech-cin-2027-01-02-fh-neg-0pt5 (team 1770) @0.43; asc-cbb-txtech-cin-2027-01-02 |
+| ncaab | BASKETBALL_TEAM_FIRST_HALF_TOTAL | TOTAL/FIRST_HALF | 530 | Will the first half total in Texas Tech vs. Cincinnati be mo | 64.5 | tsc-cbb-txtech-cin-2027-01-02-fh-64pt5 @0.50; tsc-cbb-txtech-cin-2027-01-02-fh-64pt5 @0.54 |
+| ncaab | BASKETBALL_TEAM_FULL_GAME_SPREAD | SPREAD/FULL_GAME | 3324 | Will Texas Tech cover +1.5 vs Cincinnati in Texas Tech vs. C | 1.5 | asc-cbb-txtech-cin-2027-01-02-pos-1pt5 (team 1770) @0.51; asc-cbb-txtech-cin-2027-01-02-po |
+| ncaab | BASKETBALL_TEAM_FULL_GAME_TOTAL | TOTAL/FULL_GAME | 3560 | Will the total in Texas Tech vs. Cincinnati be more than 139 | 139.5 | tsc-cbb-txtech-cin-2027-01-02-139pt5 @0.50; tsc-cbb-txtech-cin-2027-01-02-139pt5 @0.51 |
+| ncaab | BASKETBALL_TEAM_FULL_GAME_WINNER | WINNER/FULL_GAME | 822 | Who will win in the upcoming basketball event Texas Tech vs  |  | aec-cbb-txtech-cin-2027-01-02 (team 1770) @0.48; aec-cbb-txtech-cin-2027-01-02 (team 1664) |
+| ncaab | BASKETBALL_TEAM_TOTAL_POINTS | OTHER/UNKNOWN | 816 | Will Cincinnati score more than 69.5 points in Texas Tech vs | 69.5 | tsc-cbb-txtech-cin-2027-01-02-tt-cin-fg-69pt5 (team 1664) @0.50; tsc-cbb-txtech-cin-2027-0 |
+| nhl | HOCKEY_GAME_OVERTIME | OTHER/UNKNOWN | 19 | Will the NHL hockey game between Canadiens and Panthers on 2 | 0.5 | astatc-nhl-mon-fla-2027-01-02-ot (team 1491) @0.24; astatc-nhl-mon-fla-2027-01-02-ot (team |
+| nhl | HOCKEY_PLAYER_ASSISTS | OTHER/UNKNOWN | 435 | Will Aleksander Barkov record at least 1 assists in MTL vs F | 1 | astatc-nhl-mon-fla-2027-01-02-ast-alebar-gte1 (team 1491) @0.49; astatc-nhl-mon-fla-2027-0 |
+| nhl | HOCKEY_PLAYER_GOALS | OTHER/UNKNOWN | 525 | Will Cole Caufield record at least 1 goals in MTL vs FLA? | 1 | astatc-nhl-mon-fla-2027-01-02-goals-colcau-gte1 (team 1487) @0.36; astatc-nhl-mon-fla-2027 |
+| nhl | HOCKEY_PLAYER_POINTS | OTHER/UNKNOWN | 574 | Will Moritz Seider record at least 1 points in EDM vs DET? | 1 | astatc-nhl-edm-det-2027-01-02-pts-morsei-gte1 (team 1486) @0.48; astatc-nhl-edm-det-2027-0 |
+| nhl | HOCKEY_TEAM_FIRST_PERIOD_SPREAD | SPREAD/FIRST_PERIOD | 38 | Will MTL Canadiens cover +1.5 vs FLA Panthers in the first p | 1.5 | asc-nhl-mon-fla-2027-01-02-p1-pos-1pt5 (team 1487) @0.86; asc-nhl-mon-fla-2027-01-02-p1-po |
+| nhl | HOCKEY_TEAM_FIRST_PERIOD_TOTAL | TOTAL/FIRST_PERIOD | 76 | Will MTL vs FLA have more than 1.5 goals in the first period | 1.5 | tsc-nhl-mon-fla-2027-01-02-p1-1pt5 @0.54; tsc-nhl-mon-fla-2027-01-02-p1-1pt5 @0.55 |
+| nhl | HOCKEY_TEAM_FIRST_PERIOD_WINNER | WINNER/FIRST_PERIOD | 57 | Will FLA Panthers win the first period of MTL vs FLA? |  | atc-nhl-mon-fla-2027-01-02-p1-fla (team 1491) @0.36; atc-nhl-mon-fla-2027-01-02-p1-fla (te |
+| nhl | HOCKEY_TEAM_FULL_GAME_SPREAD | SPREAD/FULL_GAME | 114 | Will the MTL Canadiens cover 1.5 vs the FLA Panthers in MTL  | 1.5 | asc-nhl-mon-fla-2027-01-02-pos-1pt5 (team 1487) @0.65; asc-nhl-mon-fla-2027-01-02-pos-1pt5 |
+| nhl | HOCKEY_TEAM_FULL_GAME_TOTAL | TOTAL/FULL_GAME | 152 | Will the total in MTL vs FLA be more than 6.5? | 6.5 | tsc-nhl-mon-fla-2027-01-02-6pt5 @0.44; tsc-nhl-mon-fla-2027-01-02-6pt5 @0.45 |
+| nhl | HOCKEY_TEAM_FULL_GAME_WINNER | WINNER/FULL_GAME | 39 | Who will win in the upcoming hockey event MTL Canadiens vs F |  | aec-nhl-mon-fla-2027-01-02 (team 1487) @0.42; aec-nhl-mon-fla-2027-01-02 (team 1491) @0.43 |
+| nhl | HOCKEY_TEAM_REGULATION_WINNER | WINNER/REGULATION | 57 | Will FLA Panthers lead after regulation of MTL vs FLA? |  | atc-nhl-mon-fla-2027-01-02-reg-fla (team 1491) @0.44; atc-nhl-mon-fla-2027-01-02-reg-fla ( |
+| nhl | HOCKEY_TEAM_SAVES | OTHER/UNKNOWN | 55 | Will FLA Panthers record 19 or more saves in MTL vs FLA? | 19 | astatc-nhl-mon-fla-2027-01-02-saves-fla-gte19 (team 1491) @0.77; astatc-nhl-mon-fla-2027-0 |
+| nhl | HOCKEY_TEAM_SECOND_PERIOD_SPREAD | SPREAD/SECOND_PERIOD | 38 | Will MTL Canadiens cover +1.5 vs FLA Panthers in the second  | 1.5 | asc-nhl-mon-fla-2027-01-02-p2-pos-1pt5 (team 1487) @0.84; asc-nhl-mon-fla-2027-01-02-p2-po |
+| nhl | HOCKEY_TEAM_SECOND_PERIOD_TOTAL | TOTAL/SECOND_PERIOD | 76 | Will MTL vs FLA have more than 1.5 goals in the second perio | 1.5 | tsc-nhl-mon-fla-2027-01-02-p2-1pt5 @0.61; tsc-nhl-mon-fla-2027-01-02-p2-1pt5 @0.62 |
+| nhl | HOCKEY_TEAM_SECOND_PERIOD_WINNER | WINNER/SECOND_PERIOD | 57 | Will FLA Panthers win the second period of MTL vs FLA? |  | atc-nhl-mon-fla-2027-01-02-p2-fla (team 1491) @0.38; atc-nhl-mon-fla-2027-01-02-p2-fla (te |
+| nhl | HOCKEY_TEAM_THIRD_PERIOD_SPREAD | SPREAD/THIRD_PERIOD | 38 | Will MTL Canadiens cover +1.5 vs FLA Panthers in the third p | 1.5 | asc-nhl-mon-fla-2027-01-02-p3-pos-1pt5 (team 1487) @0.80; asc-nhl-mon-fla-2027-01-02-p3-po |
+| nhl | HOCKEY_TEAM_THIRD_PERIOD_TOTAL | TOTAL/THIRD_PERIOD | 76 | Will MTL vs FLA have more than 2.5 goals in the third period | 2.5 | tsc-nhl-mon-fla-2027-01-02-p3-2pt5 @0.36; tsc-nhl-mon-fla-2027-01-02-p3-2pt5 @0.37 |
+| nhl | HOCKEY_TEAM_THIRD_PERIOD_WINNER | WINNER/THIRD_PERIOD | 57 | Will FLA Panthers win the third period of MTL vs FLA? |  | atc-nhl-mon-fla-2027-01-02-p3-fla (team 1491) @0.41; atc-nhl-mon-fla-2027-01-02-p3-fla (te |
+| nhl | HOCKEY_TEAM_TOTAL_GOALS | OTHER/UNKNOWN | 228 | Will WPG Jets score more than 3.5 goals in CGY vs WPG? | 3.5 | tsc-nhl-cgy-wpg-2027-01-02-tt-wpg-3pt5 (team 1505) @0.47; tsc-nhl-cgy-wpg-2027-01-02-tt-wp |
+| nfl | FOOTBALL_GAME_DOUBLE_RESULT | OTHER/UNKNOWN | 126 | Halftime / Full Time: CLE 1H / CLE Game |  | astatc-nfl-ind-cle-2027-01-03-htft-home-home @0.45; astatc-nfl-ind-cle-2027-01-03-htft-hom |
+| nfl | FOOTBALL_GAME_EXACT_MARGIN | OTHER/UNKNOWN | 98 | Exact Margin of Victory: JAC Jaguars by 15+ |  | astatc-nfl-was-jax-2027-01-02-margin-short-15-plus @0.26; astatc-nfl-was-jax-2027-01-02-ma |
+| nfl | FOOTBALL_GAME_FIRST_HALF_TOTAL | TOTAL/FIRST_HALF | 154 | Will the total in WAS Commanders vs. JAC Jaguars be more tha | 20.5 | tsc-nfl-was-jax-2027-01-02-1h-20pt5 @0.50; tsc-nfl-was-jax-2027-01-02-1h-20pt5 @0.52 |
+| nfl | FOOTBALL_GAME_FIRST_QUARTER_TOTAL | TOTAL/FIRST_QUARTER | 202 | Will the total in WAS Commanders vs. JAC Jaguars be more tha | 8.5 | tsc-nfl-was-jax-2027-01-02-1q-8pt5 @0.49; tsc-nfl-was-jax-2027-01-02-1q-8pt5 @0.50 |
+| nfl | FOOTBALL_GAME_FIRST_SCORE | OTHER/UNKNOWN | 42 | First Team to Score Points: Jacksonville Jaguars |  | astatc-nfl-was-jax-2027-01-02-fs-jax (team 62) @0.65; astatc-nfl-was-jax-2027-01-02-fs-jax |
+| nfl | FOOTBALL_GAME_FIRST_TOUCHDOWN | OTHER/UNKNOWN | 42 | First Team to Score a Touchdown: Denver Broncos |  | astatc-nfl-den-ne-2027-01-03-ftd-den (team 57) @0.45; astatc-nfl-den-ne-2027-01-03-ftd-den |
+| nfl | FOOTBALL_GAME_FOURTH_QUARTER_TOTAL | TOTAL/FOURTH_QUARTER | 205 | Will the total in WAS Commanders vs. JAC Jaguars be more tha | 12.5 | tsc-nfl-was-jax-2027-01-02-4q-12pt5 @0.52; tsc-nfl-was-jax-2027-01-02-4q-12pt5 @0.53 |
+| nfl | FOOTBALL_GAME_OVERTIME | OTHER/UNKNOWN | 14 | Overtime?: Over 0.5 | 0.5 | astatc-nfl-was-jax-2027-01-02-ot-0pt5 @0.06; astatc-nfl-was-jax-2027-01-02-ot-0pt5 @0.07 |
+| nfl | FOOTBALL_GAME_RACE_TO_POINTS | OTHER/UNKNOWN | 210 | Race to 35 Points: Neither Team | 35 | astatc-nfl-was-jax-2027-01-02-race35-none @0.81; astatc-nfl-was-jax-2027-01-02-race35-none |
+| nfl | FOOTBALL_GAME_SAFETY | OTHER/UNKNOWN | 14 | Will there be a Safety?: Over 0.5 | 0.5 | astatc-nfl-was-jax-2027-01-02-safety-0pt5 @0.07; astatc-nfl-was-jax-2027-01-02-safety-0pt5 |
+| nfl | FOOTBALL_GAME_SECOND_HALF_TOTAL | TOTAL/SECOND_HALF | 154 | Will the total in WAS Commanders vs. JAC Jaguars be more tha | 21.5 | tsc-nfl-was-jax-2027-01-02-2h-21pt5 @0.51; tsc-nfl-was-jax-2027-01-02-2h-21pt5 @0.52 |
+| nfl | FOOTBALL_GAME_SECOND_QUARTER_TOTAL | TOTAL/SECOND_QUARTER | 207 | Will the total in WAS Commanders vs. JAC Jaguars be more tha | 13.5 | tsc-nfl-was-jax-2027-01-02-2q-13pt5 @0.48; tsc-nfl-was-jax-2027-01-02-2q-13pt5 @0.49 |
+| nfl | FOOTBALL_GAME_THIRD_QUARTER_TOTAL | TOTAL/THIRD_QUARTER | 205 | Will the total in WAS Commanders vs. JAC Jaguars be more tha | 9.5 | tsc-nfl-was-jax-2027-01-02-3q-9pt5 @0.49; tsc-nfl-was-jax-2027-01-02-3q-9pt5 @0.50 |
+| nfl | FOOTBALL_GAME_TOTAL_DEFENSIVE_SPECIAL_TEAMS_TOUCHDOWNS | OTHER/UNKNOWN | 14 | Total Defensive/Special Teams Touchdowns: Over 0.5 | 0.5 | astatc-nfl-was-jax-2027-01-02-dstd-0pt5 @0.21; astatc-nfl-was-jax-2027-01-02-dstd-0pt5 @0. |
+| nfl | FOOTBALL_GAME_TOTAL_TWO_POINT_CONVERSIONS | OTHER/UNKNOWN | 14 | Total Successful Two-Point Conversions: Over 0.5 | 0.5 | astatc-nfl-was-jax-2027-01-02-2pc-0pt5 @0.27; astatc-nfl-was-jax-2027-01-02-2pc-0pt5 @0.28 |
+| nfl | FOOTBALL_PLAYER_FANTASY_POINTS_PPR | OTHER/UNKNOWN | 142 | Will Travis Kelce record 13+ fantasy points (PPR scoring)? | 13 | astatc-nfl-kc-lac-2027-01-02-fpts-trakel-gte13 (team 63) @0.49; astatc-nfl-kc-lac-2027-01- |
+| nfl | FOOTBALL_PLAYER_FIRST_TOUCHDOWN | OTHER/UNKNOWN | 301 | Will Bhayshul Tuten score the first touchdown? |  | astatc-nfl-was-jax-2027-01-02-firsttd-bhatut (team 62) @0.15; astatc-nfl-was-jax-2027-01-0 |
+| nfl | FOOTBALL_PLAYER_INTERCEPTIONS_THROWN | OTHER/UNKNOWN | 54 | Will Trevor Lawrence throw 1+ interceptions? | 1 | astatc-nfl-was-jax-2027-01-02-int-trelaw-gte1 (team 62) @0.52; astatc-nfl-was-jax-2027-01- |
+| nfl | FOOTBALL_PLAYER_LONGEST_RECEPTION | OTHER/UNKNOWN | 53 | Will Elic Ayomanor record 20+ longest reception? | 20 | astatc-nfl-pit-ten-2027-01-03-lrec-eliayo-gte20 (team 78) @0.43; astatc-nfl-pit-ten-2027-0 |
+| nfl | FOOTBALL_PLAYER_MOST_PASSING_YARDS | OTHER/UNKNOWN | 26 | Will Trevor Lawrence record the most passing yards? |  | astatc-nfl-was-jax-2027-01-02-mpyd-trelaw (team 62) @0.72; astatc-nfl-was-jax-2027-01-02-m |
+| nfl | FOOTBALL_PLAYER_PASSING_ATTEMPTS | OTHER/UNKNOWN | 85 | Will Trevor Lawrence record 24+ passing attempts? | 24 | astatc-nfl-was-jax-2027-01-02-patt-trelaw-gte24 (team 62) @0.86; astatc-nfl-was-jax-2027-0 |
+| nfl | FOOTBALL_PLAYER_PASSING_COMPLETIONS | OTHER/UNKNOWN | 81 | Will Jayden Daniels record 18+ passing completions? | 18 | astatc-nfl-was-jax-2027-01-02-pcmp-jaydan-gte18 (team 79) @0.67; astatc-nfl-was-jax-2027-0 |
+| nfl | FOOTBALL_PLAYER_PASSING_TOUCHDOWNS | OTHER/UNKNOWN | 108 | Will Trevor Lawrence record 2+ passing touchdowns? | 2 | astatc-nfl-was-jax-2027-01-02-ptd-trelaw-gte2 (team 62) @0.50; astatc-nfl-was-jax-2027-01- |
+| nfl | FOOTBALL_PLAYER_PASSING_YARDS | OTHER/UNKNOWN | 238 | Will Jared Goff record 250+ passing yards? | 250 | astatc-nfl-det-chi-2027-01-03-pyd-jargof-gte250 (team 58) @0.48; astatc-nfl-det-chi-2027-0 |
+| nfl | FOOTBALL_PLAYER_RECEIVING_YARDS | OTHER/UNKNOWN | 912 | Will Malik Nabers record 80+ receiving yards? | 80 | astatc-nfl-nyg-dal-2027-01-03-recyd-malnab-gte80 (team 71) @0.49; astatc-nfl-nyg-dal-2027- |
+| nfl | FOOTBALL_PLAYER_RECEPTIONS | OTHER/UNKNOWN | 640 | Will Justin Jefferson record 7+ receptions? | 7 | astatc-nfl-min-nyj-2027-01-03-rec-jusjef-gte7 (team 68) @0.50; astatc-nfl-min-nyj-2027-01- |
+| nfl | FOOTBALL_PLAYER_RUSHING_ATTEMPTS | OTHER/UNKNOWN | 184 | Will J.K. Dobbins record 4+ rushing attempts? | 4 | astatc-nfl-was-jax-2027-01-02-ratt-jdob-gte4 (team 62) @0.95; astatc-nfl-was-jax-2027-01-0 |
+| nfl | FOOTBALL_PLAYER_RUSHING_YARDS | OTHER/UNKNOWN | 473 | Will Ashton Jeanty record 80+ rushing yards? | 80 | astatc-nfl-lv-ari-2027-01-03-ryd-ashjea-gte80 (team 66) @0.45; astatc-nfl-lv-ari-2027-01-0 |
+| nfl | FOOTBALL_PLAYER_SCRIMMAGE_YARDS | OTHER/UNKNOWN | 58 | Will Bijan Robinson record 100+ scrimmage yards? | 100 | astatc-nfl-no-atl-2027-01-03-scrim-bijrob-gte100 (team 49) @0.47; astatc-nfl-no-atl-2027-0 |
+| nfl | FOOTBALL_PLAYER_TEAM_FIRST_TOUCHDOWN | OTHER/UNKNOWN | 315 | Will Jacory Croskey-Merritt score the first Washington Comma |  | astatc-nfl-was-jax-2027-01-02-tftd-was-jacomer (team 79) @0.28; astatc-nfl-was-jax-2027-01 |
+| nfl | FOOTBALL_PLAYER_TOUCHDOWNS | OTHER/UNKNOWN | 571 | Will Bhayshul Tuten record 1+ touchdowns? | 1 | astatc-nfl-was-jax-2027-01-02-td-bhatut-gte1 (team 62) @0.52; astatc-nfl-was-jax-2027-01-0 |
+| nfl | FOOTBALL_TEAM_FIRST_HALF_SPREAD | SPREAD/FIRST_HALF | 434 | Will the Washington Commanders cover 4.5 vs the Jacksonville | 4.5 | asc-nfl-was-jax-2027-01-02-1h-pos-4pt5 (team 79) @0.52; asc-nfl-was-jax-2027-01-02-1h-pos- |
+| nfl | FOOTBALL_TEAM_FIRST_HALF_TOTAL | TEAM_TOTAL/FIRST_HALF | 224 | Will Washington Commanders score more than 7.5 points in the | 7.5 | tsc-nfl-was-jax-2027-01-02-tt1h-was-7pt5 (team 79) @0.51; tsc-nfl-was-jax-2027-01-02-tt1h- |
+| nfl | FOOTBALL_TEAM_FIRST_HALF_WINNER | WINNER/FIRST_HALF | 42 | Will Jacksonville Jaguars win the first half? |  | atc-nfl-was-jax-2027-01-02-winner-1h-jax (team 62) @0.61; atc-nfl-was-jax-2027-01-02-winne |
+| nfl | FOOTBALL_TEAM_FIRST_QUARTER_SPREAD | SPREAD/FIRST_QUARTER | 70 | Will the Washington Commanders cover 2.5 vs the Jacksonville | 2.5 | asc-nfl-was-jax-2027-01-02-1q-pos-2pt5 (team 79) @0.50; asc-nfl-was-jax-2027-01-02-1q-pos- |
+| nfl | FOOTBALL_TEAM_FIRST_QUARTER_WINNER | WINNER/FIRST_QUARTER | 42 | Will Jacksonville Jaguars win the first quarter? |  | atc-nfl-was-jax-2027-01-02-winner-1q-jax (team 62) @0.48; atc-nfl-was-jax-2027-01-02-winne |
+| nfl | FOOTBALL_TEAM_FOURTH_QUARTER_SPREAD | SPREAD/FOURTH_QUARTER | 70 | Will the Washington Commanders cover 1.5 vs the Jacksonville | 1.5 | asc-nfl-was-jax-2027-01-02-4q-pos-1pt5 (team 79) @0.53; asc-nfl-was-jax-2027-01-02-4q-pos- |
+| nfl | FOOTBALL_TEAM_FOURTH_QUARTER_WINNER | WINNER/FOURTH_QUARTER | 42 | Will Jacksonville Jaguars win the fourth quarter? |  | atc-nfl-was-jax-2027-01-02-winner-4q-jax (team 62) @0.47; atc-nfl-was-jax-2027-01-02-winne |
+| nfl | FOOTBALL_TEAM_FULL_GAME_SPREAD | SPREAD/FULL_GAME | 574 | Will the Washington Commanders cover 6.5 vs the Jacksonville | 6.5 | asc-nfl-was-jax-2027-01-02-pos-6pt5 (team 79) @0.49; asc-nfl-was-jax-2027-01-02-pos-6pt5 ( |
+| nfl | FOOTBALL_TEAM_FULL_GAME_TOTAL | TOTAL/FULL_GAME | 406 | Will the total in WAS Commanders vs. JAC Jaguars be more tha | 43.5 | tsc-nfl-was-jax-2027-01-02-total-43pt5 @0.50; tsc-nfl-was-jax-2027-01-02-total-43pt5 @0.51 |
 | nfl | FOOTBALL_TEAM_FULL_GAME_WINNER | WINNER/FULL_GAME | 15 | Who will win in the upcoming football event Washington Comma |  | aec-nfl-was-jax-2027-01-02 (team 79) @0.27; aec-nfl-was-jax-2027-01-02 (team 62) @0.27 |
-| nfl | FOOTBALL_TEAM_POINTS_FULL_GAME_TOTAL | TEAM_TOTAL/FULL_GAME | 68 | Will Washington Commanders score more than 17.5 points in WA | 17.5 | tsc-nfl-was-jax-2027-01-02-tt-was-17pt5 (team 79) @0.49; tsc-nfl-was-jax-2027-01-02-tt-was |
-| nfl | FOOTBALL_TEAM_SECOND_HALF_SPREAD | SPREAD/SECOND_HALF | 62 | Will the Washington Commanders cover 3.5 vs the Jacksonville | 3.5 | asc-nfl-was-jax-2027-01-02-2h-pos-3pt5 (team 79) @0.51; asc-nfl-was-jax-2027-01-02-2h-pos- |
-| nfl | FOOTBALL_TEAM_SECOND_HALF_TOTAL | TEAM_TOTAL/SECOND_HALF | 32 | Will Washington Commanders score more than 8.5 points in the | 8.5 | tsc-nfl-was-jax-2027-01-02-tt2h-was-8pt5 (team 79) @0.50; tsc-nfl-was-jax-2027-01-02-tt2h- |
-| nfl | FOOTBALL_TEAM_SECOND_HALF_WINNER | WINNER/SECOND_HALF | 6 | Will Jacksonville Jaguars win the second half? |  | atc-nfl-was-jax-2027-01-02-winner-2h-jax (team 62) @0.59; atc-nfl-was-jax-2027-01-02-winne |
-| nfl | FOOTBALL_TEAM_SECOND_QUARTER_SPREAD | SPREAD/SECOND_QUARTER | 10 | Will the Washington Commanders cover 2.5 vs the Jacksonville | 2.5 | asc-nfl-was-jax-2027-01-02-2q-pos-2pt5 (team 79) @0.46; asc-nfl-was-jax-2027-01-02-2q-pos- |
-| nfl | FOOTBALL_TEAM_SECOND_QUARTER_WINNER | WINNER/SECOND_QUARTER | 6 | Will Jacksonville Jaguars win the second quarter? |  | atc-nfl-was-jax-2027-01-02-winner-2q-jax (team 62) @0.53; atc-nfl-was-jax-2027-01-02-winne |
-| nfl | FOOTBALL_TEAM_THIRD_QUARTER_SPREAD | SPREAD/THIRD_QUARTER | 10 | Will the Washington Commanders cover 1.5 vs the Jacksonville | 1.5 | asc-nfl-was-jax-2027-01-02-3q-pos-1pt5 (team 79) @0.50; asc-nfl-was-jax-2027-01-02-3q-pos- |
-| nfl | FOOTBALL_TEAM_THIRD_QUARTER_WINNER | WINNER/THIRD_QUARTER | 6 | Will Jacksonville Jaguars win the third quarter? |  | atc-nfl-was-jax-2027-01-02-winner-3q-jax (team 62) @0.48; atc-nfl-was-jax-2027-01-02-winne |
-| nfl | FOOTBALL_TEAM_TOTAL_FIELD_GOALS_MADE | OTHER/UNKNOWN | 12 | Team Total Field Goals Made: Over 0.5 | 0.5 | astatc-nfl-was-jax-2027-01-02-tfg-jax-0pt5 (team 62) @0.79; astatc-nfl-was-jax-2027-01-02- |
-| nfl | FOOTBALL_TEAM_TOTAL_OFFENSIVE_YARDS | OTHER/UNKNOWN | 12 | Team Total Offensive Yards: Over 250.5 | 250.5 | astatc-nfl-was-jax-2027-01-02-toyd-jax-250pt5 (team 62) @0.83; astatc-nfl-was-jax-2027-01- |
-| nfl | FOOTBALL_TEAM_TOTAL_TOUCHDOWNS | OTHER/UNKNOWN | 12 | Team Total Touchdowns: Over 1.5 | 1.5 | astatc-nfl-was-jax-2027-01-02-ttds-was-1pt5 (team 79) @0.59; astatc-nfl-was-jax-2027-01-02 |
-| cs2 | ESPORTS_MAP_WINNER_1 | WINNER/MAP_1 | 11 | Will Chinggis Warriors win Map 1 vs Avengers? |  | astatc-cs2-cw-ave-2027-01-02-map1 (team 28379) @0.47; astatc-cs2-cw-ave-2027-01-02-map1 (t |
-| cs2 | ESPORTS_MAP_WINNER_2 | WINNER/MAP_2 | 11 | Will Chinggis Warriors win Map 2 vs Avengers? |  | astatc-cs2-cw-ave-2027-01-02-map2 (team 28379) @0.45; astatc-cs2-cw-ave-2027-01-02-map2 (t |
-| cs2 | ESPORTS_MATCH_WINNER | WINNER/MATCH | 17 | Who will win in the upcoming esports event Chinggis Warriors |  | aec-cs2-cw-ave-2027-01-02 (team 28379) @0.50; aec-cs2-cw-ave-2027-01-02 (team 49561) @0.54 |
-| cs2 | ESPORTS_SERIES_MAP_HANDICAP | SPREAD/SERIES | 3 | Will the Inner Circle Esports cover -1.5 vs the Movistar KOI | -1.5 | asc-cs2-ice-koi-2027-01-02-hcap-neg-1pt5 (team 5170) @0.08; asc-cs2-ice-koi-2027-01-02-hca |
-| cs2 | ESPORTS_SERIES_TOTAL_MAPS | TOTAL/SERIES | 3 | Will the total in Inner Circle Esports vs. Movistar KOI be m | 2.5 | tsc-cs2-ice-koi-2027-01-02-tot-2pt5 @0.41; tsc-cs2-ice-koi-2027-01-02-tot-2pt5 @0.54 |
-| epl | SOCCER_GAME_BTTS | OTHER/UNKNOWN | 8 | Will both teams score in the match between Leeds United FC a | 1 | astatc-epl-lee-eve-2027-01-01-btts @0.49; astatc-epl-lee-eve-2027-01-01-btts @0.50 |
-| epl | SOCCER_GAME_EXACT_SCORE | OTHER/UNKNOWN | 128 | Will LEE vs EVE finish LEE wins 2-0? |  | astatc-epl-lee-eve-2027-01-01-es-2-0 @0.10; astatc-epl-lee-eve-2027-01-01-es-2-0 @0.11 |
-| epl | SOCCER_GAME_FIRST_HALF_BTTS | OTHER/UNKNOWN | 8 | Will both teams score in the first half between Leeds United | 1 | astatc-epl-lee-eve-2027-01-01-fh-btts @0.16; astatc-epl-lee-eve-2027-01-01-fh-btts @0.18 |
-| epl | SOCCER_GAME_FIRST_HALF_EXACT_SCORE | OTHER/UNKNOWN | 72 | Will LEE vs EVE be Draw 1-1 at halftime? |  | astatc-epl-lee-eve-2027-01-01-fh-es-1-1 @0.07; astatc-epl-lee-eve-2027-01-01-fh-es-1-1 @0. |
-| epl | SOCCER_GAME_FIRST_HALF_FIRST_TEAM_TO_SCORE | OTHER/UNKNOWN | 24 | Will None be the first to score a goal in the first half on  |  | astatc-epl-lee-eve-2027-01-01-fh-ftts-none @0.16; astatc-epl-lee-eve-2027-01-01-fh-ftts-no |
-| epl | SOCCER_GAME_FIRST_TEAM_TO_SCORE | OTHER/UNKNOWN | 24 | Will AFC Bournemouth be the first to score a goal on 2027-01 |  | astatc-epl-bor-ast-2027-01-02-ftts-bor (team 2685) @0.49; astatc-epl-bor-ast-2027-01-02-ft |
-| epl | SOCCER_GAME_SECOND_HALF_BTTS | OTHER/UNKNOWN | 8 | Will both teams score in the second half between Leeds Unite | 1 | astatc-epl-lee-eve-2027-01-01-sh-btts @0.22; astatc-epl-lee-eve-2027-01-01-sh-btts @0.25 |
-| epl | SOCCER_GAME_SECOND_HALF_FIRST_TEAM_TO_SCORE | OTHER/UNKNOWN | 24 | Will None be the first to score a goal in the second half on |  | astatc-epl-lee-eve-2027-01-01-sh-ftts-none @0.12; astatc-epl-lee-eve-2027-01-01-sh-ftts-no |
-| epl | SOCCER_GAME_TOTAL_CORNERS | OTHER/UNKNOWN | 56 | Will LEE vs EVE's corners be above 9.5 on Jan 1, 2027? | 9.5 | astatc-epl-lee-eve-2027-01-01-cor-all-gt9pt5 @0.48; astatc-epl-lee-eve-2027-01-01-cor-all- |
-| epl | SOCCER_PLAYER_GOALS | OTHER/UNKNOWN | 105 | Will Kiernan Dewsbury Hall record at least 3 goals in LEE vs | 3 | astatc-epl-lee-eve-2027-01-01-g-eplkiehal-gte3 (team 2690) @0.02; astatc-epl-lee-eve-2027- |
-| epl | SOCCER_TEAM_FIRST_HALF_SPREAD | SPREAD/FIRST_HALF | 32 | Will the Leeds United FC cover -1.5 vs the Everton FC in LEE | -1.5 | asc-epl-lee-eve-2027-01-01-fh-neg-1pt5 (team 2716) @0.11; asc-epl-lee-eve-2027-01-01-fh-ne |
-| epl | SOCCER_TEAM_FIRST_HALF_TOTAL | TOTAL/FIRST_HALF | 40 | Will the total in LEE vs EVE be more than 0.5? | 0.5 | tsc-epl-lee-eve-2027-01-01-fh-0pt5 @0.66; tsc-epl-lee-eve-2027-01-01-fh-0pt5 @0.67 |
-| epl | SOCCER_TEAM_FIRST_HALF_WINNER | WINNER/FIRST_HALF | 24 | Will LEE vs EVE be tied at halftime? |  | atc-epl-lee-eve-2027-01-01-fh-draw @0.43; atc-epl-lee-eve-2027-01-01-fh-draw @0.44 |
-| epl | SOCCER_TEAM_FULL_GAME_SPREAD | SPREAD/FULL_GAME | 36 | Will the Leeds United FC cover -1.5 vs the Everton FC in LEE | -1.5 | asc-epl-lee-eve-2027-01-01-neg-1pt5 (team 2716) @0.26; asc-epl-lee-eve-2027-01-01-neg-1pt5 |
-| epl | SOCCER_TEAM_FULL_GAME_TOTAL | TOTAL/FULL_GAME | 48 | Will the total in LEE vs EVE be more than 2.5? | 2.5 | tsc-epl-lee-eve-2027-01-01-2pt5 @0.44; tsc-epl-lee-eve-2027-01-01-2pt5 @0.45 |
-| epl | SOCCER_TEAM_FULL_TIME_WINNER | WINNER/FULL_TIME | 60 | Will Leeds United FC win against Everton FC in the Premier L |  | atc-epl-lee-eve-2027-01-01-lee (team 2716) @0.52; atc-epl-lee-eve-2027-01-01-lee (team 271 |
-| epl | SOCCER_TEAM_SECOND_HALF_SPREAD | SPREAD/SECOND_HALF | 32 | Will the Leeds United FC cover -1.5 vs the Everton FC in LEE | -1.5 | asc-epl-lee-eve-2027-01-01-sh-neg-1pt5 (team 2716) @0.17; asc-epl-lee-eve-2027-01-01-sh-ne |
-| epl | SOCCER_TEAM_SECOND_HALF_TOTAL | TOTAL/SECOND_HALF | 40 | Will the total in LEE vs EVE be more than 1.5? | 1.5 | tsc-epl-lee-eve-2027-01-01-sh-1pt5 @0.40; tsc-epl-lee-eve-2027-01-01-sh-1pt5 @0.41 |
-| epl | SOCCER_TEAM_SECOND_HALF_WINNER | WINNER/SECOND_HALF | 24 | Will Leeds United FC win the second half against Everton FC? |  | atc-epl-lee-eve-2027-01-01-sh-lee (team 2716) @0.40; atc-epl-lee-eve-2027-01-01-sh-lee (te |
-| epl | SOCCER_TEAM_TOTAL_GOALS | OTHER/UNKNOWN | 48 | Will Leeds United FC score more than 2.5 goals in 90 minutes | 2.5 | tsc-epl-lee-eve-2027-01-01-ttg-lee-2pt5 (team 2716) @0.21; tsc-epl-lee-eve-2027-01-01-ttg- |
-| epl | SOCCER_TEAM_TOTAL_GOALS_FIRST_HALF | OTHER/UNKNOWN | 32 | Will Nottingham Forest FC score more than 0.5 goals in the f | 0.5 | tsc-epl-not-ful-2027-01-02-ttg-fh-not-0pt5 (team 2718) @0.49; tsc-epl-not-ful-2027-01-02-t |
-| laliga | SOCCER_GAME_BTTS | OTHER/UNKNOWN | 4 | Will both teams score in the match between Rayo Vallecano de | 1 | astatc-lal-ray-atm-2027-01-02-btts @0.55; astatc-lal-ray-atm-2027-01-02-btts @0.56 |
-| laliga | SOCCER_GAME_EXACT_SCORE | OTHER/UNKNOWN | 64 | Will RAY vs ATM finish RAY wins 3-0? |  | astatc-lal-ray-atm-2027-01-02-es-3-0 @0.01; astatc-lal-ray-atm-2027-01-02-es-3-0 |
-| laliga | SOCCER_GAME_FIRST_HALF_BTTS | OTHER/UNKNOWN | 4 | Will both teams score in the first half between Rayo Valleca | 1 | astatc-lal-ray-atm-2027-01-02-fh-btts @0.20; astatc-lal-ray-atm-2027-01-02-fh-btts @0.22 |
-| laliga | SOCCER_GAME_FIRST_HALF_EXACT_SCORE | OTHER/UNKNOWN | 36 | Will RAY vs ATM be ATM wins 2-1 at halftime? |  | astatc-lal-ray-atm-2027-01-02-fh-es-1-2 @0.03; astatc-lal-ray-atm-2027-01-02-fh-es-1-2 @0. |
-| laliga | SOCCER_GAME_FIRST_TEAM_TO_SCORE | OTHER/UNKNOWN | 12 | Will None be the first to score a goal on 2027-01-02 8:00AM  |  | astatc-lal-ray-atm-2027-01-02-ftts-none @0.04; astatc-lal-ray-atm-2027-01-02-ftts-none @0. |
-| laliga | SOCCER_GAME_SECOND_HALF_BTTS | OTHER/UNKNOWN | 4 | Will both teams score in the second half between Rayo Vallec | 1 | astatc-lal-ray-atm-2027-01-02-sh-btts @0.27; astatc-lal-ray-atm-2027-01-02-sh-btts @0.30 |
-| laliga | SOCCER_GAME_TOTAL_CORNERS | OTHER/UNKNOWN | 28 | Will RAY vs ATM's corners be above 10.5 on Jan 2, 2027? | 10.5 | astatc-lal-ray-atm-2027-01-02-cor-all-gt10pt5 @0.46; astatc-lal-ray-atm-2027-01-02-cor-all |
-| laliga | SOCCER_PLAYER_GOALS | OTHER/UNKNOWN | 48 | Will Giuliano Simeone record at least 1 goals in RAY vs ATM? | 1 | astatc-lal-ray-atm-2027-01-02-g-lalgiusim-gte1 (team 3440) @0.09; astatc-lal-ray-atm-2027- |
-| laliga | SOCCER_TEAM_FIRST_HALF_SPREAD | SPREAD/FIRST_HALF | 16 | Will the Rayo Vallecano de Madrid cover 1.5 vs the Club Atle | 1.5 | asc-lal-ray-atm-2027-01-02-fh-pos-1pt5 (team 3448) @0.85; asc-lal-ray-atm-2027-01-02-fh-po |
-| laliga | SOCCER_TEAM_FIRST_HALF_TOTAL | TOTAL/FIRST_HALF | 20 | Will the total in RAY vs ATM be more than 1.5? | 1.5 | tsc-lal-ray-atm-2027-01-02-fh-1pt5 @0.36; tsc-lal-ray-atm-2027-01-02-fh-1pt5 @0.38 |
-| laliga | SOCCER_TEAM_FIRST_HALF_WINNER | WINNER/FIRST_HALF | 12 | Will RAY vs ATM be tied at halftime? |  | atc-lal-ray-atm-2027-01-02-fh-draw @0.39; atc-lal-ray-atm-2027-01-02-fh-draw @0.40 |
-| laliga | SOCCER_TEAM_FULL_GAME_SPREAD | SPREAD/FULL_GAME | 18 | Will the Rayo Vallecano de Madrid cover 1.5 vs the Club Atle | 1.5 | asc-lal-ray-atm-2027-01-02-pos-1pt5 (team 3448) @0.67; asc-lal-ray-atm-2027-01-02-pos-1pt5 |
-| laliga | SOCCER_TEAM_FULL_GAME_TOTAL | TOTAL/FULL_GAME | 24 | Will the total in RAY vs ATM be more than 2.5? | 2.5 | tsc-lal-ray-atm-2027-01-02-2pt5 @0.55; tsc-lal-ray-atm-2027-01-02-2pt5 @0.56 |
-| laliga | SOCCER_TEAM_FULL_TIME_WINNER | WINNER/FULL_TIME | 39 | Will Rayo Vallecano de Madrid win against Club Atletico de M |  | atc-lal-ray-atm-2027-01-02-ray (team 3448) @0.18; atc-lal-ray-atm-2027-01-02-ray (team 344 |
-| laliga | SOCCER_TEAM_SECOND_HALF_SPREAD | SPREAD/SECOND_HALF | 16 | Will the Rayo Vallecano de Madrid cover 1.5 vs the Club Atle | 1.5 | asc-lal-ray-atm-2027-01-02-sh-pos-1pt5 (team 3448) @0.80; asc-lal-ray-atm-2027-01-02-sh-po |
-| laliga | SOCCER_TEAM_SECOND_HALF_TOTAL | TOTAL/SECOND_HALF | 20 | Will the total in RAY vs ATM be more than 1.5? | 1.5 | tsc-lal-ray-atm-2027-01-02-sh-1pt5 @0.46; tsc-lal-ray-atm-2027-01-02-sh-1pt5 @0.50 |
-| laliga | SOCCER_TEAM_SECOND_HALF_WINNER | WINNER/SECOND_HALF | 12 | Will Club Atletico de Madrid win the second half against Ray |  | atc-lal-ray-atm-2027-01-02-sh-atm (team 3440) @0.45; atc-lal-ray-atm-2027-01-02-sh-atm (te |
-| laliga | SOCCER_TEAM_TOTAL_GOALS | OTHER/UNKNOWN | 24 | Will Club Atletico de Madrid score more than 0.5 goals in 90 | 0.5 | tsc-lal-ray-atm-2027-01-02-ttg-atm-0pt5 (team 3440) @0.84; tsc-lal-ray-atm-2027-01-02-ttg- |
-| laliga | SOCCER_TEAM_TOTAL_GOALS_FIRST_HALF | OTHER/UNKNOWN | 16 | Will Rayo Vallecano de Madrid score more than 0.5 goals in t | 0.5 | tsc-lal-ray-atm-2027-01-02-ttg-fh-ray-0pt5 (team 3448) @0.34; tsc-lal-ray-atm-2027-01-02-t |
-| bundesliga | SOCCER_TEAM_FULL_TIME_WINNER | WINNER/FULL_TIME | 18 | Will BV Borussia 09 Dortmund win against 1. FSV Mainz 05 in  |  | atc-bun-bvb-mai-2027-01-08-bvb (team 3406) @0.58; atc-bun-bvb-mai-2027-01-08-bvb (team 340 |
-| seriea | SOCCER_GAME_BTTS | OTHER/UNKNOWN | 5 | Will both teams score in the match between Cagliari Calcio a | 1 | astatc-sea-cag-gen-2027-01-02-btts @0.47; astatc-sea-cag-gen-2027-01-02-btts @0.48 |
-| seriea | SOCCER_GAME_EXACT_SCORE | OTHER/UNKNOWN | 80 | Will CAG vs GEN finish CAG wins 1-0? |  | astatc-sea-cag-gen-2027-01-02-es-1-0 @0.11; astatc-sea-cag-gen-2027-01-02-es-1-0 @0.12 |
-| seriea | SOCCER_GAME_FIRST_HALF_BTTS | OTHER/UNKNOWN | 5 | Will both teams score in the first half between Cagliari Cal | 1 | astatc-sea-cag-gen-2027-01-02-fh-btts @0.16; astatc-sea-cag-gen-2027-01-02-fh-btts @0.17 |
-| seriea | SOCCER_GAME_FIRST_TEAM_TO_SCORE | OTHER/UNKNOWN | 15 | Will Cagliari Calcio be the first to score a goal on 2027-01 |  | astatc-sea-cag-gen-2027-01-02-ftts-cag (team 3434) @0.43; astatc-sea-cag-gen-2027-01-02-ft |
-| seriea | SOCCER_GAME_SECOND_HALF_BTTS | OTHER/UNKNOWN | 5 | Will both teams score in the second half between Cagliari Ca | 1 | astatc-sea-cag-gen-2027-01-02-sh-btts @0.21; astatc-sea-cag-gen-2027-01-02-sh-btts @0.25 |
-| seriea | SOCCER_GAME_TOTAL_CORNERS | OTHER/UNKNOWN | 35 | Will FIO vs LAZ's corners be above 9.5 on Jan 2, 2027? | 9.5 | astatc-sea-fio-laz-2027-01-02-cor-all-gt9pt5 @0.51; astatc-sea-fio-laz-2027-01-02-cor-all- |
-| seriea | SOCCER_PLAYER_GOALS | OTHER/UNKNOWN | 24 | Will Milutin Osmajic record at least 2 goals in CAG vs GEN? | 2 | astatc-sea-cag-gen-2027-01-02-g-milosm-gte2 (team 3428) @0.05; astatc-sea-cag-gen-2027-01- |
-| seriea | SOCCER_TEAM_FIRST_HALF_SPREAD | SPREAD/FIRST_HALF | 20 | Will the Cagliari Calcio cover -1.5 vs the Genoa CFC in CAG  | -1.5 | asc-sea-cag-gen-2027-01-02-fh-neg-1pt5 (team 3434) @0.05; asc-sea-cag-gen-2027-01-02-fh-ne |
-| seriea | SOCCER_TEAM_FIRST_HALF_TOTAL | TOTAL/FIRST_HALF | 25 | Will the total in CAG vs GEN be more than 0.5? | 0.5 | tsc-sea-cag-gen-2027-01-02-fh-0pt5 @0.63; tsc-sea-cag-gen-2027-01-02-fh-0pt5 @0.64 |
-| seriea | SOCCER_TEAM_FIRST_HALF_WINNER | WINNER/FIRST_HALF | 15 | Will Genoa CFC lead Cagliari Calcio at halftime? |  | atc-sea-cag-gen-2027-01-02-fh-gen (team 3428) @0.25; atc-sea-cag-gen-2027-01-02-fh-gen (te |
-| seriea | SOCCER_TEAM_FULL_GAME_SPREAD | SPREAD/FULL_GAME | 20 | Will the Cagliari Calcio cover -1.5 vs the Genoa CFC in CAG  | -1.5 | asc-sea-cag-gen-2027-01-02-neg-1pt5 (team 3434) @0.13; asc-sea-cag-gen-2027-01-02-neg-1pt5 |
-| seriea | SOCCER_TEAM_FULL_GAME_TOTAL | TOTAL/FULL_GAME | 30 | Will the total in CAG vs GEN be more than 2.5? | 2.5 | tsc-sea-cag-gen-2027-01-02-2pt5 @0.38; tsc-sea-cag-gen-2027-01-02-2pt5 @0.39 |
-| seriea | SOCCER_TEAM_FULL_TIME_WINNER | WINNER/FULL_TIME | 63 | Will Cagliari Calcio win against Genoa CFC in the Serie A ma |  | atc-sea-cag-gen-2027-01-02-cag (team 3434) @0.34; atc-sea-cag-gen-2027-01-02-cag (team 343 |
-| seriea | SOCCER_TEAM_SECOND_HALF_SPREAD | SPREAD/SECOND_HALF | 20 | Will the Cagliari Calcio cover -1.5 vs the Genoa CFC in CAG  | -1.5 | asc-sea-cag-gen-2027-01-02-sh-neg-1pt5 (team 3434) @0.06; asc-sea-cag-gen-2027-01-02-sh-ne |
-| seriea | SOCCER_TEAM_SECOND_HALF_TOTAL | TOTAL/SECOND_HALF | 25 | Will the total in CAG vs GEN be more than 1.5? | 1.5 | tsc-sea-cag-gen-2027-01-02-sh-1pt5 @0.33; tsc-sea-cag-gen-2027-01-02-sh-1pt5 @0.39 |
-| seriea | SOCCER_TEAM_SECOND_HALF_WINNER | WINNER/SECOND_HALF | 15 | Will the second half of CAG vs GEN be a draw? |  | atc-sea-cag-gen-2027-01-02-sh-draw @0.37; atc-sea-cag-gen-2027-01-02-sh-draw @0.43 |
-| seriea | SOCCER_TEAM_TOTAL_GOALS | OTHER/UNKNOWN | 30 | Will Genoa CFC score more than 0.5 goals in 90 minutes plus  | 0.5 | tsc-sea-cag-gen-2027-01-02-ttg-gen-0pt5 (team 3428) @0.66; tsc-sea-cag-gen-2027-01-02-ttg- |
-| seriea | SOCCER_TEAM_TOTAL_GOALS_FIRST_HALF | OTHER/UNKNOWN | 20 | Will Frosinone Calcio score more than 0.5 goals in the first | 0.5 | tsc-sea-rom-fro-2027-01-02-ttg-fh-fro-0pt5 (team 7140) @0.46; tsc-sea-rom-fro-2027-01-02-t |
-| ligue1 | SOCCER_GAME_BTTS | OTHER/UNKNOWN | 5 | Will both teams score in the match between Stade Brestois 29 | 1 | astatc-lg1-sbr-olm-2027-01-02-btts @0.61; astatc-lg1-sbr-olm-2027-01-02-btts @0.62 |
-| ligue1 | SOCCER_GAME_EXACT_SCORE | OTHER/UNKNOWN | 80 | Will SBR vs OLM finish Draw 0-0? |  | astatc-lg1-sbr-olm-2027-01-02-es-0-0 @0.05; astatc-lg1-sbr-olm-2027-01-02-es-0-0 @0.06 |
-| ligue1 | SOCCER_GAME_FIRST_HALF_BTTS | OTHER/UNKNOWN | 5 | Will both teams score in the first half between Stade Bresto | 1 | astatc-lg1-sbr-olm-2027-01-02-fh-btts @0.23; astatc-lg1-sbr-olm-2027-01-02-fh-btts @0.25 |
-| ligue1 | SOCCER_GAME_FIRST_TEAM_TO_SCORE | OTHER/UNKNOWN | 15 | Will Stade Brestois 29 be the first to score a goal on 2027- |  | astatc-lg1-sbr-olm-2027-01-02-ftts-sbr (team 25614) @0.43; astatc-lg1-sbr-olm-2027-01-02-f |
-| ligue1 | SOCCER_GAME_SECOND_HALF_BTTS | OTHER/UNKNOWN | 5 | Will both teams score in the second half between Stade Brest | 1 | astatc-lg1-sbr-olm-2027-01-02-sh-btts @0.29; astatc-lg1-sbr-olm-2027-01-02-sh-btts @0.35 |
-| ligue1 | SOCCER_GAME_TOTAL_CORNERS | OTHER/UNKNOWN | 35 | Will ASM vs OGC's corners be above 9.5 on Jan 2, 2027? | 9.5 | astatc-lg1-asm-ogc-2027-01-02-cor-all-gt9pt5 @0.46; astatc-lg1-asm-ogc-2027-01-02-cor-all- |
-| ligue1 | SOCCER_PLAYER_GOALS | OTHER/UNKNOWN | 12 | Will Ludovic Ajorque record at least 3 goals in SBR vs OLM? | 3 | astatc-lg1-sbr-olm-2027-01-02-g-lg1ludajo-gte3 (team 25614); astatc-lg1-sbr-olm-2027-01-02 |
-| ligue1 | SOCCER_TEAM_FIRST_HALF_SPREAD | SPREAD/FIRST_HALF | 20 | Will the Stade Brestois 29 cover 1.5 vs the Olympique de Mar | 1.5 | asc-lg1-sbr-olm-2027-01-02-fh-pos-1pt5 (team 25614) @0.91; asc-lg1-sbr-olm-2027-01-02-fh-p |
-| ligue1 | SOCCER_TEAM_FIRST_HALF_TOTAL | TOTAL/FIRST_HALF | 25 | Will the total in SBR vs OLM be more than 1.5? | 1.5 | tsc-lg1-sbr-olm-2027-01-02-fh-1pt5 @0.38; tsc-lg1-sbr-olm-2027-01-02-fh-1pt5 @0.39 |
-| ligue1 | SOCCER_TEAM_FIRST_HALF_WINNER | WINNER/FIRST_HALF | 15 | Will Stade Brestois 29 lead Olympique de Marseille at halfti |  | atc-lg1-sbr-olm-2027-01-02-fh-sbr (team 25614) @0.28; atc-lg1-sbr-olm-2027-01-02-fh-sbr (t |
-| ligue1 | SOCCER_TEAM_FULL_GAME_SPREAD | SPREAD/FULL_GAME | 20 | Will the Stade Brestois 29 cover 1.5 vs the Olympique de Mar | 1.5 | asc-lg1-sbr-olm-2027-01-02-pos-1pt5 (team 25614) @0.81; asc-lg1-sbr-olm-2027-01-02-pos-1pt |
-| ligue1 | SOCCER_TEAM_FULL_GAME_TOTAL | TOTAL/FULL_GAME | 30 | Will the total in SBR vs OLM be more than 2.5? | 2.5 | tsc-lg1-sbr-olm-2027-01-02-2pt5 @0.57; tsc-lg1-sbr-olm-2027-01-02-2pt5 @0.58 |
-| ligue1 | SOCCER_TEAM_FULL_TIME_WINNER | WINNER/FULL_TIME | 27 | Will Stade Brestois 29 win against Olympique de Marseille in |  | atc-lg1-sbr-olm-2027-01-02-sbr (team 25614) @0.34; atc-lg1-sbr-olm-2027-01-02-sbr (team 25 |
-| ligue1 | SOCCER_TEAM_SECOND_HALF_SPREAD | SPREAD/SECOND_HALF | 20 | Will the Stade Brestois 29 cover -1.5 vs the Olympique de Ma | -1.5 | asc-lg1-sbr-olm-2027-01-02-sh-neg-1pt5 (team 25614) @0.14; asc-lg1-sbr-olm-2027-01-02-sh-n |
-| ligue1 | SOCCER_TEAM_SECOND_HALF_TOTAL | TOTAL/SECOND_HALF | 25 | Will the total in SBR vs OLM be more than 1.5? | 1.5 | tsc-lg1-sbr-olm-2027-01-02-sh-1pt5 @0.47; tsc-lg1-sbr-olm-2027-01-02-sh-1pt5 @0.53 |
-| ligue1 | SOCCER_TEAM_SECOND_HALF_WINNER | WINNER/SECOND_HALF | 15 | Will Olympique de Marseille win the second half against Stad |  | atc-lg1-sbr-olm-2027-01-02-sh-olm (team 25600) @0.31; atc-lg1-sbr-olm-2027-01-02-sh-olm (t |
-| ligue1 | SOCCER_TEAM_TOTAL_GOALS | OTHER/UNKNOWN | 30 | Will Stade Brestois 29 score more than 2.5 goals in 90 minut | 2.5 | tsc-lg1-sbr-olm-2027-01-02-ttg-sbr-2pt5 (team 25614) @0.16; tsc-lg1-sbr-olm-2027-01-02-ttg |
-| ligue1 | SOCCER_TEAM_TOTAL_GOALS_FIRST_HALF | OTHER/UNKNOWN | 20 | Will Olympique de Marseille score more than 0.5 goals in the | 0.5 | tsc-lg1-sbr-olm-2027-01-02-ttg-fh-olm-0pt5 (team 25600) @0.47; tsc-lg1-sbr-olm-2027-01-02- |
+| nfl | FOOTBALL_TEAM_POINTS_FULL_GAME_TOTAL | TEAM_TOTAL/FULL_GAME | 476 | Will Washington Commanders score more than 17.5 points in WA | 17.5 | tsc-nfl-was-jax-2027-01-02-tt-was-17pt5 (team 79) @0.51; tsc-nfl-was-jax-2027-01-02-tt-was |
+| nfl | FOOTBALL_TEAM_SECOND_HALF_SPREAD | SPREAD/SECOND_HALF | 434 | Will the Washington Commanders cover 2.5 vs the Jacksonville | 2.5 | asc-nfl-was-jax-2027-01-02-2h-pos-2pt5 (team 79) @0.47; asc-nfl-was-jax-2027-01-02-2h-pos- |
+| nfl | FOOTBALL_TEAM_SECOND_HALF_TOTAL | TEAM_TOTAL/SECOND_HALF | 224 | Will Washington Commanders score more than 9.5 points in the | 9.5 | tsc-nfl-was-jax-2027-01-02-tt2h-was-9pt5 (team 79) @0.50; tsc-nfl-was-jax-2027-01-02-tt2h- |
+| nfl | FOOTBALL_TEAM_SECOND_HALF_WINNER | WINNER/SECOND_HALF | 42 | Will Jacksonville Jaguars win the second half? |  | atc-nfl-was-jax-2027-01-02-winner-2h-jax (team 62) @0.59; atc-nfl-was-jax-2027-01-02-winne |
+| nfl | FOOTBALL_TEAM_SECOND_QUARTER_SPREAD | SPREAD/SECOND_QUARTER | 70 | Will the Washington Commanders cover 2.5 vs the Jacksonville | 2.5 | asc-nfl-was-jax-2027-01-02-2q-pos-2pt5 (team 79) @0.48; asc-nfl-was-jax-2027-01-02-2q-pos- |
+| nfl | FOOTBALL_TEAM_SECOND_QUARTER_WINNER | WINNER/SECOND_QUARTER | 42 | Will Jacksonville Jaguars win the second quarter? |  | atc-nfl-was-jax-2027-01-02-winner-2q-jax (team 62) @0.53; atc-nfl-was-jax-2027-01-02-winne |
+| nfl | FOOTBALL_TEAM_THIRD_QUARTER_SPREAD | SPREAD/THIRD_QUARTER | 70 | Will the Washington Commanders cover 1.5 vs the Jacksonville | 1.5 | asc-nfl-was-jax-2027-01-02-3q-pos-1pt5 (team 79) @0.54; asc-nfl-was-jax-2027-01-02-3q-pos- |
+| nfl | FOOTBALL_TEAM_THIRD_QUARTER_WINNER | WINNER/THIRD_QUARTER | 42 | Will Jacksonville Jaguars win the third quarter? |  | atc-nfl-was-jax-2027-01-02-winner-3q-jax (team 62) @0.51; atc-nfl-was-jax-2027-01-02-winne |
+| nfl | FOOTBALL_TEAM_TOTAL_FIELD_GOALS_MADE | OTHER/UNKNOWN | 84 | Team Total Field Goals Made: Over 0.5 | 0.5 | astatc-nfl-was-jax-2027-01-02-tfg-jax-0pt5 (team 62) @0.86; astatc-nfl-was-jax-2027-01-02- |
+| nfl | FOOTBALL_TEAM_TOTAL_OFFENSIVE_YARDS | OTHER/UNKNOWN | 84 | Team Total Offensive Yards: Over 250.5 | 250.5 | astatc-nfl-was-jax-2027-01-02-toyd-jax-250pt5 (team 62) @0.92; astatc-nfl-was-jax-2027-01- |
+| nfl | FOOTBALL_TEAM_TOTAL_TOUCHDOWNS | OTHER/UNKNOWN | 84 | Team Total Touchdowns: Over 1.5 | 1.5 | astatc-nfl-was-jax-2027-01-02-ttds-was-1pt5 (team 79) @0.65; astatc-nfl-was-jax-2027-01-02 |
+| cs2 | ESPORTS_MAP_WINNER_1 | WINNER/MAP_1 | 16 | Will fnatic win Map 1 vs Johnny Speeds? |  | astatc-cs2-fnc-js-2027-01-02-map1 (team 7699) @1.00; astatc-cs2-fnc-js-2027-01-02-map1 (te |
+| cs2 | ESPORTS_MAP_WINNER_2 | WINNER/MAP_2 | 16 | Will fnatic win Map 2 vs Johnny Speeds? |  | astatc-cs2-fnc-js-2027-01-02-map2 (team 7699) @0.85; astatc-cs2-fnc-js-2027-01-02-map2 (te |
+| cs2 | ESPORTS_MATCH_WINNER | WINNER/MATCH | 19 | Who will win in the upcoming esports event DENDELE CS vs FAK |  | aec-cs2-dce-fak-2027-01-02 (team 22536) @0.82; aec-cs2-dce-fak-2027-01-02 (team 51736) @0. |
+| cs2 | ESPORTS_SERIES_MAP_HANDICAP | SPREAD/SERIES | 10 | Will the fnatic cover -1.5 vs the Johnny Speeds in fnatic vs | -1.5 | asc-cs2-fnc-js-2027-01-02-hcap-neg-1pt5 (team 7699) @0.28; asc-cs2-fnc-js-2027-01-02-hcap- |
+| cs2 | ESPORTS_SERIES_TOTAL_MAPS | TOTAL/SERIES | 10 | Will the total in fnatic vs. Johnny Speeds be more than 2.5? | 2.5 | tsc-cs2-fnc-js-2027-01-02-tot-2pt5 @0.10; tsc-cs2-fnc-js-2027-01-02-tot-2pt5 @0.15 |
+| epl | SOCCER_GAME_BTTS | OTHER/UNKNOWN | 3 | Will both teams score in the match between AFC Bournemouth a | 1 | astatc-epl-bor-ast-2027-01-02-btts @0.62; astatc-epl-bor-ast-2027-01-02-btts @0.63 |
+| epl | SOCCER_GAME_EXACT_SCORE | OTHER/UNKNOWN | 48 | Will BOR vs AST finish BOR wins 2-0? |  | astatc-epl-bor-ast-2027-01-02-es-2-0 @0.05; astatc-epl-bor-ast-2027-01-02-es-2-0 @0.07 |
+| epl | SOCCER_GAME_FIRST_HALF_BTTS | OTHER/UNKNOWN | 3 | Will both teams score in the first half between AFC Bournemo | 1 | astatc-epl-bor-ast-2027-01-02-fh-btts @0.24; astatc-epl-bor-ast-2027-01-02-fh-btts @0.25 |
+| epl | SOCCER_GAME_FIRST_HALF_EXACT_SCORE | OTHER/UNKNOWN | 27 | Will BOR vs AST be Draw 0-0 at halftime? |  | astatc-epl-bor-ast-2027-01-02-fh-es-0-0 @0.23; astatc-epl-bor-ast-2027-01-02-fh-es-0-0 @0. |
+| epl | SOCCER_GAME_FIRST_HALF_FIRST_TEAM_TO_SCORE | OTHER/UNKNOWN | 9 | Will None be the first to score a goal in the first half on  |  | astatc-epl-bor-ast-2027-01-02-fh-ftts-none @0.99; astatc-epl-bor-ast-2027-01-02-fh-ftts-no |
+| epl | SOCCER_GAME_FIRST_TEAM_TO_SCORE | OTHER/UNKNOWN | 9 | Will AFC Bournemouth be the first to score a goal on 2027-01 |  | astatc-epl-bor-ast-2027-01-02-ftts-bor (team 2685) @0.51; astatc-epl-bor-ast-2027-01-02-ft |
+| epl | SOCCER_GAME_SECOND_HALF_BTTS | OTHER/UNKNOWN | 3 | Will both teams score in the second half between AFC Bournem | 1 | astatc-epl-bor-ast-2027-01-02-sh-btts @0.31; astatc-epl-bor-ast-2027-01-02-sh-btts @0.34 |
+| epl | SOCCER_GAME_SECOND_HALF_FIRST_TEAM_TO_SCORE | OTHER/UNKNOWN | 9 | Will AFC Bournemouth be the first to score a goal in the sec |  | astatc-epl-bor-ast-2027-01-02-sh-ftts-bor (team 2685) @0.99; astatc-epl-bor-ast-2027-01-02 |
+| epl | SOCCER_GAME_TOTAL_CORNERS | OTHER/UNKNOWN | 21 | Will CFC vs NEW's corners be above 10.5 on Jan 3, 2027? | 10.5 | astatc-epl-cfc-new-2027-01-03-cor-all-gt10pt5 @0.47; astatc-epl-cfc-new-2027-01-03-cor-all |
+| epl | SOCCER_PLAYER_GOALS | OTHER/UNKNOWN | 48 | Will Eli Junior Kroupi record at least 2 goals in BOR vs AST | 2 | astatc-epl-bor-ast-2027-01-02-g-eplelikro-gte2 (team 2685) @0.01; astatc-epl-bor-ast-2027- |
+| epl | SOCCER_TEAM_FIRST_HALF_SPREAD | SPREAD/FIRST_HALF | 12 | Will the AFC Bournemouth cover -1.5 vs the Aston Villa FC in | -1.5 | asc-epl-bor-ast-2027-01-02-fh-neg-1pt5 (team 2685) @0.11; asc-epl-bor-ast-2027-01-02-fh-ne |
+| epl | SOCCER_TEAM_FIRST_HALF_TOTAL | TOTAL/FIRST_HALF | 15 | Will the total in BOR vs AST be more than 1.5? | 1.5 | tsc-epl-bor-ast-2027-01-02-fh-1pt5 @0.41; tsc-epl-bor-ast-2027-01-02-fh-1pt5 @0.42 |
+| epl | SOCCER_TEAM_FIRST_HALF_WINNER | WINNER/FIRST_HALF | 9 | Will AFC Bournemouth lead Aston Villa FC at halftime? |  | atc-epl-bor-ast-2027-01-02-fh-bor (team 2685) @0.34; atc-epl-bor-ast-2027-01-02-fh-bor (te |
+| epl | SOCCER_TEAM_FULL_GAME_SPREAD | SPREAD/FULL_GAME | 12 | Will the AFC Bournemouth cover -1.5 vs the Aston Villa FC in | -1.5 | asc-epl-bor-ast-2027-01-02-neg-1pt5 (team 2685) @0.22; asc-epl-bor-ast-2027-01-02-neg-1pt5 |
+| epl | SOCCER_TEAM_FULL_GAME_TOTAL | TOTAL/FULL_GAME | 18 | Will the total in BOR vs AST be more than 2.5? | 2.5 | tsc-epl-bor-ast-2027-01-02-2pt5 @0.59; tsc-epl-bor-ast-2027-01-02-2pt5 @0.60 |
+| epl | SOCCER_TEAM_FULL_TIME_WINNER | WINNER/FULL_TIME | 54 | Will Arsenal FC win against Ipswich Town FC in the Premier L |  | atc-epl-ars-ips-2027-01-02-ars (team 2686) @0.82; atc-epl-ars-ips-2027-01-02-ars (team 268 |
+| epl | SOCCER_TEAM_SECOND_HALF_SPREAD | SPREAD/SECOND_HALF | 12 | Will the AFC Bournemouth cover -1.5 vs the Aston Villa FC in | -1.5 | asc-epl-bor-ast-2027-01-02-sh-neg-1pt5 (team 2685) @0.14; asc-epl-bor-ast-2027-01-02-sh-ne |
+| epl | SOCCER_TEAM_SECOND_HALF_TOTAL | TOTAL/SECOND_HALF | 15 | Will the total in BOR vs AST be more than 1.5? | 1.5 | tsc-epl-bor-ast-2027-01-02-sh-1pt5 @0.53; tsc-epl-bor-ast-2027-01-02-sh-1pt5 @0.54 |
+| epl | SOCCER_TEAM_SECOND_HALF_WINNER | WINNER/SECOND_HALF | 9 | Will AFC Bournemouth win the second half against Aston Villa |  | atc-epl-bor-ast-2027-01-02-sh-bor (team 2685) @0.37; atc-epl-bor-ast-2027-01-02-sh-bor (te |
+| epl | SOCCER_TEAM_TOTAL_GOALS | OTHER/UNKNOWN | 18 | Will AFC Bournemouth score more than 2.5 goals in 90 minutes | 2.5 | tsc-epl-bor-ast-2027-01-02-ttg-bor-2pt5 (team 2685) @0.27; tsc-epl-bor-ast-2027-01-02-ttg- |
+| epl | SOCCER_TEAM_TOTAL_GOALS_FIRST_HALF | OTHER/UNKNOWN | 12 | Will AFC Bournemouth score more than 0.5 goals in the first  | 0.5 | tsc-epl-bor-ast-2027-01-02-ttg-fh-bor-0pt5 (team 2685) @0.51; tsc-epl-bor-ast-2027-01-02-t |
+| laliga | SOCCER_GAME_BTTS | OTHER/UNKNOWN | 7 | Will both teams score in the match between RC Celta de Vigo  | 1 | astatc-lal-cel-dep-2027-01-03-btts @0.49; astatc-lal-cel-dep-2027-01-03-btts @0.51 |
+| laliga | SOCCER_GAME_EXACT_SCORE | OTHER/UNKNOWN | 112 | Will RSO vs OSA finish OSA wins 1-0? |  | astatc-lal-rso-osa-2027-01-02-es-0-1 @0.04; astatc-lal-rso-osa-2027-01-02-es-0-1 @0.05 |
+| laliga | SOCCER_GAME_FIRST_HALF_BTTS | OTHER/UNKNOWN | 7 | Will both teams score in the first half between Real Socieda | 1 | astatc-lal-rso-osa-2027-01-02-fh-btts @0.22; astatc-lal-rso-osa-2027-01-02-fh-btts @0.24 |
+| laliga | SOCCER_GAME_FIRST_HALF_EXACT_SCORE | OTHER/UNKNOWN | 63 | Will RSO vs OSA be Draw 0-0 at halftime? |  | astatc-lal-rso-osa-2027-01-02-fh-es-0-0 @0.23; astatc-lal-rso-osa-2027-01-02-fh-es-0-0 @0. |
+| laliga | SOCCER_GAME_FIRST_TEAM_TO_SCORE | OTHER/UNKNOWN | 21 | Will None be the first to score a goal on 2027-01-02 12:30PM |  | astatc-lal-rso-osa-2027-01-02-ftts-none @0.03; astatc-lal-rso-osa-2027-01-02-ftts-none @0. |
+| laliga | SOCCER_GAME_SECOND_HALF_BTTS | OTHER/UNKNOWN | 7 | Will both teams score in the second half between Real Socied | 1 | astatc-lal-rso-osa-2027-01-02-sh-btts @0.29; astatc-lal-rso-osa-2027-01-02-sh-btts @0.33 |
+| laliga | SOCCER_GAME_TOTAL_CORNERS | OTHER/UNKNOWN | 49 | Will RSO vs OSA's corners be above 10.5 on Jan 2, 2027? | 10.5 | astatc-lal-rso-osa-2027-01-02-cor-all-gt10pt5 @0.47; astatc-lal-rso-osa-2027-01-02-cor-all |
+| laliga | SOCCER_PLAYER_GOALS | OTHER/UNKNOWN | 66 | Will Luka Sucic record at least 1 goals in RSO vs OSA? | 1 | astatc-lal-rso-osa-2027-01-02-g-lalluksuc-gte1 (team 3452) @0.11; astatc-lal-rso-osa-2027- |
+| laliga | SOCCER_TEAM_FIRST_HALF_SPREAD | SPREAD/FIRST_HALF | 28 | Will the Real Sociedad de Futbol cover -1.5 vs the CA Osasun | -1.5 | asc-lal-rso-osa-2027-01-02-fh-neg-1pt5 (team 3452) @0.15; asc-lal-rso-osa-2027-01-02-fh-ne |
+| laliga | SOCCER_TEAM_FIRST_HALF_TOTAL | TOTAL/FIRST_HALF | 35 | Will the total in RSO vs OSA be more than 1.5? | 1.5 | tsc-lal-rso-osa-2027-01-02-fh-1pt5 @0.40; tsc-lal-rso-osa-2027-01-02-fh-1pt5 @0.41 |
+| laliga | SOCCER_TEAM_FIRST_HALF_WINNER | WINNER/FIRST_HALF | 21 | Will Real Sociedad de Futbol lead CA Osasuna at halftime? |  | atc-lal-rso-osa-2027-01-02-fh-rso (team 3452) @0.43; atc-lal-rso-osa-2027-01-02-fh-rso (te |
+| laliga | SOCCER_TEAM_FULL_GAME_SPREAD | SPREAD/FULL_GAME | 34 | Will the Real Sociedad de Futbol cover -1.5 vs the CA Osasun | -1.5 | asc-lal-rso-osa-2027-01-02-neg-1pt5 (team 3452) @0.33; asc-lal-rso-osa-2027-01-02-neg-1pt5 |
+| laliga | SOCCER_TEAM_FULL_GAME_TOTAL | TOTAL/FULL_GAME | 42 | Will the total in RSO vs OSA be more than 2.5? | 2.5 | tsc-lal-rso-osa-2027-01-02-2pt5 @0.59; tsc-lal-rso-osa-2027-01-02-2pt5 @0.60 |
+| laliga | SOCCER_TEAM_FULL_TIME_WINNER | WINNER/FULL_TIME | 42 | Will Levante UD win against Valencia CF in the La Liga match |  | atc-lal-lev-val-2027-01-02-lev (team 3447) @0.35; atc-lal-lev-val-2027-01-02-lev (team 344 |
+| laliga | SOCCER_TEAM_SECOND_HALF_SPREAD | SPREAD/SECOND_HALF | 28 | Will the Real Sociedad de Futbol cover -1.5 vs the CA Osasun | -1.5 | asc-lal-rso-osa-2027-01-02-sh-neg-1pt5 (team 3452) @0.22; asc-lal-rso-osa-2027-01-02-sh-ne |
+| laliga | SOCCER_TEAM_SECOND_HALF_TOTAL | TOTAL/SECOND_HALF | 35 | Will the total in RSO vs OSA be more than 1.5? | 1.5 | tsc-lal-rso-osa-2027-01-02-sh-1pt5 @0.50; tsc-lal-rso-osa-2027-01-02-sh-1pt5 @0.51 |
+| laliga | SOCCER_TEAM_SECOND_HALF_WINNER | WINNER/SECOND_HALF | 21 | Will Real Sociedad de Futbol win the second half against CA  |  | atc-lal-rso-osa-2027-01-02-sh-rso (team 3452) @0.45; atc-lal-rso-osa-2027-01-02-sh-rso (te |
+| laliga | SOCCER_TEAM_TOTAL_GOALS | OTHER/UNKNOWN | 42 | Will CA Osasuna score more than 1.5 goals in 90 minutes plus | 1.5 | tsc-lal-rso-osa-2027-01-02-ttg-osa-1pt5 (team 3454) @0.30; tsc-lal-rso-osa-2027-01-02-ttg- |
+| laliga | SOCCER_TEAM_TOTAL_GOALS_FIRST_HALF | OTHER/UNKNOWN | 28 | Will Real Sociedad de Futbol score more than 0.5 goals in th | 0.5 | tsc-lal-rso-osa-2027-01-02-ttg-fh-rso-0pt5 (team 3452) @0.61; tsc-lal-rso-osa-2027-01-02-t |
+| bundesliga | SOCCER_TEAM_FULL_TIME_WINNER | WINNER/FULL_TIME | 24 | Will BV Borussia 09 Dortmund win against 1. FSV Mainz 05 in  |  | atc-bun-bvb-mai-2027-01-08-bvb (team 3406) @0.58; atc-bun-bvb-mai-2027-01-08-bvb (team 340 |
+| seriea | SOCCER_GAME_BTTS | OTHER/UNKNOWN | 7 | Will both teams score in the match between Como 1907 and US  | 1 | astatc-sea-com-lec-2027-01-03-btts @0.48; astatc-sea-com-lec-2027-01-03-btts @0.49 |
+| seriea | SOCCER_GAME_EXACT_SCORE | OTHER/UNKNOWN | 112 | Will ROM vs FRO finish FRO wins 3-1? |  | astatc-sea-rom-fro-2027-01-02-es-1-3 @0.01; astatc-sea-rom-fro-2027-01-02-es-1-3 @0.02 |
+| seriea | SOCCER_GAME_FIRST_HALF_BTTS | OTHER/UNKNOWN | 7 | Will both teams score in the first half between AS Roma and  | 1 | astatc-sea-rom-fro-2027-01-02-fh-btts @0.34; astatc-sea-rom-fro-2027-01-02-fh-btts @0.35 |
+| seriea | SOCCER_GAME_FIRST_TEAM_TO_SCORE | OTHER/UNKNOWN | 21 | Will Frosinone Calcio be the first to score a goal on 2027-0 |  | astatc-sea-rom-fro-2027-01-02-ftts-fro (team 7140) @0.28; astatc-sea-rom-fro-2027-01-02-ft |
+| seriea | SOCCER_GAME_SECOND_HALF_BTTS | OTHER/UNKNOWN | 7 | Will both teams score in the second half between AS Roma and | 1 | astatc-sea-rom-fro-2027-01-02-sh-btts @0.41; astatc-sea-rom-fro-2027-01-02-sh-btts @0.44 |
+| seriea | SOCCER_GAME_TOTAL_CORNERS | OTHER/UNKNOWN | 49 | Will INT vs SAS's corners be above 10.5 on Jan 3, 2027? | 10.5 | astatc-sea-int-sas-2027-01-03-cor-all-gt10pt5 @0.42; astatc-sea-int-sas-2027-01-03-cor-all |
+| seriea | SOCCER_PLAYER_GOALS | OTHER/UNKNOWN | 45 | Will Donyell Malen record at least 1 goals in ROM vs FRO? | 1 | astatc-sea-rom-fro-2027-01-02-g-seadonmal-gte1 (team 3420) @0.47; astatc-sea-rom-fro-2027- |
+| seriea | SOCCER_TEAM_FIRST_HALF_SPREAD | SPREAD/FIRST_HALF | 28 | Will the AS Roma cover -1.5 vs the Frosinone Calcio in ROM v | -1.5 | asc-sea-rom-fro-2027-01-02-fh-neg-1pt5 (team 3420) @0.27; asc-sea-rom-fro-2027-01-02-fh-ne |
+| seriea | SOCCER_TEAM_FIRST_HALF_TOTAL | TOTAL/FIRST_HALF | 35 | Will the total in ROM vs FRO be more than 1.5? | 1.5 | tsc-sea-rom-fro-2027-01-02-fh-1pt5 @0.58; tsc-sea-rom-fro-2027-01-02-fh-1pt5 @0.59 |
+| seriea | SOCCER_TEAM_FIRST_HALF_WINNER | WINNER/FIRST_HALF | 21 | Will ROM vs FRO be tied at halftime? |  | atc-sea-rom-fro-2027-01-02-fh-draw @0.28; atc-sea-rom-fro-2027-01-02-fh-draw @0.29 |
+| seriea | SOCCER_TEAM_FULL_GAME_SPREAD | SPREAD/FULL_GAME | 30 | Will the AS Roma cover -1.5 vs the Frosinone Calcio in ROM v | -1.5 | asc-sea-rom-fro-2027-01-02-neg-1pt5 (team 3420) @0.49; asc-sea-rom-fro-2027-01-02-neg-1pt5 |
+| seriea | SOCCER_TEAM_FULL_GAME_TOTAL | TOTAL/FULL_GAME | 42 | Will the total in ROM vs FRO be more than 4.5? | 4.5 | tsc-sea-rom-fro-2027-01-02-4pt5 @0.44; tsc-sea-rom-fro-2027-01-02-4pt5 @0.45 |
+| seriea | SOCCER_TEAM_FULL_TIME_WINNER | WINNER/FULL_TIME | 75 | Will ACF Fiorentina win against SS Lazio in the Serie A matc |  | atc-sea-fio-laz-2027-01-02-fio (team 3424) @0.95; atc-sea-fio-laz-2027-01-02-fio (team 342 |
+| seriea | SOCCER_TEAM_SECOND_HALF_SPREAD | SPREAD/SECOND_HALF | 28 | Will the AS Roma cover -1.5 vs the Frosinone Calcio in ROM v | -1.5 | asc-sea-rom-fro-2027-01-02-sh-neg-1pt5 (team 3420) @0.34; asc-sea-rom-fro-2027-01-02-sh-ne |
+| seriea | SOCCER_TEAM_SECOND_HALF_TOTAL | TOTAL/SECOND_HALF | 35 | Will the total in ROM vs FRO be more than 2.5? | 2.5 | tsc-sea-rom-fro-2027-01-02-sh-2pt5 @0.43; tsc-sea-rom-fro-2027-01-02-sh-2pt5 @0.44 |
+| seriea | SOCCER_TEAM_SECOND_HALF_WINNER | WINNER/SECOND_HALF | 21 | Will Frosinone Calcio win the second half against AS Roma? |  | atc-sea-rom-fro-2027-01-02-sh-fro (team 7140) @0.17; atc-sea-rom-fro-2027-01-02-sh-fro (te |
+| seriea | SOCCER_TEAM_TOTAL_GOALS | OTHER/UNKNOWN | 42 | Will AC Milan score more than 1.5 goals in 90 minutes plus s | 1.5 | tsc-sea-mon-mil-2027-01-02-ttg-mil-1pt5 (team 3423) @0.50; tsc-sea-mon-mil-2027-01-02-ttg- |
+| seriea | SOCCER_TEAM_TOTAL_GOALS_FIRST_HALF | OTHER/UNKNOWN | 28 | Will Frosinone Calcio score more than 0.5 goals in the first | 0.5 | tsc-sea-rom-fro-2027-01-02-ttg-fh-fro-0pt5 (team 7140) @0.48; tsc-sea-rom-fro-2027-01-02-t |
+| ligue1 | SOCCER_GAME_BTTS | OTHER/UNKNOWN | 9 | Will both teams score in the match between Paris FC and Le H | 1 | astatc-lg1-pfc-hac-2027-01-03-btts @0.50; astatc-lg1-pfc-hac-2027-01-03-btts @0.52 |
+| ligue1 | SOCCER_GAME_EXACT_SCORE | OTHER/UNKNOWN | 144 | Will SBR vs OLM finish Draw 0-0? |  | astatc-lg1-sbr-olm-2027-01-02-es-0-0 @0.05; astatc-lg1-sbr-olm-2027-01-02-es-0-0 @0.06 |
+| ligue1 | SOCCER_GAME_FIRST_HALF_BTTS | OTHER/UNKNOWN | 9 | Will both teams score in the first half between Stade Bresto | 1 | astatc-lg1-sbr-olm-2027-01-02-fh-btts @0.24; astatc-lg1-sbr-olm-2027-01-02-fh-btts @0.25 |
+| ligue1 | SOCCER_GAME_FIRST_TEAM_TO_SCORE | OTHER/UNKNOWN | 27 | Will Olympique de Marseille be the first to score a goal on  |  | astatc-lg1-sbr-olm-2027-01-02-ftts-olm (team 25600) @0.48; astatc-lg1-sbr-olm-2027-01-02-f |
+| ligue1 | SOCCER_GAME_SECOND_HALF_BTTS | OTHER/UNKNOWN | 9 | Will both teams score in the second half between Stade Brest | 1 | astatc-lg1-sbr-olm-2027-01-02-sh-btts @0.30; astatc-lg1-sbr-olm-2027-01-02-sh-btts @0.34 |
+| ligue1 | SOCCER_GAME_TOTAL_CORNERS | OTHER/UNKNOWN | 63 | Will TRO vs REN's corners be above 9.5 on Jan 2, 2027? | 9.5 | astatc-lg1-tro-ren-2027-01-02-cor-all-gt9pt5 @0.51; astatc-lg1-tro-ren-2027-01-02-cor-all- |
+| ligue1 | SOCCER_PLAYER_GOALS | OTHER/UNKNOWN | 90 | Will Kamory Doumbia record at least 1 goals in SBR vs OLM? | 1 | astatc-lg1-sbr-olm-2027-01-02-g-lg1kamdou-gte1 (team 25614) @0.01; astatc-lg1-sbr-olm-2027 |
+| ligue1 | SOCCER_TEAM_FIRST_HALF_SPREAD | SPREAD/FIRST_HALF | 36 | Will the Stade Brestois 29 cover 1.5 vs the Olympique de Mar | 1.5 | asc-lg1-sbr-olm-2027-01-02-fh-pos-1pt5 (team 25614) @0.91; asc-lg1-sbr-olm-2027-01-02-fh-p |
+| ligue1 | SOCCER_TEAM_FIRST_HALF_TOTAL | TOTAL/FIRST_HALF | 45 | Will the total in SBR vs OLM be more than 1.5? | 1.5 | tsc-lg1-sbr-olm-2027-01-02-fh-1pt5 @0.39; tsc-lg1-sbr-olm-2027-01-02-fh-1pt5 @0.40 |
+| ligue1 | SOCCER_TEAM_FIRST_HALF_WINNER | WINNER/FIRST_HALF | 27 | Will Stade Brestois 29 lead Olympique de Marseille at halfti |  | atc-lg1-sbr-olm-2027-01-02-fh-sbr (team 25614) @0.28; atc-lg1-sbr-olm-2027-01-02-fh-sbr (t |
+| ligue1 | SOCCER_TEAM_FULL_GAME_SPREAD | SPREAD/FULL_GAME | 36 | Will the Stade Brestois 29 cover 1.5 vs the Olympique de Mar | 1.5 | asc-lg1-sbr-olm-2027-01-02-pos-1pt5 (team 25614) @0.80; asc-lg1-sbr-olm-2027-01-02-pos-1pt |
+| ligue1 | SOCCER_TEAM_FULL_GAME_TOTAL | TOTAL/FULL_GAME | 54 | Will the total in SBR vs OLM be more than 2.5? | 2.5 | tsc-lg1-sbr-olm-2027-01-02-2pt5 @0.57; tsc-lg1-sbr-olm-2027-01-02-2pt5 @0.58 |
+| ligue1 | SOCCER_TEAM_FULL_TIME_WINNER | WINNER/FULL_TIME | 27 | Will Stade Brestois 29 win against Olympique de Marseille in |  | atc-lg1-sbr-olm-2027-01-02-sbr (team 25614) @0.33; atc-lg1-sbr-olm-2027-01-02-sbr (team 25 |
+| ligue1 | SOCCER_TEAM_SECOND_HALF_SPREAD | SPREAD/SECOND_HALF | 36 | Will the Stade Brestois 29 cover 1.5 vs the Olympique de Mar | 1.5 | asc-lg1-sbr-olm-2027-01-02-sh-pos-1pt5 (team 25614) @0.89; asc-lg1-sbr-olm-2027-01-02-sh-p |
+| ligue1 | SOCCER_TEAM_SECOND_HALF_TOTAL | TOTAL/SECOND_HALF | 45 | Will the total in SBR vs OLM be more than 1.5? | 1.5 | tsc-lg1-sbr-olm-2027-01-02-sh-1pt5 @0.51; tsc-lg1-sbr-olm-2027-01-02-sh-1pt5 @0.52 |
+| ligue1 | SOCCER_TEAM_SECOND_HALF_WINNER | WINNER/SECOND_HALF | 27 | Will Olympique de Marseille win the second half against Stad |  | atc-lg1-sbr-olm-2027-01-02-sh-olm (team 25600) @0.33; atc-lg1-sbr-olm-2027-01-02-sh-olm (t |
+| ligue1 | SOCCER_TEAM_TOTAL_GOALS | OTHER/UNKNOWN | 54 | Will AS Monaco FC score more than 1.5 goals in 90 minutes pl | 1.5 | tsc-lg1-asm-ogc-2027-01-02-ttg-asm-1pt5 (team 25626) @0.50; tsc-lg1-asm-ogc-2027-01-02-ttg |
+| ligue1 | SOCCER_TEAM_TOTAL_GOALS_FIRST_HALF | OTHER/UNKNOWN | 36 | Will Olympique Lyonnais score more than 0.5 goals in the fir | 0.5 | tsc-lg1-lmf-lyo-2027-01-03-ttg-fh-lyo-0pt5 (team 25601) @0.48; tsc-lg1-lmf-lyo-2027-01-03- |
 
 ## All leagues
 
@@ -226,7 +225,7 @@
 | etpl | European T20 Premier League | True |
 | mlb | MLB | True |
 | f1 | Formula 1 | True |
-| boxing | Boxing | True |
+| ufc | UFC | True |
 | poly-open | Polymarket Open | True |
 | itfm | ITF Men | True |
 | itfw | ITF Women | True |
@@ -239,6 +238,7 @@
 | cbb | CBB | True |
 | wnba | WNBA | True |
 | uefa | UEFA | True |
+| boxing | Boxing | True |
 | cham | TOUR Championship | True |
 | cycling | Cycling | True |
 | nhl | NHL | True |
@@ -246,7 +246,6 @@
 | lal | La Liga | True |
 | cws | CWS | True |
 | bun | Bundesliga | True |
-| ufc | UFC | True |
 | wcbb | WCBB | True |
 | cadi | Cadillac Championship | True |
 | lol | League of Legends | True |
@@ -276,9 +275,9 @@
 | ncaams | NCAA Men's Soccer | True |
 | icaa | ICAA | True |
 | rbccana | RBC Canadian Open | True |
+| ttelite | TT Elite Series | True |
 | intf | Friendlies | True |
 | ittf | ITTF | True |
-| ttelite | TT Elite Series | True |
 | t20blastw | T20 Blast (W) | True |
 | rockclas | Rocket Classic | True |
 | lmx | Liga MX | True |
@@ -304,12 +303,9 @@
 | fibawcq | FIBA | True |
 | usc | UEFA Super Cup | True |
 | egpl | Egyptian Premier League | True |
-| czechligapro | Czech Liga Pro | True |
 | russialigapro | Russia Liga Pro | True |
 | genescot | Genesis Scottish Open | True |
-| ttcup | TT Cup | True |
 | setkacup | Setka Cup | True |
-| ttchallenger | Challenger Series | True |
 | wincup | Win Cup | True |
 | tsl | Süper Lig | True |
 | iscocham | ISCO Championship | True |
@@ -333,6 +329,7 @@
 | pl1 | Liga 1 | True |
 | slr | SuperLiga | True |
 | lco | Liga Colombia | True |
+| czechligapro | Czech Liga Pro | True |
 | rpl | RPL | True |
 | pdc | Primera Chile | True |
 | nls | Niké Liga | True |
@@ -362,6 +359,7 @@
 | portclas | Portland Classic | True |
 | espnocho | The Ocho | True |
 | polyclas | The Polymarket Classic | False |
+| setkameua | Setka Cup Ukraine Men | True |
 | swsl | Swiss Super League | True |
 | pvl | Parva Liga | True |
 | cfac | Chinese FA Cup | True |
@@ -373,11 +371,8 @@
 | uru1 | Primera Uruguay | True |
 | lexp | Liga de Expansión MX | True |
 | arg2 | Primera Nacional | True |
-| t20gsl | T20 Global Super League | True |
-| setkameua | Setka Cup Ukraine Men | True |
 | setkamemd | Setka Cup Moldova Men | True |
-| setkamecz | Setka Cup Czechia Men | True |
-| setkawoua | Setka Cup Ukraine Women | True |
+| t20gsl | T20 Global Super League | True |
 | rl | Rocket League | True |
 | ow | Overwatch | True |
 | r6 | Rainbow Six Siege | True |
@@ -387,6 +382,8 @@
 | nascar | NASCAR | True |
 | t20iwcr | T20 Intl (W) | True |
 | odiwcr | ODI Intl (W) | True |
+| setkamecz | Setka Cup Czechia Men | True |
+| setkawoua | Setka Cup Ukraine Women | True |
 | acle | AFC Champions League Elite | True |
 | cop | Coppa Italia | True |
 | usoc | US Open Cup | True |
@@ -427,7 +424,6 @@
 | dwcs | Dana White's Contender Series | True |
 | indiindi | Indianapolis Individual | True |
 | cpkcwome | CPKC Women's Open | True |
-| modus | MODUS Super Series | True |
 | fibawwc | FIBA Women's World Cup | True |
 | baycclas | Baycurrent Classic | True |
 | nexocham | Nexo Championship | True |
@@ -439,13 +435,14 @@
 | nbl | Australia NBL | True |
 | nwarkach | NW Arkansas Championship | True |
 | defran | Open de France | True |
-| dubadese | Dubai Desert Classic | True |
 | polandmasters | Poland Masters | True |
 | liv | LIV Golf | True |
 | lpga | LPGA | True |
 | dpwt | DP World Tour | True |
 | natichil | Nationwide Children's Hospital Championship | True |
 | pureinsu | Pure Insurance Championship | True |
+| modus | MODUS Super Series | True |
+| dubadese | Dubai Desert Classic | True |
 | biltcham | Biltmore Championship Asheville | True |
 | acb | Spain Liga ACB | True |
 | alfrdunh | Alfred Dunhill Links Championship | True |
@@ -487,11 +484,11 @@
 | daviscup | Davis Cup | True |
 | lavercup | Laver Cup | True |
 | t20icr | T20 Intl (M) | True |
-| sent | The Sentry | True |
 | buttberm | Butterfield Bermuda Championship | True |
 | lottcham | LOTTE Championship | True |
 | lehivall | Lehigh Valley Classic | True |
 | cnl | CONCACAF Nations League | True |
+| sent | The Sentry | True |
 | mitselec | Mitsubishi Electric Championship | True |
 | shl | SHL | True |
 | snhl | National League | True |
@@ -546,9 +543,9 @@
 | arfa | Torneo Regional Federal Amateur | False |
 | urupda | Uruguay Primera Divisional C | False |
 | nscup | North of Scotland Cup | False |
-| amerexpr | The American Express | True |
 | maybcham | Maybank Championship | True |
 | vidamexi | VidantaWorld Mexico Open | True |
+| amerexpr | The American Express | True |
 | asgames | Asian Games Men's Football | True |
 | aseanc | ASEAN Cup Challenge Division | True |
 | genecham | Genesis Championship | True |
@@ -613,6 +610,7 @@
 | anni | ANNIKA | True |
 | bskt3x3 | BSKT Cup 3x3 | True |
 | acw | Astra Cup Women | True |
+| fibawc | FIBA World Cup | True |
 | swt20 | Senior Women's T20 Trophy | True |
 | pga | PGA Tour | True |
 | maharani | Maharani Trophy Women | True |
@@ -632,6 +630,7 @@
 | itsc | Supercoppa Italiana | True |
 | austpgac | Australian PGA Championship | True |
 | masttour | Masters Tournament | True |
+| sonycham | Sony Championship Hawaii | True |
 | heroworl | Hero World Challenge | True |
 | smat | SMAT | True |
 | maharaja | Maharaja Trophy | True |
@@ -648,16 +647,17 @@
 | npl | NPL | True |
 | shpageeza | Shpageeza Cricket League | True |
 | thait20 | Thailand T20 Super League | True |
-| sonycham | Sony Championship Hawaii | True |
+| ttcup | TT Cup | True |
 | maur | Mauritius Open | True |
-| bahagrea | Bahamas Great Abaco Classic | True |
 | aust | Australian Open | True |
 | nedbgolf | Nedbank Golf Challenge | True |
+| bahagrea | Bahamas Great Abaco Classic | True |
 | ausodc | Australia One-Day Cup | True |
 | sheffield | Sheffield Shield | True |
 | plunket | Plunket Shield | True |
 | fide | FIDE | True |
 | bahagolf | Bahamas Golf Classic | True |
+| ttchallenger | Challenger Series | True |
 | fordtrophy | Ford Trophy | True |
 | hjs | Hallyburton Johnstone Shield Women | True |
 | odcupw | One-Day Cup Women | True |
